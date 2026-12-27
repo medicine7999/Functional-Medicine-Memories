@@ -88,9 +88,8 @@ h2{margin:0 0 8px;font:700 clamp(22px,3vw,28px)/1.25 "Noto Sans SC",sans-serif}
 <div class="wrap">
 <header>
 <h1>生活系统<small>SCALE MAP</small></h1>
-<p class="lead">你在"不同观测尺度下的材料理解"里写过：<q>生活用品与人体内的生物化学，看似对象不同，其实是从不同尺度理解物质</q>，两者共享"组成、结构、性质、功能"这条理解路径。这张图就照这句话排：左边植物，右边人体，中间是加工和进入身体的那一层；从上到下是分子、细胞器、细胞、组织、器官、整体。</p>
 <div class="map" id="map"><svg id="g" viewBox="0 0 1400 810" role="img" aria-label="植物与人体按六个尺度排开的关系图，可以点开、拖动"></svg></div>
-<p class="hint">点一个圆看它是什么、由哪些原子组成、连着谁，再点「读这一段」到它在笔记里的位置；拖动时连着的圆会被拉着走，松手回到原位。虚线圈是笔记里还没有专门写、这里补的通识。窄屏可以左右滑动图。</p>
+<p class="hint">点一个圆看它是什么、由哪些原子组成、连着谁，再点「读这一段」到它在笔记里的位置；拖动时连着的圆会被拉着走，松手回到原位。虚线圈是通识，还没有展开写。窄屏可以左右滑动图。</p>
 </header>
 
 <section id="mirror">
@@ -218,13 +217,11 @@ h2{margin:0 0 8px;font:700 clamp(22px,3vw,28px)/1.25 "Noto Sans SC",sans-serif}
 
 <section id="pages">
 <h2>按层读</h2>
-<p class="sub">笔记按大图的六层排，每层一页，页里再按植物、加工与进入、人体三列，一个圆一段。</p>
 <ul class="pages" id="pl"></ul>
 </section>
 
 <section id="method">
 <h2>看东西的方法</h2>
-<p class="sub">这两样不是身体的一层，是读上面每一段时用的尺子。</p>
 <ol class="qs">
 <li>这是机制假说、检测结果，还是已经证实的临床获益？</li>
 <li>相关检测或诊断标准是否可靠，结果会不会改变处理？</li>
@@ -311,7 +308,7 @@ function open(id){const n=by[id];if(!n)return;sel=n;hl(n);
  const show=n.fs?sub(n.fs):(n.f?sub(n.f):'');
  dw.style.setProperty('--c',BANDC[n.band]);
  dc.innerHTML=`<div class="tg">${SIDE[n.s]} · ${BANDN[n.band]}</div><h3>${esc(n.n)}</h3>${show?`<p class="f">${esc(show)}</p>`:''}${n.f?dots(n.f):''}
- <p class="core">${esc(n.c)}</p>${n.g?'<p class="gx">笔记里还没有专门写这一格，这里补的是通识。</p>':''}
+ <p class="core">${esc(n.c)}</p>${n.g?'<p class="gx">这一格是通识，还没有展开写。</p>':''}
  ${rel?`<div class="rel">${rel}</div>`:''}<p class="pg"><a href="notes/${n.band}.html#${n.id}">读这一段 →</a></p>`;
  dw.hidden=false;document.querySelectorAll('#cells .org').forEach(o=>o.classList.toggle('on',o.dataset.node===id))}
 dc.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)open(b.dataset.go)});

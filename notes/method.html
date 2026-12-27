@@ -5,20 +5,22 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>方法：证据与体测 · 生活系统</title>
 <meta name="claude:search" content="生活系统大图的一层：按植物、加工与进入、人体三列，每个节点一段笔记，点大图里的圆直接跳到这里。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;
---paper:#0c0b12;--ink:#e9e8f1;--mute:#9a97ad;--faint:#625f75;
---rule:rgba(233,232,241,.18);--line:rgba(233,232,241,.08);--plane:rgba(255,255,255,.035);
---g1:rgba(255,255,255,.035);--acc:#b1a6ff;--accfill:#6f5ce8;--accink:#fff;
---hov:rgba(177,166,255,.10);--glow:rgba(177,166,255,.45);--link:#c3baff;--hin:#7fa8e6;--hbd:#e06d7b;--hfl:#86c9a0}
+--paper:#0a0a0a;--ink:#e6dfcc;--mute:#8f8b80;--faint:#55534d;
+--rule:rgba(230,223,204,.2);--line:rgba(230,223,204,.09);--plane:rgba(230,223,204,.045);
+--g1:rgba(230,223,204,.025);--acc:#e3b15f;--accfill:#b98a3e;--accink:#0a0a0a;
+--hov:rgba(227,177,95,.10);--glow:transparent;--link:#d9b26a;--hin:#6fc3d6;--hbd:#e08a72;--hfl:#93c47d}
 :root[data-gn=light]{color-scheme:light;
---paper:#f6f5f9;--ink:#17151f;--mute:#5f5c6f;--faint:#a19eb0;
---rule:rgba(23,21,31,.22);--line:rgba(23,21,31,.09);--plane:rgba(23,21,31,.035);
---g1:rgba(40,30,90,.06);--acc:#5a48d8;--accfill:#6a58e6;
---hov:rgba(106,88,230,.09);--glow:transparent;--link:#4a3ac9;--hin:#2f6fc0;--hbd:#c0303f;--hfl:#2f8a55}
+--paper:#efe6d2;--ink:#2b2418;--mute:#6b5f4c;--faint:#a3957c;
+--rule:rgba(43,36,24,.25);--line:rgba(43,36,24,.1);--plane:rgba(43,36,24,.045);
+--g1:rgba(43,36,24,.04);--acc:#9a6b1f;--accfill:#a8772a;--accink:#fbf5e6;
+--hov:rgba(154,107,31,.09);--glow:transparent;--link:#8a5a14;--hin:#2f7f92;--hbd:#b3563d;--hfl:#4f8a3a}
 *{box-sizing:border-box;min-width:0}
 html{background:var(--paper);scroll-padding-top:60px}
-html body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans","Noto Sans CJK SC","Source Han Sans SC","Microsoft YaHei","Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+html body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 "Noto Sans SC","PingFang SC","Hiragino Sans","Microsoft YaHei",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}
 a:hover{text-decoration-thickness:2px}
 a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
@@ -44,7 +46,7 @@ mark{background:none;color:var(--acc);font-weight:600;text-shadow:0 0 14px var(-
 linear-gradient(var(--c),var(--c)) top right/12px 1px,linear-gradient(var(--c),var(--c)) top right/1px 12px;background-repeat:no-repeat}
 .box::after{background:linear-gradient(var(--c),var(--c)) bottom left/12px 1px,linear-gradient(var(--c),var(--c)) bottom left/1px 12px,
 linear-gradient(var(--c),var(--c)) bottom right/12px 1px,linear-gradient(var(--c),var(--c)) bottom right/1px 12px;background-repeat:no-repeat}
-.tag{position:absolute;top:-9px;left:20px;background:var(--accfill);color:var(--accink);padding:0 6px;font:600 10.5px/18px ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;letter-spacing:.14em}
+.tag{position:absolute;top:-11px;left:16px;background:var(--paper);color:var(--acc);padding:0 8px;font:500 13px/22px "Noto Sans SC",sans-serif}
 
 .col{max-width:720px;margin:0 auto;padding:0 22px}
 .top{padding:64px 0 8px}
@@ -65,17 +67,17 @@ blockquote{margin:1.4em 0;padding:0 0 0 16px;border-left:1px solid var(--rule);c
 .pn a:hover{color:var(--acc)}
 .pn span{display:block;font:11px/1.8 ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;letter-spacing:.14em;color:var(--mute)}
 .pn .n{text-align:end}
-figure{margin:2.2em 0}figcaption{font-size:14px;line-height:1.7;color:var(--mute);margin-top:10px}figcaption a{color:var(--acc)}.src{font-size:13.5px;color:var(--mute);border-left:1px solid var(--acc)}figure.orig img{display:block;width:100%;height:auto;background:#fff;border-radius:4px}figure.orig iframe{display:block;width:100%;border:1px solid var(--line);border-radius:4px;background:#fff}.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory}.gal img{flex:0 0 88%;scroll-snap-align:start;border:1px solid var(--line)}
+figure{margin:2.2em 0}figcaption{font-size:14px;line-height:1.7;color:var(--mute);margin-top:10px}figcaption a{color:var(--acc)}.src{font-size:13.5px;color:var(--mute);border-left:1px solid var(--acc)}figure.orig img{display:block;width:100%;height:auto;background:#f3ecdc;border-radius:4px}figure.orig iframe{display:block;width:100%;border:1px solid var(--line);border-radius:4px;background:#f3ecdc}.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory}.gal img{flex:0 0 88%;scroll-snap-align:start;border:1px solid var(--line)}
 </style>
 <style>
 .lay{display:flex;flex-wrap:wrap;gap:6px 14px;margin:18px 0 0;font-size:14px}
 .lay a{color:var(--mute);text-decoration:none}.lay a:hover,.lay a.on{color:var(--acc)}
 .toc{margin:26px 0 0;font-size:14.5px;line-height:2}
 .toc div{display:flex;flex-wrap:wrap;gap:2px 12px}
-.toc b{font:500 11px/2.4 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.14em;color:var(--mute);margin-right:6px}
+.toc b{font:500 13px/2.2 "Noto Sans SC",sans-serif;color:var(--mute);margin-right:6px}
 .toc a{text-decoration:none;color:var(--ink)}.toc a:hover{color:var(--acc)}
 .toc a.thin{color:var(--faint)}
-.colh{margin:3.4em 0 0;font:500 11px/1.4 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.2em;color:var(--acc)}
+.colh{margin:3.4em 0 0;font:500 14px/1.4 "Noto Sans SC",sans-serif;color:var(--acc)}
 section.nd{padding-top:6px}
 section.nd h2{margin-top:2em}
 section.nd .fm{font:600 15px ui-monospace,"JetBrains Mono",Menlo,monospace;color:var(--acc);margin:-.4em 0 .4em}
@@ -91,7 +93,7 @@ article h3{font-size:16.5px;color:var(--mute);font-weight:600}
 <body>
 <nav class="bar"><div class="col in"><a href="../index.html">生活系统大图</a><span class="sp"></span><a href="all.html" aria-label="上一层">←</a><span class="dim">看东西的方法</span><a href="mol.html" aria-label="下一层">→</a><button class="thm" type="button" onclick="const r=document.documentElement,n=r.dataset.gn==='light'?'dark':'light';r.dataset.gn=n;try{localStorage.setItem('gn-mode',n)}catch(e){}">亮 / 暗</button></div></nav>
 <main class="col">
-<div class="top"><h1>方法：证据与体测</h1><div class="lay"><a href="mol.html">分子</a><a href="org.html">细胞器与分子机器</a><a href="cell.html">细胞</a><a href="tis.html">组织</a><a href="sys.html">器官与系统</a><a href="all.html">整体与生活</a><a href="method.html" class=on>方法</a></div></div>
+<div class="top"><h1>方法：证据与体测</h1></div>
 <article><h2 id="evidence">一个说法站不站得住</h2>
 <p>先问它是机制假说、检测结果，还是已经证实的临床获益。“人体像化学反应堆”这个比喻帮着想清楚“输入—转化—结果”，但它本身不证明任何干预有效。判断靠下面四问，抹茶和咖啡的逐条判断见咖啡因。</p>
 <pre class="txt"><code>judge(说法):
@@ -313,7 +315,7 @@ article h3{font-size:16.5px;color:var(--mute);font-weight:600}
 <h3>比喻不是诊断</h3>
 <p>“失衡”“毒与虚”是理解生理变化的比喻（算例是维生素C 的效益曲线和每日摄入），不是诊断术语，不能由单一“失衡”推断疾病病因或治疗方法，要和医学诊断、治疗建议、已证实的机制分开。疾病通常涉及多种生物、环境和行为因素；休息、睡眠和饮食支持健康，但不能替代针对具体疾病的评估与治疗。瘀青、血肿或骨折后的肿胀疼痛，按原因、部位和严重程度评估，骨折后应先接受专业评估；放血、拔罐或“排出陈血”不是普遍适用的处理方式。</p>
 <h2 id="measure">体测：读一份报告</h2>
-<p>体态报告和体脂秤给的都是估算，0.4°、0.9°、1 cm 这种小差在测量误差之内，不当真；值得留下的只有几项较大的原始数值，穿贴身衣服复测、两次一致才算真实特征。读法和四问一样：先问这个数怎么来的，再问它比误差大不大，最后只拿重复得出来的结论。</p>
+<p>体态报告和体脂秤给的都是估算，0.4°、0.9°、1 cm 这类小差值在测量误差之内，不视为真实偏差；有参考价值的只有几项差值较大的原始数值，穿贴身衣服复测、两次结果一致才算真实特征。判读方法与四问一致：先确定数值的测量方法，再判断差值是否大于误差，最后只采用可重复的结论。</p>
 <pre class="txt"><code>read_report(报告):
     方法     = 正面照 + 侧面照 → 2D 关节点识别 → 算角度
     误差     = 几度；穿宽松衣裤时关节点落在衣服上，侧面&quot;骨盆前倾&quot;最不可靠
@@ -367,7 +369,7 @@ BIA(身体):
 <button id="f-training-p6">±6°</button>
 </div>
 <p class="ro" id="f-training-ro"></p>
-<figcaption>五行是 2026-05-31 体态报告里的数：上两行是左右成对的原始数值（体侧屈、举臂），每个圆点带一条误差条，两条误差条重叠就说明这点左右差可能只是测量本身的抖动；下三行是相对 0 的小偏差（全身左右倾、上半身前倾、腰左右偏），误差条盖住 0 线就算在误差内。拖滑块改误差，右侧标签随之在"在误差内"和"值得复测"之间切换；点一行看笔记怎么说。±3°、±1.5 cm 是示意取值，笔记只说这类方法"有几度误差"。</figcaption>
+<figcaption>五行是 2026-05-31 体态报告里的数：上两行是左右成对的原始数值（体侧屈、举臂），每个圆点带一条误差条，两条误差条重叠就说明这点左右差可能只是测量本身的抖动；下三行是相对 0 的小偏差（全身左右倾、上半身前倾、腰左右偏），误差条盖住 0 线就算在误差内。拖滑块改误差，右侧标签随之在"在误差内"和"值得复测"之间切换；点一行看对应解读。±3°、±1.5 cm 是示意取值，这类方法本身存在数度测量误差。</figcaption>
 <script>
 {
   const F = document.querySelector('.f-training');
@@ -377,13 +379,13 @@ BIA(身体):
   const tw = s => { let w = 0; for (const ch of s) w += /[\u3000-\u9fff\uff00-\uffef]/.test(ch) ? 10.5 : 6.4; return w; };
   const tag = (x, y, s) => '<g class="tg"><rect x="' + x + '" y="' + (y - 11) + '" width="' + (tw(s) + 12).toFixed(1) + '" height="16"/><text x="' + (x + 6) + '" y="' + (y + 1) + '">' + s + '</text></g>';
 
-  /* ---------- 数据（笔记的数） ---------- */
+  /* ---------- 数据 ---------- */
   const ROWS = [
-    { k: 'pair', name: '体侧屈', u: '°', L: 43.4, R: 36.8, note: '笔记：值得保留、复测对比；报告把左右差 6.6° 评为「理想」，举臂差 4° 反被指出有差异，阈值不一致' },
-    { k: 'pair', name: '举臂', u: '°', L: 172.1, R: 176.1, note: '笔记：值得复测；举臂时双手合掌、肘弯曲，会影响数值' },
-    { k: 'dev', name: '全身左右倾', u: '°', d: 0.4, note: '笔记："0.4°、0.9°、1 cm 都在这类方法的误差范围内，不应视为真实偏差"' },
-    { k: 'dev', name: '上半身前倾', u: '°', d: 0.9, note: '笔记："0.4°、0.9°、1 cm 都在这类方法的误差范围内，不应视为真实偏差"' },
-    { k: 'dev', name: '腰左右偏', u: 'cm', d: 1.0, note: '笔记："0.4°、0.9°、1 cm 都在这类方法的误差范围内，不应视为真实偏差"' }
+    { k: 'pair', name: '体侧屈', u: '°', L: 43.4, R: 36.8, note: '判读：值得保留、复测对比；报告把左右差 6.6° 评为「理想」，举臂差 4° 反被指出有差异，阈值不一致' },
+    { k: 'pair', name: '举臂', u: '°', L: 172.1, R: 176.1, note: '判读：值得复测；举臂时双手合掌、肘关节屈曲，会影响测量值' },
+    { k: 'dev', name: '全身左右倾', u: '°', d: 0.4, note: '判读：0.4°、0.9°、1 cm 都在这类方法的测量误差范围内，不应视为真实偏差' },
+    { k: 'dev', name: '上半身前倾', u: '°', d: 0.9, note: '判读：0.4°、0.9°、1 cm 都在这类方法的测量误差范围内，不应视为真实偏差' },
+    { k: 'dev', name: '腰左右偏', u: 'cm', d: 1.0, note: '判读：0.4°、0.9°、1 cm 都在这类方法的测量误差范围内，不应视为真实偏差' }
   ];
   const st = { e: 3, c: 1.5, sel: 0 };
   const errOf = r => (r.u === 'cm' ? st.c : st.e);
@@ -466,7 +468,7 @@ BIA(身体):
     let html = '角度误差 ±' + f1(st.e) + '°、位置误差 ±' + f1(st.c) + ' cm：在误差内 ' + inn.length + ' 项' + (inn.length ? '（' + inn.map(nm).join('，') + '）' : '') +
       '，值得复测 ' + out.length + ' 项' + (out.length ? '（' + out.map(nm).join('，') + '）' : '');
     html += '<span>选中 ' + r.name + '：' + (within(r) ? '在误差内' : '超出误差，值得复测') + ' · ' + r.note + '</span>';
-    if (st.sel === 1 && within(r)) html += '<span>举臂差 4.0° 在 ±' + f1(st.e) + '° 下算在误差内；笔记仍把它列为值得复测的原始数值，误差取到 2° 以下时它就跳出来</span>';
+    if (st.sel === 1 && within(r)) html += '<span>举臂差 4.0° 在 ±' + f1(st.e) + '° 下算在误差内；它仍属值得复测的原始数值，误差取到 2° 以下时它就跳出来</span>';
     html += '<span>复测时穿贴身衣服，两次结果一致的才算真实特征</span>';
     $('ro').innerHTML = html;
   }
@@ -509,7 +511,7 @@ BIA(身体):
 <h3>体态报告（测量日 2026-05-31，2026-11-17 复看）</h3>
 <p>健身房的体态报告共 4 页，记录了骨盆与腰部姿势、身体左右偏移等观察，并列出拉伸、器械训练和日常负重建议。</p>
 
-<figure class="orig"><div class="gal" tabindex="0"><img src="../orig/training-karte-1.svg" alt="体态报告（4 页，几何人形重画版） 第 1 页" loading="lazy"><img src="../orig/training-karte-2.svg" alt="体态报告（4 页，几何人形重画版） 第 2 页" loading="lazy"><img src="../orig/training-karte-3.svg" alt="体态报告（4 页，几何人形重画版） 第 3 页" loading="lazy"><img src="../orig/training-karte-4.svg" alt="体态报告（4 页，几何人形重画版） 第 4 页" loading="lazy"></div><figcaption>体态报告（4 页，几何人形重画版：真人照片换成几何人形，店铺标志、二维码、器械照片都去掉了，数值照原报告）　·　左右滑动看 4 页</figcaption></figure>
+<figure class="orig"><div class="gal" tabindex="0"><img src="../orig/training-karte-1.svg" alt="体态报告（4 页） 第 1 页" loading="lazy"><img src="../orig/training-karte-2.svg" alt="体态报告（4 页） 第 2 页" loading="lazy"><img src="../orig/training-karte-3.svg" alt="体态报告（4 页） 第 3 页" loading="lazy"><img src="../orig/training-karte-4.svg" alt="体态报告（4 页） 第 4 页" loading="lazy"></div><figcaption>体态报告（4 页）　·　左右滑动看 4 页</figcaption></figure>
 
 <p>报告来源：健身房用的「カルティ シセイカルテ」，由株式会社Sapeet 开发（东大系创业公司，PKSHA 集团，出处待查），是卖给整骨院、健身房的商业 SaaS。官方宣传的用途包括让顾客持续到店、提高入会率，本质是营销工具，不是研究机构的评估；没有找到该产品公开的精度验证研究。</p>
 <p>测量方法：一张正面照加一张侧面照，2D 关节点识别后算角度。当天穿宽松 T 恤和长裤，骨盆和髋关节点落在衣服上，侧面「骨盆前倾」是全报告最不可靠的一项。全身左右倾 0.4°、上半身前倾 0.9°、腰左右偏 1 cm 都在这类方法的误差范围内，不应视为真实偏差。值得保留、复测对比的原始数值：</p>
@@ -541,16 +543,16 @@ BIA(身体):
 <p>「未来姿勢」肌肉紧张图里的粉色区域（大腿前侧、后腰、右肩上方、左背阔肌一带、左腿后侧）是按「右片あがり×反り腰」类型套的模板，并非实测，照片无法测肌肉硬度；理论来源是下交叉综合征，研究支持不强。黄色“容易长脂肪”部位与体态无关，可忽略。唯一有实测支撑的是大腿后侧轻度偏紧。</p>
 <p>三个自测，都左右对比：</p>
 <ul>
-<li>俯卧屈膝：脚跟碰不到臀部，或臀部翘起，说明大腿前侧偏紧。</li>
-<li>仰卧屈髋试验（托马斯试验）：躺在床沿，抱单膝到胸前，另一侧大腿抬离床面，说明髋屈肌偏紧。</li>
-<li>仰卧直腿抬高：不到约 70° 就明显牵拉，说明腘绳肌偏紧。</li>
+<li>俯卧屈膝：足跟触不到臀部，或骨盆代偿性抬起，提示大腿前侧肌群偏紧。</li>
+<li>仰卧屈髋试验（托马斯试验）：仰卧于床沿，单侧屈髋屈膝抱膝至胸前，对侧大腿离开床面，提示髋屈肌偏紧。</li>
+<li>仰卧直腿抬高：抬高不足约 70° 即出现明显牵拉感，提示腘绳肌偏紧。</li>
 </ul>
-<p>可信的部分只有：站姿整体对称，重心正常，腘绳肌可能轻度偏紧，侧屈可能略不对称。“70 分”和「同世代ランク C」没有公开依据，不必在意。报告只是一次评估记录，不是诊断或固定处方：静态姿势或左右差异不能单独诊断疾病，也不能据此断定将来一定会疼或出现某种姿势问题。</p>
-<p>物理治疗师：无症状时没必要为体态去看，静态体态的小偏差和疼痛关联很弱。治疗师在肌肉长度、力量、动作代偿和综合解读上明显优于照片 AI，但测体态角度本身也有几度误差。出现疼痛、麻木或功能受限时再去：走医保需先看整形外科，由医生开康复处方；整骨院、接骨院（柔道整復師）和「整体」都不是理学療法士。</p>
+<p>可信的部分只有：站姿整体对称，重心正常，腘绳肌可能轻度偏紧，侧屈可能略不对称。“70 分”和「同世代ランク C」没有公开依据，无参考意义。报告只是一次评估记录，不是诊断或固定处方：静态姿势或左右差异不能单独诊断疾病，也不能据此断定将来一定会疼或出现某种姿势问题。</p>
+<p>物理治疗师：无症状时无需因体态就诊，静态体态的小偏差和疼痛关联很弱。治疗师在肌肉长度、力量、动作代偿和综合解读上明显优于照片 AI，但测体态角度本身也有几度误差。出现疼痛、麻木或功能受限时再就诊：走医保需先看整形外科，由医生开康复处方；整骨院、接骨院（柔道整復師）和「整体」都不是理学療法士。</p>
 <h3>体脂秤：生物电阻抗分析</h3>
 <p>生物电阻抗分析（BIA）测的是身体对微弱电流的阻抗，再用设备算法估算体成分，不是直接测脂肪或肌肉，读数随水分状态、进食、运动、体位和设备算法变。和体态报告是同一个判断：设备给的是估算，不能尽信；要看趋势，就在相近时间、相似饮食和活动条件下重复测。家用设备显示的“肌肉年龄”“身体年龄”是设备自己定义的综合指标，不能证明肌肉流失、代谢快慢或身体机能老化。以后的复测数据也记在这里。</p>
 <h2 id="figs">食材图怎么画</h2>
-<p>咖啡和可可两张互动图是“食材图谱”里先做出来的。规矩是：一次只做一个对象，不并行、不把几种食材塞进一张总图；动手前先定具体品种、部位、产品形态和图的重点，品种或部位会改变成分数据时，不能拿一种样本代表全部；结构要忠实，简化画法注明“示意图／非比例”，不确定处宁可留白；数值注明来源、单位和计量基准（每 100 g、可食部或干重），没有可靠来源不写精确比例；分开标示测得的成分、已知的生化作用和仍不确定的健康推论，不把体外机制画成确定的人体获益；每张图一个主视觉、少量标注加必要的局部放大窗；交付前逐项复查结构、标签、数值、单位、来源和可读性，修好当前这张再做下一张。</p>
+<p>咖啡和可可两张互动图是“食材图谱”里先做出来的。规则是：一次只做一个对象，不并行、不把多种食材合并进一张总图；动手前先定具体品种、部位、产品形态和图的重点，品种或部位会改变成分数据时，不能拿一种样本代表全部；结构要忠实，简化画法注明“示意图／非比例”，不确定处宁可留白；数值注明来源、单位和计量基准（每 100 g、可食部或干重），没有可靠来源不写精确比例；分开标示测得的成分、已知的生化作用和仍不确定的健康推论，不把体外机制画成确定的人体获益；每张图一个主视觉、少量标注加必要的局部放大窗；交付前逐项复查结构、标签、数值、单位、来源和可读性，当前一张修正完成后再做下一张。</p>
 <p>分批计划：第一批是咖啡豆（已完成）、鱼肉剖面加肌动蛋白／肌球蛋白小窗（先定鱼种和部位）、橄榄果（果实结构、油脂来源，带出初榨和精炼的差别）；第二批蔬菜：西兰花、胡萝卜、番茄；第三批大豆、纳豆、豆腐，分别制图，不把原料、发酵品和豆制品的成分混在一起；第四批坚果：核桃、杏仁、腰果、夏威夷果，每种单独画、同一基准比较；第五批水果：蓝莓、芒果。可可那张不在清单里，是另外做的。清单还会补充。</p></article>
 <nav class="pn"><a href="all.html"><span>←</span>整体与生活</a><a class="n" href="mol.html"><span>→</span>分子</a></nav>
 </main>

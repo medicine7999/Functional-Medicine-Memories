@@ -5,20 +5,22 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>细胞器与分子机器 · 生活系统</title>
 <meta name="claude:search" content="生活系统大图的一层：按植物、加工与进入、人体三列，每个节点一段笔记，点大图里的圆直接跳到这里。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;
---paper:#0c0b12;--ink:#e9e8f1;--mute:#9a97ad;--faint:#625f75;
---rule:rgba(233,232,241,.18);--line:rgba(233,232,241,.08);--plane:rgba(255,255,255,.035);
---g1:rgba(255,255,255,.035);--acc:#b1a6ff;--accfill:#6f5ce8;--accink:#fff;
---hov:rgba(177,166,255,.10);--glow:rgba(177,166,255,.45);--link:#c3baff;--hin:#7fa8e6;--hbd:#e06d7b;--hfl:#86c9a0}
+--paper:#0a0a0a;--ink:#e6dfcc;--mute:#8f8b80;--faint:#55534d;
+--rule:rgba(230,223,204,.2);--line:rgba(230,223,204,.09);--plane:rgba(230,223,204,.045);
+--g1:rgba(230,223,204,.025);--acc:#e3b15f;--accfill:#b98a3e;--accink:#0a0a0a;
+--hov:rgba(227,177,95,.10);--glow:transparent;--link:#d9b26a;--hin:#6fc3d6;--hbd:#e08a72;--hfl:#93c47d}
 :root[data-gn=light]{color-scheme:light;
---paper:#f6f5f9;--ink:#17151f;--mute:#5f5c6f;--faint:#a19eb0;
---rule:rgba(23,21,31,.22);--line:rgba(23,21,31,.09);--plane:rgba(23,21,31,.035);
---g1:rgba(40,30,90,.06);--acc:#5a48d8;--accfill:#6a58e6;
---hov:rgba(106,88,230,.09);--glow:transparent;--link:#4a3ac9;--hin:#2f6fc0;--hbd:#c0303f;--hfl:#2f8a55}
+--paper:#efe6d2;--ink:#2b2418;--mute:#6b5f4c;--faint:#a3957c;
+--rule:rgba(43,36,24,.25);--line:rgba(43,36,24,.1);--plane:rgba(43,36,24,.045);
+--g1:rgba(43,36,24,.04);--acc:#9a6b1f;--accfill:#a8772a;--accink:#fbf5e6;
+--hov:rgba(154,107,31,.09);--glow:transparent;--link:#8a5a14;--hin:#2f7f92;--hbd:#b3563d;--hfl:#4f8a3a}
 *{box-sizing:border-box;min-width:0}
 html{background:var(--paper);scroll-padding-top:60px}
-html body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans","Noto Sans CJK SC","Source Han Sans SC","Microsoft YaHei","Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+html body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 "Noto Sans SC","PingFang SC","Hiragino Sans","Microsoft YaHei",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}
 a:hover{text-decoration-thickness:2px}
 a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
@@ -44,7 +46,7 @@ mark{background:none;color:var(--acc);font-weight:600;text-shadow:0 0 14px var(-
 linear-gradient(var(--c),var(--c)) top right/12px 1px,linear-gradient(var(--c),var(--c)) top right/1px 12px;background-repeat:no-repeat}
 .box::after{background:linear-gradient(var(--c),var(--c)) bottom left/12px 1px,linear-gradient(var(--c),var(--c)) bottom left/1px 12px,
 linear-gradient(var(--c),var(--c)) bottom right/12px 1px,linear-gradient(var(--c),var(--c)) bottom right/1px 12px;background-repeat:no-repeat}
-.tag{position:absolute;top:-9px;left:20px;background:var(--accfill);color:var(--accink);padding:0 6px;font:600 10.5px/18px ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;letter-spacing:.14em}
+.tag{position:absolute;top:-11px;left:16px;background:var(--paper);color:var(--acc);padding:0 8px;font:500 13px/22px "Noto Sans SC",sans-serif}
 
 .col{max-width:720px;margin:0 auto;padding:0 22px}
 .top{padding:64px 0 8px}
@@ -65,17 +67,17 @@ blockquote{margin:1.4em 0;padding:0 0 0 16px;border-left:1px solid var(--rule);c
 .pn a:hover{color:var(--acc)}
 .pn span{display:block;font:11px/1.8 ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;letter-spacing:.14em;color:var(--mute)}
 .pn .n{text-align:end}
-figure{margin:2.2em 0}figcaption{font-size:14px;line-height:1.7;color:var(--mute);margin-top:10px}figcaption a{color:var(--acc)}.src{font-size:13.5px;color:var(--mute);border-left:1px solid var(--acc)}figure.orig img{display:block;width:100%;height:auto;background:#fff;border-radius:4px}figure.orig iframe{display:block;width:100%;border:1px solid var(--line);border-radius:4px;background:#fff}.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory}.gal img{flex:0 0 88%;scroll-snap-align:start;border:1px solid var(--line)}
+figure{margin:2.2em 0}figcaption{font-size:14px;line-height:1.7;color:var(--mute);margin-top:10px}figcaption a{color:var(--acc)}.src{font-size:13.5px;color:var(--mute);border-left:1px solid var(--acc)}figure.orig img{display:block;width:100%;height:auto;background:#f3ecdc;border-radius:4px}figure.orig iframe{display:block;width:100%;border:1px solid var(--line);border-radius:4px;background:#f3ecdc}.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory}.gal img{flex:0 0 88%;scroll-snap-align:start;border:1px solid var(--line)}
 </style>
 <style>
 .lay{display:flex;flex-wrap:wrap;gap:6px 14px;margin:18px 0 0;font-size:14px}
 .lay a{color:var(--mute);text-decoration:none}.lay a:hover,.lay a.on{color:var(--acc)}
 .toc{margin:26px 0 0;font-size:14.5px;line-height:2}
 .toc div{display:flex;flex-wrap:wrap;gap:2px 12px}
-.toc b{font:500 11px/2.4 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.14em;color:var(--mute);margin-right:6px}
+.toc b{font:500 13px/2.2 "Noto Sans SC",sans-serif;color:var(--mute);margin-right:6px}
 .toc a{text-decoration:none;color:var(--ink)}.toc a:hover{color:var(--acc)}
 .toc a.thin{color:var(--faint)}
-.colh{margin:3.4em 0 0;font:500 11px/1.4 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.2em;color:var(--acc)}
+.colh{margin:3.4em 0 0;font:500 14px/1.4 "Noto Sans SC",sans-serif;color:var(--acc)}
 section.nd{padding-top:6px}
 section.nd h2{margin-top:2em}
 section.nd .fm{font:600 15px ui-monospace,"JetBrains Mono",Menlo,monospace;color:var(--acc);margin:-.4em 0 .4em}
@@ -91,58 +93,55 @@ article h3{font-size:16.5px;color:var(--mute);font-weight:600}
 <body>
 <nav class="bar"><div class="col in"><a href="../index.html">生活系统大图</a><span class="sp"></span><a href="mol.html" aria-label="上一层">←</a><span class="dim">第 2 层 · 细胞器与分子机器</span><a href="cell.html" aria-label="下一层">→</a><button class="thm" type="button" onclick="const r=document.documentElement,n=r.dataset.gn==='light'?'dark':'light';r.dataset.gn=n;try{localStorage.setItem('gn-mode',n)}catch(e){}">亮 / 暗</button></div></nav>
 <main class="col">
-<div class="top"><h1>细胞器与分子机器</h1><div class="lay"><a href="mol.html">分子</a><a href="org.html" class=on>细胞器与分子机器</a><a href="cell.html">细胞</a><a href="tis.html">组织</a><a href="sys.html">器官与系统</a><a href="all.html">整体与生活</a><a href="method.html">方法</a></div></div>
-<div class="toc"><div><b>植物</b><a href="#pwall">细胞壁</a><a href="#pchlo">叶绿体</a><a href="#pchro">有色体</a><a href="#pamy">淀粉体</a><a href="#poil">油体与蛋白体</a><a href="#pvac">液泡</a><a href="#penz">分隔存放的酶</a></div><div><b>加工与进入</b><a href="#bcut">切碎</a><a href="#bsoak">焯水与浸泡</a></div><div><b>人体</b><a href="#htr">转运蛋白</a><a href="#hmito">线粒体</a><a href="#hribo">核糖体</a><a href="#hnuc">细胞核</a><a href="#hsarc">肌节</a><a href="#hsyn">突触</a></div></div><article><div class="colh">植物</div>
-<section class="nd" id="pwall"><h2>细胞壁</h2><p class="core">纤维素、半纤维素、果胶、木质素搭的外框，人吃进去就是膳食纤维。加热让它软化，里面的东西才放得出来。</p>
-<p>细胞壁是所有植物性食物共有的一层，除了纤维也带少量钙。它在链条里的角色是一道屏障：叶绿体、有色体里的营养要先过这一层才放得出来，所以切碎、加热、配油都在帮它开门；不被消化的部分进入大肠，辅助肠道蠕动。</p>
-<p class="rel">连着：<a href="mol.html#pce">纤维素</a>（砌成）、<a href="cell.html#pcell">植物细胞</a>（外框）、<a href="tis.html#psup">支撑组织</a>（加厚）、<a href="cell.html#bheat">加热与水</a>（软化）</p></section>
-<section class="nd" id="pchlo"><h2>叶绿体</h2><p class="core">6CO₂ + 6H₂O + 光 → C₆H₁₂O₆ + 6O₂，造糖的地方。绿叶菜吃的主要就是它：K1、维E、β-胡萝卜素、叶酸、叶绿素里的镁。植物细胞里也有线粒体，造出的糖照样要靠线粒体烧。</p>
-<p>叶绿体里的类胡萝卜素和维K1、维E 都是脂溶性的，又被细胞壁包着，绿叶菜加热、切碎、配一点油一起吃，比生嚼更容易放出来。维C 在叶绿体里充当抗氧化剂，保护光合机构不受活性氧损伤。</p>
-<p class="rel">连着：<a href="mol.html#pchl">叶绿素 a</a>（嵌在类囊体）、<a href="mol.html#pk1">维生素K1</a>（传光能）、<a href="cell.html#pcell">植物细胞</a>（造糖）、<a href="tis.html#pmeso">叶肉</a>（集中在）、<a href="mol.html#bglu">葡萄糖</a>（光合作用造出）、<a href="all.html#bsun">日光</a>（供能）</p></section>
-<section class="nd" id="pchro"><h2>有色体</h2><p class="core">番茄、胡萝卜、南瓜的颜色来源，装着番茄红素、β-胡萝卜素这些脂溶色素。</p>
-<p>这些色素脂溶、又关在有色体和细胞壁里，加热、切碎、同餐有油时吸收更好，番茄酱的番茄红素通常比生番茄更容易被利用。β-胡萝卜素在人体内可以转化为维生素A。</p>
-<p class="rel">连着：<a href="mol.html#plyc">番茄红素</a>（存在）、<a href="sys.html#pfruit">果实</a>（番茄胡萝卜）</p></section>
-<section class="nd" id="pamy"><h2>淀粉体</h2><p class="core">米、面、土豆里存淀粉的细胞器，主食的碳水来源。</p>
-<p>淀粉在淀粉体里是颗粒状的，加水加热后糊化才好消化，冷却后部分会重新变得难消化。主食的碳水最终在线粒体里被拆成 CO₂ 换成 ATP（见线粒体）。</p>
-<p class="rel">连着：<a href="mol.html#pst">淀粉</a>（存在）、<a href="sys.html#pseed">种子</a>（主食）</p></section>
-<section class="nd" id="poil"><h2>油体与蛋白体</h2><p class="core">种子、豆类、坚果里存油和储藏蛋白的地方，植酸也跟着一起来。</p>
-<p>种子要把能量和氮存到发芽时用，所以油和蛋白集中在这里；为了不被动物消化，同时带上植酸、胰蛋白酶抑制剂这类防御物质。浸泡弃水、发芽、发酵能拆掉其中一部分（见焯水与浸泡、发酵）。</p>
-<p class="rel">连着：<a href="mol.html#pphy">植酸</a>（种子的磷仓库）、<a href="sys.html#pseed">种子</a>（豆和坚果）、<a href="mol.html#bfa">脂肪酸</a>（植物油）、<a href="mol.html#baa">氨基酸</a>（豆类蛋白）</p></section>
-<section class="nd" id="pvac"><h2>液泡</h2><p class="core">植物细胞的大仓库，常占细胞体积的大半：糖、钾、有机酸、花青素、维C，菠菜的可溶性草酸也在这里。水果主要吃的就是液泡里的细胞液。</p>
-<p>液泡里的东西大多溶于水，所以焯水、煮汤时最容易随水流失，也最容易随汁液保留（见焯水与浸泡）。植物合成的绿原酸等防御性多酚也多运到液泡里储存。</p>
-<p class="rel">连着：<a href="mol.html#pcga">绿原酸</a>（运进来存）、<a href="mol.html#poxa">草酸</a>（可溶性草酸）、<a href="cell.html#pcell">植物细胞</a>（大仓库）、<a href="sys.html#pfruit">果实</a>（糖水）、<a href="mol.html#bvc">维生素C</a>（细胞液里）</p></section>
-<section class="nd" id="penz"><h2>分隔存放的酶</h2><p class="core">多酚氧化酶、黑芥子酶和它们的底物平时不在一处，切碎才相遇：一个让切口变褐，一个造出萝卜硫素。加热到约 60–70°C 以上就失活。</p>
-<p>多酚氧化酶是植物自带的防御系统。虫咬或切开时细胞破裂，多酚类物质（绿原酸、花青素等）和多酚氧化酶在氧气参与下接触，发生氧化，这就是酶促褐变。茄子切开几分钟切面就变黑，是茄子肉里的绿原酸在酶作用下氧化。</p>
-<p>食品加工里如果留着活酶，蔬菜在储存或冷冻中会持续褐变、变味，多酚这类抗氧化物被慢慢消耗掉；而这些酶本身吃下去也会被胃酸灭活，对人体没有活性上的益处。所以菠菜、生菜这类绿叶菜收割后尽快做一次最低限度的烫漂，精准控温，瞬间钝化脂肪氧合酶和多酚氧化酶，锁住颜色和鲜度，这就是杀青。代价是损失 15%～30% 怕热的维生素C 和部分 B 族（待查），换来的是多酚保住了。</p>
-<p>多酚氧化酶的化学本质是蛋白质，无论是活酶还是杀青过的，进入胃和小肠后都会被胃酸和蛋白酶拆成氨基酸或短肽，和鸡蛋、肉类蛋白的消化产物没有区别。同样的逻辑也适用于纳豆激酶（见发酵）。</p>
-<p class="rel">连着：<a href="mol.html#psul">萝卜硫素</a>（黑芥子酶切出）、<a href="mol.html#pcga">绿原酸</a>（多酚氧化酶褐变）、<a href="org.html#bcut">切碎</a>（酶碰到底物）、<a href="cell.html#bheat">加热与水</a>（失活）</p></section>
-<div class="colh">加工与进入</div>
-<section class="nd" id="bcut"><h2>切碎</h2><p class="core">打破细胞器和细胞壁的边界，让酶碰到底物、让色素放出来。西兰花切碎静置，番茄榨汁后番茄红素更容易吸收。</p>
-<p>加工做的事都是在改细胞器和细胞壁的边界，排成离散步骤是这样：</p>
-<pre class="txt"><code>plant_cell = 细胞壁{纤维} + [叶绿体, 中央液泡, 有色体, 淀粉体, 油体/蛋白体, 细胞质基质]
-cut(细胞)        -&gt; 细胞破裂，酶碰到底物和氧气      # 多酚氧化酶褐变；黑芥子酶生成萝卜硫素
-heat(细胞, 水)   -&gt; 细胞壁软化 + 酶失活 + 水溶物进汤 # 类胡萝卜素更易放出；维C、B族流失
-add_oil(同一餐)  -&gt; 脂溶性成分有了载体              # 番茄红素、β-胡萝卜素、维K1、维E
-blanch(绿叶菜)   -&gt; 液泡里的可溶性草酸、钾、维C 部分进水
-soak(豆, 弃水)   -&gt; 低聚糖、部分矿物质和花青素进水，植酸部分减少
-ferment(大豆)    -&gt; 微生物的酶拆掉植酸和蛋白，新合成维生素K2、聚谷氨酸</code></pre>
-<p>切碎本身只是第一步：细胞破裂，酶接触底物。十字花科切碎后的酶促反应改变含硫化合物，具体需要多长时间、多少温度因品种和加工而异，西兰花的情况见萝卜硫素。</p>
-<p>市售蔬菜汁（可果美一类的野菜汁）就是切碎、烫漂、杀菌、过滤这套流程的工业版，可以拿来逐项看每一步改变了什么。工业粉碎把细胞彻底打碎，有色体里的脂溶性抗氧化剂游离出来，番茄红素、β-胡萝卜素比生吃更容易吸收；常被引用的 3.8 倍、1.5 倍是特定研究条件下的数，不能套到所有产品（待查出处）。钾（310～1400 mg）、镁（12～44 mg）这类无机物不怕榨汁和热杀菌，随细胞液进入汁里，但过滤掉的渣也带走一部分，不是全部转移。烫漂保住了叶酸（3～110 μg）和维生素K（0～34 μg），维生素K 准确说是骨钙素羧化的辅因子。维C 经过商业无菌的高温瞬时杀菌后不可逆地流失，不过这几种蔬菜本来维C 就低，胡萝卜每百克约 4 mg。铁 0.1～1.2 mg，是非血红素铁，加上草酸、又缺维C，实际很难吸收。</p>
-<p>为了顺口，大部分细胞壁残渣被滤掉了，整蔬菜那种延缓血糖上升的作用和物理饱腹感也就没了；保留果肉的产品不能说纤维全没了。每盒糖质 15.3 g（糖类 13.2 g），来自胡萝卜和番茄本身，GI 中等偏低，但液体加上缺少不溶性纤维，胃排空快，血糖波动比生嚼同量蔬菜大。所以蔬菜汁可以当普通饮品，替代不了完整的蔬菜。</p>
-<p class="rel">连着：<a href="org.html#penz">分隔存放的酶</a>（酶碰到底物）、<a href="mol.html#psul">萝卜硫素</a>（切碎静置）、<a href="mol.html#plyc">番茄红素</a>（破壁放出）</p></section>
-<section class="nd" id="bsoak"><h2>焯水与浸泡</h2><p class="core">液泡里的可溶性草酸、钾、维C 部分进水；豆子浸泡后弃水，低聚糖和部分植酸减少。</p>
-<p>焯水降低酶活，也让水溶性营养流失，最终结果看食材和工艺。冷冻菠菜是个好例子：采摘后几小时内完成清洗、焯水、瞬间冻结，锁住大部分维C、叶酸和抗氧化成分；而超市里的新鲜菠菜经过长途运输和上架堆放，营养每天都在流失。工厂标准化焯水能溶出一部分可溶性草酸，一般在三到五成，并非大部分（待查）。所以新鲜蔬菜不一定比冷冻的营养高，实际看采后时间、储存、加工和烹饪。</p>
-<p>水果走的是单体速冻（IQF）：单个果块在 −30°C 到 −40°C 快速冻结，冰晶极小，对细胞壁破坏少，颗粒不互相粘连，也跳过了罐头、果冻那种高温杀菌；水果冻前不需要像绿叶菜那样烫漂。以芒果为例常见的一组保留率是维C 约 70%–85%，β-胡萝卜素约 85%–95%，B 族约 75%–90%，矿物质和纤维接近 100%，但这组数没有对应的产品和检测条件，不能当统一数字用（待查）。站得住的结论是：冷冻产品和冷藏几天的新鲜产品相比，部分指标可能相近或更高，已有对比冷冻与新鲜果蔬的研究。实际用法三条：配料表只写水果名的优先，避开加糖的果泥；解冻流出的汁里有维C 和钾，半解冻着吃，或连汁打进奶昔、拌酸奶；−18°C 密封保存，避免反复解冻。</p>
-<p>红豆搭米饭，是提高碳水主食的做法，浸泡要不要倒水是一笔账。浸泡会损失一部分水溶性的维生素B1、B2；钾、镁、锌、铁流失约 10%–15%；花青素流失约 20%–30%，泡豆水变红就是种皮里的多酚溶出来了。另一边，植酸在肠道里会和矿物质形成很难溶解的螯合物，不倒水等于矿物质和植酸一起吃下去，吸收率会打折扣，但具体打到多少要看整餐，常见的 20% 这个数没有出处（待查）。红豆含较多小肠分解不了的低聚糖，进大肠后被菌群发酵产气导致腹胀，而它们很容易溶于水，倒掉浸泡水能明显减轻肠胃负担。所以倒不倒按口感和消化耐受决定；肠胃容易受刺激，减少低聚糖这条理由更实在，倾向倒水。</p>
-<p class="rel">连着：<a href="mol.html#pphy">植酸</a>（浸泡减少）、<a href="mol.html#poxa">草酸</a>（焯水溶出）、<a href="mol.html#bvc">维生素C</a>（也流进水）</p></section>
-<div class="colh">人体</div>
-<section class="nd" id="htr"><h2>转运蛋白</h2><p class="core">膜上只认特定分子的门。维C 靠的那个会饱和；非血红素铁要先还原成二价才进得去。</p>
-<p>要过转运蛋白这一关的不只维C。人体能从食物里吸收多种类胡萝卜素，部分转运蛋白参与它们的摄取和运输，吸收量受食物基质、烹饪、同餐脂肪、肠道消化和个体差异影响。常见的说法是人体只吸收固定的 6 至 7 种类胡萝卜素、其余排出，但实际能吸收的不止这几种，少数几种常见类胡萝卜素也不能说覆盖了全部需求。β-胡萝卜素可以在体内转化为维生素A，各种类胡萝卜素的生理作用各不相同。它们装在叶绿体和有色体里，要破壁、配油才好吸收。</p>
-<p class="rel">连着：<a href="mol.html#bvc">维生素C</a>（会饱和）、<a href="cell.html#hent">肠上皮细胞</a>（排在膜上）</p></section>
-<section class="nd" id="hmito"><h2>线粒体</h2><p class="core">C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + 约 30 个 ATP，和叶绿体那条式子正好倒过来。三羧酸循环拆碳，呼吸链把电子交给氧，铁、铜、镁、B 族都挂在这里。</p>
-<p>把人体看成输入 → 处理 → 输出：糖和脂肪酸最终都被切成 2 个碳的乙酰CoA，在线粒体里拆成 CO₂，剥下来的电子交给氧，换成 ATP，再由肌肉花掉做功。微量元素不单独列表，而是挂在它们参与的那一步上，像节点上的参数接口；铁、镁在发电线和分裂线上都要用。</p>
+<div class="top"><h1>细胞器与分子机器</h1></div>
+<article><section class="nd" id="pwall"><h2>细胞壁</h2><p class="core">由纤维素、半纤维素、果胶和木质素构成的细胞外基质，进入人体即膳食纤维。湿热使果胶降解，壁结构松解后胞内成分才能释放。</p>
+<p>细胞壁是所有植物性食物共有的结构层，主要成分为膳食纤维，也含少量钙。它在营养物释放中起屏障作用：叶绿体、有色体内的营养物须在细胞壁结构破坏后才能释放，组织破碎、加热以及与膳食脂质共同摄入（脂溶性成分经胆汁酸乳化进入混合胶束）都提高其生物可及性；不被消化的部分进入大肠，促进肠道蠕动。</p>
+<p class="rel">连着：<a href="mol.html#pce">纤维素</a>（构成）、<a href="cell.html#pcell">植物细胞</a>（细胞外基质）、<a href="tis.html#psup">支撑组织</a>（次生壁加厚）、<a href="cell.html#bheat">湿热加工</a>（果胶降解）</p></section>
+<section class="nd" id="pchlo"><h2>叶绿体</h2><p class="core">6CO₂ + 6H₂O + 光 → C₆H₁₂O₆ + 6O₂，光合固碳的细胞器。叶菜的营养密度主要来自它：K1、维E、β-胡萝卜素、叶酸、叶绿素中的 Mg²⁺。植物细胞同样有线粒体，合成的糖也经线粒体氧化。</p>
+<p>叶绿体中的类胡萝卜素及维K1、维E 均为脂溶性，并受细胞壁包裹；绿叶菜经加热、组织破碎并与膳食脂质共摄时，细胞壁与叶绿体膜结构破坏使其释放，生物可及性高于生食。维C 在叶绿体中作为抗氧化剂，保护光合机构免受活性氧损伤。</p>
+<p class="rel">连着：<a href="mol.html#pchl">叶绿素 a</a>（嵌于类囊体膜）、<a href="mol.html#pk1">维生素K1</a>（光系统 I 电子受体）、<a href="cell.html#pcell">植物细胞</a>（光合固碳）、<a href="tis.html#pmeso">叶肉</a>（富集于）、<a href="mol.html#bglu">葡萄糖</a>（卡尔文循环固碳）、<a href="all.html#bsun">日光</a>（光反应能量来源）</p></section>
+<section class="nd" id="pchro"><h2>有色体</h2><p class="core">番茄、胡萝卜、南瓜颜色的来源，储存番茄红素、β-胡萝卜素等脂溶性类胡萝卜素。</p>
+<p>这些色素为脂溶性，且包封于有色体和细胞壁内；加热和组织破碎使细胞壁与有色体膜结构破坏、色素释放，生物可及性升高，同餐的膳食脂质经胆汁酸乳化形成混合胶束，促进其吸收，因此番茄酱中番茄红素的生物利用度通常高于生番茄。β-胡萝卜素在人体内可转化为维生素A。</p>
+<p class="rel">连着：<a href="mol.html#plyc">番茄红素</a>（储存于）、<a href="sys.html#pfruit">果实</a>（果实类胡萝卜素）</p></section>
+<section class="nd" id="pamy"><h2>淀粉体</h2><p class="core">稻米、小麦、马铃薯中储存淀粉的质体，膳食碳水化合物的来源。</p>
+<p>淀粉在淀粉体中以颗粒形式存在，经水相加热糊化后易被消化酶水解，冷却后部分回生，重新变得难以消化。主食中的碳水化合物最终在线粒体中经三羧酸循环与氧化磷酸化氧化为 CO₂ 并生成 ATP（见线粒体）。</p>
+<p class="rel">连着：<a href="mol.html#pst">淀粉</a>（储存于）、<a href="sys.html#pseed">种子</a>（胚乳储淀粉）</p></section>
+<section class="nd" id="poil"><h2>油体与蛋白体</h2><p class="core">种子、豆类、坚果中储存甘油三酯与储藏蛋白的细胞器，植酸与之共存。</p>
+<p>种子需储存供萌发使用的能量和氮源，因此贮藏脂质与贮藏蛋白集中于此；为抵御动物消化，种子同时含植酸、胰蛋白酶抑制剂等抗营养因子。浸泡弃水、发芽、发酵可降解或去除其中一部分（见浸泡与烫漂、发酵）。</p>
+<p class="rel">连着：<a href="mol.html#pphy">植酸</a>（储磷形式）、<a href="sys.html#pseed">种子</a>（储脂与储藏蛋白）、<a href="mol.html#bfa">脂肪酸</a>（甘油三酯水解）、<a href="mol.html#baa">氨基酸</a>（储藏蛋白水解）</p></section>
+<section class="nd" id="pvac"><h2>液泡</h2><p class="core">植物细胞的主要储存区室，常占细胞体积大半：可溶性糖、K⁺、有机酸、花青素、维C 以及菠菜的可溶性草酸。果实的可食部分主要是液泡中的细胞液。</p>
+<p>液泡内容物多为水溶性，因此在短时湿热处理（焯水）与水煮时最易溶出至水相，汁液保留时也随之保留（见浸泡与烫漂）。植物合成的绿原酸等防御性多酚也多转运至液泡储存。</p>
+<p class="rel">连着：<a href="mol.html#pcga">绿原酸</a>（转运入液泡储存）、<a href="mol.html#poxa">草酸</a>（可溶性草酸）、<a href="cell.html#pcell">植物细胞</a>（储存区室）、<a href="sys.html#pfruit">果实</a>（可溶性糖与有机酸）、<a href="mol.html#bvc">维生素C</a>（液泡与胞质）</p></section>
+<section class="nd" id="penz"><h2>区室化的酶</h2><p class="core">多酚氧化酶、黑芥子酶与各自底物在完整组织中分属不同区室，组织破碎后才接触：前者使酚类氧化褐变，后者生成萝卜硫素。约 60–70°C 以上热变性失活。</p>
+<p>多酚氧化酶是植物固有的化学防御系统。昆虫取食或机械切割导致细胞破裂、区室化被破坏，多酚类物质（绿原酸、花青素等）与多酚氧化酶在氧参与下接触并发生氧化，即酶促褐变。茄子切面数分钟内变黑，是果肉中的绿原酸经酶促氧化所致。</p>
+<p>食品加工中若保留活性酶，蔬菜在储存或冷冻期间持续褐变、产生异味，多酚等抗氧化物质被逐渐消耗；这些酶经口摄入后也会被胃酸变性失活，对人体没有酶活性上的益处。因此菠菜、生菜等叶菜采收后尽快进行最低限度的热烫，精确控温，使脂肪氧合酶和多酚氧化酶迅速热失活，保持色泽和品质，即杀青。代价是损失 15%～30% 热不稳定的维生素C 和部分 B 族维生素（待查），换来多酚的保留。</p>
+<p>多酚氧化酶的化学本质是蛋白质，无论是否经热失活，进入胃和小肠后都会被胃酸变性、经蛋白酶水解为氨基酸或短肽，与蛋类、肉类蛋白的消化产物无异。同一逻辑也适用于纳豆激酶（见发酵）。</p>
+<p class="rel">连着：<a href="mol.html#psul">萝卜硫素</a>（黑芥子酶水解生成）、<a href="mol.html#pcga">绿原酸</a>（多酚氧化酶氧化）、<a href="org.html#bcut">组织破碎</a>（区室破坏，酶与底物接触）、<a href="cell.html#bheat">湿热加工</a>（热变性失活）</p></section>
+<section class="nd" id="bcut"><h2>组织破碎</h2><p class="core">破坏细胞壁与细胞器膜的区室化，使酶与底物接触、色素释放。十字花科组织破碎后经酶促反应生成萝卜硫素；番茄匀浆后番茄红素生物可及性升高。</p>
+<p>加工的作用均为改变细胞器与细胞壁的区室化，写成离散步骤：</p>
+<pre class="txt"><code>plant_cell = 细胞壁{膳食纤维} + [叶绿体, 中央液泡, 有色体, 淀粉体, 油体/蛋白体, 细胞质基质]
+disrupt(细胞)         -&gt; 区室化破坏, 酶与底物及 O₂ 接触        # 多酚氧化酶催化酶促褐变；黑芥子酶水解生成萝卜硫素
+moist_heat(细胞, 水)  -&gt; 果胶降解 + 酶热失活 + 水溶性成分溶出至水相 # 类胡萝卜素生物可及性升高；维C、B族溶出损失
+co_ingest_lipid(同餐) -&gt; 脂溶性成分随膳食脂质进入混合胶束    # 番茄红素、β-胡萝卜素、维K1、维E
+blanch(绿叶菜)        -&gt; 液泡中可溶性草酸、钾、维C 部分溶出至水相
+soak(豆, 弃浸泡水)    -&gt; 低聚糖、部分矿物质与花青素溶出至水相，植酸部分降低
+ferment(大豆)         -&gt; 微生物酶水解植酸与蛋白质，合成维生素K2、聚谷氨酸</code></pre>
+<p>组织破碎只是第一步：细胞区室化被破坏，酶与底物接触。十字花科蔬菜组织破碎后的酶促反应改变含硫化合物组成，所需时间与温度因品种和加工而异，西兰花见萝卜硫素。</p>
+<p>市售蔬菜汁（可果美一类的野菜汁）是组织破碎、烫漂、杀菌、过滤这套流程的工业化版本，可逐步分析每一步的影响。工业粉碎使细胞彻底破碎，有色体中的脂溶性抗氧化物游离，番茄红素、β-胡萝卜素的生物可及性高于生食；常被引用的 3.8 倍、1.5 倍为特定研究条件下的数据，不能套用到所有产品（待查出处）。钾（310～1400 mg）、镁（12～44 mg）等无机离子对压榨与热杀菌稳定，随细胞液进入汁液，但被滤除的残渣也带走一部分，并非全部转移。烫漂后叶酸（3～110 μg）与维生素K（0～34 μg）得以保留，维生素K 准确地说是骨钙素羧化的辅因子。维C 经商业无菌的高温瞬时杀菌后不可逆损失，但这几种蔬菜本身维C 含量低，胡萝卜每百克约 4 mg。铁 0.1～1.2 mg，为非血红素铁，加之草酸存在、缺少维C，实际吸收率很低。</p>
+<p>为改善口感，大部分细胞壁残渣被滤除，完整蔬菜延缓血糖上升的作用与物理饱腹感随之丧失；保留果肉的产品不能视为纤维完全去除。每盒糖质 15.3 g（糖类 13.2 g），来自胡萝卜与番茄本身，GI 中等偏低，但液态且缺少不溶性纤维，胃排空快，餐后血糖波动大于咀嚼同量蔬菜。因此蔬菜汁可作普通饮品，不能替代完整蔬菜。</p>
+<p class="rel">连着：<a href="org.html#penz">区室化的酶</a>（区室破坏，酶与底物接触）、<a href="mol.html#psul">萝卜硫素</a>（酶促生成）、<a href="mol.html#plyc">番茄红素</a>（细胞壁破坏后释放）</p></section>
+<section class="nd" id="bsoak"><h2>浸泡与烫漂</h2><p class="core">液泡中的可溶性草酸、K⁺、维C 部分溶出至水相；豆类浸泡后弃去浸泡液，可除去部分可溶性低聚糖和植酸。</p>
+<p>焯水（短时湿热处理）使酶钝化，同时使水溶性营养素溶出至水相，最终净效应取决于原料和工艺。冷冻菠菜是典型例子：采后数小时内完成清洗、烫漂和速冻，保留了大部分维C、叶酸和抗氧化成分；而超市的新鲜菠菜经过长途运输和货架存放，营养素持续降解。工业标准化烫漂可使部分可溶性草酸溶出至水相，一般为三到五成，并非大部分（待查）。因此新鲜蔬菜的营养不一定高于冷冻蔬菜，取决于采后时间、储存、加工和烹调。</p>
+<p>水果采用单体速冻（IQF）：单个果块在 −30°C 到 −40°C 快速冻结，冰晶极小，对细胞壁破坏少，颗粒不粘连，也避免了罐头、果冻那类高温杀菌；水果冻结前不需要像绿叶菜那样烫漂。以芒果为例，常见的一组保留率是维C 约 70%–85%，β-胡萝卜素约 85%–95%，B 族约 75%–90%，矿物质和纤维接近 100%，但这组数据没有对应的产品和检测条件，不能作为统一数值使用（待查）。可确定的结论是：冷冻产品与冷藏数天的新鲜产品相比，部分指标可能相近或更高，已有比较冷冻与新鲜果蔬的研究。实践上三条：优先选择配料表仅列水果名的产品，避开加糖果泥；解冻渗出液中含维C 和钾，在半解冻状态下食用，或连同渗出液加入奶昔、酸奶；−18°C 密封保存，避免反复冻融。</p>
+<p>红豆与米饭搭配用于改善碳水主食的营养组成，浸泡水是否弃去需要权衡。浸泡使部分水溶性维生素 B1、B2 溶出；钾、镁、锌、铁溶出损失约 10%–15%；花青素损失约 20%–30%，浸泡水变红即种皮多酚溶出所致。另一方面，植酸在肠道中与矿物质形成难溶螯合物，不弃浸泡水则矿物质与植酸同时摄入，吸收率下降，但下降幅度取决于整餐组成，常见的 20% 这一数值没有出处（待查）。红豆含较多小肠无法水解的低聚糖，进入大肠后经菌群发酵产气导致腹胀，而低聚糖易溶于水，弃去浸泡水可明显减轻胃肠负担。是否弃水按质地和消化耐受决定；肠胃容易受刺激，减少低聚糖摄入这一理由更重要，倾向弃水。</p>
+<p class="rel">连着：<a href="mol.html#pphy">植酸</a>（内源植酸酶水解）、<a href="mol.html#poxa">草酸</a>（可溶性草酸溶出至水相）、<a href="mol.html#bvc">维生素C</a>（水溶性溶出）</p></section>
+<section class="nd" id="htr"><h2>转运蛋白</h2><p class="core">膜上对底物具特异性的转运蛋白。维C 的转运体可饱和；非血红素铁须先还原为 Fe²⁺ 才能经二价金属转运体进入。</p>
+<p>依赖转运蛋白完成肠道吸收的不只维生素C。人体可从膳食中吸收多种类胡萝卜素，部分转运蛋白参与其摄取与转运，吸收量受食物基质、热加工、同餐膳食脂质、肠道消化及个体差异影响。常见说法认为人体只吸收固定的 6 至 7 种类胡萝卜素、其余排出，但实际可吸收的不止这几种，少数几种常见类胡萝卜素也不能覆盖全部需求。β-胡萝卜素可在体内转化为维生素A，各类胡萝卜素的生理作用各不相同。它们存在于叶绿体和有色体中，需细胞壁与质体膜结构破坏后释放（生物可及性升高），并随膳食脂质经胆汁酸乳化进入混合胶束，经肠上皮吸收后装入乳糜微粒。</p>
+<p class="rel">连着：<a href="mol.html#bvc">维生素C</a>（转运体可饱和）、<a href="cell.html#hent">肠上皮细胞</a>（表达于刷状缘膜）</p></section>
+<section class="nd" id="hmito"><h2>线粒体</h2><p class="core">C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + 约 30 个 ATP，与叶绿体的光合反应方向相反。三羧酸循环氧化碳骨架，呼吸链把电子传给 O₂；铁、铜、镁、B 族维生素都在其中作辅因子。</p>
+<p>人体能量代谢按输入 → 处理 → 输出排列：葡萄糖与脂肪酸经分解代谢最终生成二碳单位乙酰CoA，在线粒体中经三羧酸循环氧化为 CO₂，脱下的电子经电子传递链交给 O₂，与 ATP 合成偶联，ATP 再由骨骼肌水解做功。微量营养素不单独列表，按其作为辅酶、辅基或金属辅因子参与的反应步骤标注；铁、镁同时参与能量代谢与细胞增殖所需的核苷酸合成。</p>
 
-<figure class="f-energy box"><span class="tag">图 · 供能流水线与参数接口</span>
+<figure class="f-energy box"><span class="tag">图 · 产能通路与辅因子</span>
 <style>
 .f-energy{margin:2.2em 0;padding:34px 20px 18px}
 .f-energy svg{width:100%;height:auto;display:block;background-image:linear-gradient(var(--g1) 1px,transparent 1px),linear-gradient(90deg,var(--g1) 1px,transparent 1px);background-size:20px 20px;user-select:none;-webkit-user-select:none}
@@ -163,15 +162,15 @@ ferment(大豆)    -&gt; 微生物的酶拆掉植酸和蛋白，新合成维生�
 .f-energy .pin{cursor:pointer}
 .f-energy .pin:hover circle{stroke:var(--acc);stroke-width:2}
 </style>
-<svg viewBox="0 0 540 346" role="img" aria-label="供能流水线交互图：糖酵解、丙酮酸脱氢、β 氧化、三羧酸循环、电子传递链、ATP 合酶，每步下面挂着它的参数接口，可点掉；另一视图是三条供能通道随时间的占比">
+<svg viewBox="0 0 540 346" role="img" aria-label="供能流水线交互图：糖酵解、丙酮酸脱氢、β 氧化、三羧酸循环、电子传递链、ATP 合酶，每步下面挂着它的辅因子，可点掉；另一视图是三条供能途径随时间的占比">
 <defs>
 <pattern id="f-energy-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" style="stroke:var(--hbd);stroke-width:1;stroke-opacity:.6"/></pattern>
 </defs>
 <g id="f-energy-g"></g>
 </svg>
 <div class="ctl">
-<button id="f-energy-va" class="on">参数接口</button>
-<button id="f-energy-vb">三条供能通道</button>
+<button id="f-energy-va" class="on">辅因子</button>
+<button id="f-energy-vb">三条供能途径</button>
 <button id="f-energy-reset">全部插回</button>
 </div>
 <div class="ctl">
@@ -179,7 +178,7 @@ ferment(大豆)    -&gt; 微生物的酶拆掉植酸和蛋白，新合成维生�
 <label>时间 <input type="range" id="f-energy-t" min="0" max="180" step="1" value="0"><b id="f-energy-t-v"></b></label>
 </div>
 <p class="ro" id="f-energy-ro"></p>
-<figcaption>上面一行是发电主线：葡萄糖经糖酵解、丙酮酸脱氢变成乙酰CoA，脂肪酸经 β 氧化从旁边汇入三羧酸循环，电子交给电子传递链，质子回流推动 ATP 合酶。每步下面挂着它的参数接口（维生素、矿物质、肉碱、CoQ10），同一个接口挂在几步上就出现几次；点一个接口把它"拔掉"，直接用它的步骤打上斜线，只靠这些步骤供料的下游变暗，读数行列出受影响的步骤和每个葡萄糖还剩多少 ATP。最下一行是分裂线（S 期复制 DNA），铁和镁在两条线上都出现。切到"三条供能通道"按播放，看磷酸肌酸、无氧糖酵解、有氧线的占比随时间交接；秒数是常见估值，曲线形状是示意，数值不对应个人情况。</figcaption>
+<figcaption>上面一行是产能主线：葡萄糖经糖酵解、丙酮酸脱氢酶复合体生成乙酰CoA，脂肪酸经 β-氧化汇入三羧酸循环，电子经电子传递链交给 O₂，质子回流驱动 ATP 合酶。每步下方是它依赖的辅因子（维生素、矿质元素、肉碱、辅酶Q10），同一辅因子作用于几步就出现几次；点一个辅因子将其移除，直接依赖它的步骤打上斜线，仅由这些步骤供给底物的下游变暗，读数行列出受影响的步骤与每个葡萄糖剩余的 ATP。最下一行是复制通路（S 期 DNA 复制），铁和镁在两条通路中都出现。切到"三条供能途径"按播放，看磷酸肌酸、无氧糖酵解、有氧氧化的占比随时间衔接；秒数是常见估值，曲线形状是示意，数值不对应个人情况。</figcaption>
 <script>
 {
   const F = document.querySelector('.f-energy');
@@ -189,7 +188,7 @@ ferment(大豆)    -&gt; 微生物的酶拆掉植酸和蛋白，新合成维生�
   const tw = s => { let w = 0; for (const ch of s) w += /[\u3000-\u9fff\uff00-\uffef]/.test(ch) ? 10.5 : 6.4; return w; };
   const tag = (x, y, s) => '<g class="tg"><rect x="' + x + '" y="' + (y - 11) + '" width="' + (tw(s) + 12).toFixed(1) + '" height="16"/><text x="' + (x + 6) + '" y="' + (y + 1) + '">' + s + '</text></g>';
 
-  /* ---------- 数据：步骤和它挂的参数接口（照笔记的流水线） ---------- */
+  /* ---------- 数据：步骤和它挂的辅因子 ---------- */
   const STEPS = {
     glyc: { code: 'glycolysis', zh: '糖酵解', pins: ['Mg'] },
     pdh: { code: 'PDH', zh: '丙酮酸脱氢', pins: ['B1', 'B2', 'B3', 'B5'] },
@@ -204,18 +203,18 @@ ferment(大豆)    -&gt; 微生物的酶拆掉植酸和蛋白，新合成维生�
     pol: { zh: 'DNA 聚合酶', pins: ['Zn', 'Mg'] }
   };
   const PIN = {
-    Mg: ['镁', '让 ATP 以 Mg-ATP 形式工作，糖酵解也要它；分裂线里是 DNA 聚合酶辅因子'],
-    B1: ['B1', '主要在丙酮酸脱氢那一步'],
-    B2: ['B2', '变成 FAD，整条线搬电子都要用'],
-    B3: ['B3', '变成 NAD，整条线搬电子都要用'],
-    B5: ['B5', '主要在丙酮酸脱氢那一步'],
-    carn: ['肉碱', '负责把脂肪酸运进线粒体'],
-    Fe: ['铁', '在细胞色素、铁硫簇里（也负责血红蛋白运氧）；分裂线里是核糖核苷酸还原酶的辅因子'],
+    Mg: ['镁', 'ATP 以 Mg-ATP 形式参与反应，糖酵解多个激酶依赖它；在复制通路中是 DNA 聚合酶辅因子'],
+    B1: ['B1', '主要作用于丙酮酸脱氢酶复合体'],
+    B2: ['B2', '转化为 FAD，参与整条通路的电子传递'],
+    B3: ['B3', '转化为 NAD⁺，参与整条通路的电子传递'],
+    B5: ['B5', '主要作用于丙酮酸脱氢酶复合体'],
+    carn: ['肉碱', '将长链脂酰基转运入线粒体基质'],
+    Fe: ['铁', '存在于细胞色素与铁硫簇中（亦为血红蛋白载氧所需）；在复制通路中是核糖核苷酸还原酶辅因子'],
     Cu: ['铜', '在细胞色素c氧化酶'],
     Q10: ['CoQ10', '在电子传递链'],
-    Fol: ['叶酸', '提供一碳单位，合成胸腺嘧啶要用'],
-    B12: ['B12', '提供一碳单位，合成胸腺嘧啶要用'],
-    Zn: ['锌', '用于 DNA 聚合酶和大量锌指转录因子']
+    Fol: ['叶酸', '提供一碳单位，用于胸苷酸合成'],
+    B12: ['B12', '提供一碳单位，用于胸苷酸合成'],
+    Zn: ['锌', 'DNA 聚合酶与锌指转录因子的结构金属']
   };
   // 上游：糖酵解只要葡萄糖，β 氧化只要脂肪酸；三羧酸循环从丙酮酸脱氢或 β 氧化任一处进料
   const FEED = { glyc: [], beta: [], pdh: ['glyc'], tca: ['pdh', 'beta'], etc: ['tca', 'pdh', 'beta'], atps: ['etc'] };
@@ -237,7 +236,7 @@ ferment(大豆)    -&gt; 微生物的酶拆掉植酸和蛋白，新合成维生�
     return { st, dv, glucose, fat };
   }
 
-  /* 三条供能通道的占比（玩具模型：磷酸肌酸约 10 秒，无氧糖酵解 1–2 分钟，之后有氧） */
+  /* 三条供能途径的占比（玩具模型：磷酸肌酸约 10 秒，无氧糖酵解 1–2 分钟，之后有氧） */
   function shares(t) {
     const pc = 1 / (1 + Math.exp((t - 8) / 2.5));
     const gly = (1 - Math.exp(-t / 4)) / (1 + Math.exp((t - 100) / 16));
@@ -290,7 +289,7 @@ ferment(大豆)    -&gt; 微生物的酶拆掉植酸和蛋白，新合成维生�
   function render() {
     const E = evalPipe(off), st = E.st, sh = shares(t);
     let s = strip(24, 8, [1, 3]);
-    s += tag(24, 56, view === 'a' ? '发电线' : '供能通道 · t = ' + fmtT(t));
+    s += tag(24, 56, view === 'a' ? '产能主线' : '供能途径 · t = ' + fmtT(t));
     const okC = 'var(--ink)', dimC = 'var(--faint)';
     const flow = k => st[k] === 'ok' ? okC : dimC;
     // 输入
@@ -329,10 +328,10 @@ ferment(大豆)    -&gt; 微生物的酶拆掉植酸和蛋白，新合成维生�
         s += '<line x1="' + x + '" y1="' + (BY + BH) + '" x2="' + x + '" y2="' + yl + '" style="stroke:var(--rule);stroke-width:1"/>';
         pins.forEach((p, i) => { s += pin(p, x, BY + BH + 18 + i * 17); });
       }
-      // 分裂线
+      // 复制通路
       const DY = 312;
       s += '<line x1="24" y1="' + (DY - 26) + '" x2="516" y2="' + (DY - 26) + '" style="stroke:var(--line);stroke-width:1;stroke-dasharray:2 3"/>';
-      s += '<text class="mono" x="24" y="' + (DY - 12) + '">分裂线 · S 期复制 DNA（要发电线产的 ATP、GTP）</text>';
+      s += '<text class="mono" x="24" y="' + (DY - 12) + '">复制通路 · S 期复制 DNA（消耗产能主线生成的 ATP、GTP）</text>';
       const DX = { one: [24, 118], rnr: [230, 106], pol: [386, 76] };
       for (const k in DX) {
         const x = DX[k][0], w = DX[k][1], b = E.dv[k] === 'blocked';
@@ -367,15 +366,15 @@ ferment(大豆)    -&gt; 微生物的酶拆掉植酸和蛋白，新合成维生�
       [0, 50, 100].forEach(v => { s += '<text class="mono" x="' + (X0 - 6) + '" y="' + (Yv(v / 100) + 4) + '" text-anchor="end">' + v + '%</text>'; });
       // 通道名
       s += '<text class="zh" x="' + (X(1.5)) + '" y="' + (Y1 - 8) + '" style="fill:var(--ink);font-size:11px">磷酸肌酸</text>';
-      s += '<text class="zh" x="' + X(34) + '" y="' + Yv(0.42) + '" style="fill:var(--ink)">无氧糖酵解（产乳酸）</text>';
-      s += '<text class="zh" x="' + X(128) + '" y="' + Yv(0.55) + '" style="fill:var(--ink)">有氧线</text>';
+      s += '<text class="zh" x="' + X(34) + '" y="' + Yv(0.42) + '" style="fill:var(--ink)">无氧糖酵解（生成乳酸）</text>';
+      s += '<text class="zh" x="' + X(128) + '" y="' + Yv(0.55) + '" style="fill:var(--ink)">有氧氧化</text>';
       // 时间光标
       const cx = X(t);
       s += '<line x1="' + cx + '" y1="' + Y0 + '" x2="' + cx + '" y2="' + Y1 + '" style="stroke:var(--acc);stroke-width:1.4"/>';
       s += '<circle cx="' + cx + '" cy="' + Yv(sh.pc).toFixed(1) + '" r="3.5" style="fill:var(--acc)"/>';
       s += '<circle cx="' + cx + '" cy="' + Yv(sh.pc + sh.gly).toFixed(1) + '" r="3.5" style="fill:var(--hbd)"/>';
       s += '<text class="mono" x="' + (t > 150 ? cx - 5 : cx + 5) + '" y="' + (Y0 + 14) + '" text-anchor="' + (t > 150 ? 'end' : 'start') + '" style="fill:var(--ink)">' + fmtT(t) + '</text>';
-      s += '<text class="mono" x="24" y="' + (Y0 - 12) + '">上面一行：红 = 无氧糖酵解的份额，绿 = 有氧线的份额</text>';
+      s += '<text class="mono" x="24" y="' + (Y0 - 12) + '">上面一行：红 = 无氧糖酵解的份额，绿 = 有氧氧化的份额</text>';
     }
     G.innerHTML = s;
     readout(E, sh);
@@ -386,25 +385,25 @@ ferment(大豆)    -&gt; 微生物的酶拆掉植酸和蛋白，新合成维生�
   function readout(E, sh) {
     const ro = $('ro');
     if (view === 'b') {
-      const lead = sh.pc >= sh.gly && sh.pc >= sh.aer ? '磷酸肌酸' : sh.gly >= sh.aer ? '无氧糖酵解' : '有氧线';
-      ro.innerHTML = 't = ' + fmtT(t) + ' · 磷酸肌酸 ' + pct(sh.pc) + ' · 无氧糖酵解 ' + pct(sh.gly) + ' · 有氧 ' + pct(sh.aer) + ' · 现在主要靠' + lead +
-        '<span>磷酸肌酸约撑 10 秒，无氧糖酵解撑 1–2 分钟（产乳酸），之后主要靠有氧线（常见估值；占比曲线是示意）</span>' +
-        '<span>乳酸在糖酵解通量高时形成，可以被别的组织拿去用，不是"缺氧产生的废物"</span>';
+      const lead = sh.pc >= sh.gly && sh.pc >= sh.aer ? '磷酸肌酸' : sh.gly >= sh.aer ? '无氧糖酵解' : '有氧氧化';
+      ro.innerHTML = 't = ' + fmtT(t) + ' · 磷酸肌酸 ' + pct(sh.pc) + ' · 无氧糖酵解 ' + pct(sh.gly) + ' · 有氧 ' + pct(sh.aer) + ' · 当前主要依赖' + lead +
+        '<span>磷酸肌酸约维持 10 秒，无氧糖酵解维持 1–2 分钟（生成乳酸），之后以有氧氧化为主（常见估值；占比曲线是示意）</span>' +
+        '<span>乳酸在糖酵解通量高时生成，可被其他组织氧化或经糖异生利用，并非"缺氧的废物"</span>';
       return;
     }
     if (!off.size) {
-      ro.innerHTML = '全部插着 · 每个葡萄糖约得 30–32 ATP（常见估值）· 脂肪酸线可走' +
-        '<span>点一个参数接口把它拔掉，看哪几步被卡住；同一个接口挂在几步上就会出现几次</span>';
+      ro.innerHTML = '全部辅因子充足 · 每个葡萄糖约生成 30–32 ATP（常见估值）· β-氧化通路畅通' +
+        '<span>点一个辅因子将其移除，看哪些步骤受阻；同一辅因子作用于几步就出现几次</span>';
       return;
     }
     const names = [...off].map(p => PIN[p][0]).join('、');
     const blk = ORDER.filter(k => E.st[k] === 'blocked').map(NAMEZH), stv = ORDER.filter(k => E.st[k] === 'starved').map(NAMEZH);
     const dvb = Object.keys(DIV).filter(k => E.dv[k] === 'blocked').map(k => DIV[k].zh);
-    let h = '拔掉：' + names + ' · 直接卡住：' + (blk.length ? blk.join('、') : '无') + (stv.length ? ' · 下游没料：' + stv.join('、') : '') + (dvb.length ? ' · 分裂线：' + dvb.join('、') : '');
-    h += '<span>葡萄糖：' + (E.glucose === 31 ? '全通，约 30–32 ATP' : E.glucose === 2 ? '只剩糖酵解的 2 ATP' : '糖酵解也停了，0') + ' · 脂肪酸：' + (E.fat ? '可走（三羧酸循环还能从 β 氧化进料）' : '断') + '（示意）</span>';
+    let h = '移除：' + names + ' · 直接受阻：' + (blk.length ? blk.join('、') : '无') + (stv.length ? ' · 下游缺底物：' + stv.join('、') : '') + (dvb.length ? ' · 复制通路：' + dvb.join('、') : '');
+    h += '<span>葡萄糖：' + (E.glucose === 31 ? '全部通畅，约 30–32 ATP' : E.glucose === 2 ? '仅剩糖酵解的 2 ATP' : '糖酵解亦受阻，0') + ' · 脂肪酸：' + (E.fat ? '通畅（三羧酸循环仍可接收 β-氧化的乙酰CoA）' : '断') + '（示意）</span>';
     const roles = [...off].map(p => PIN[p][0] + '：' + PIN[p][1]);
     h += '<span>' + roles.join('；') + '</span>';
-    if (off.has('Fe') || off.has('Mg')) h += '<span>铁、镁两条线都用：分裂所需的 ATP 和 GTP 就是发电线的产出，所以缺铁、缺镁可能同时表现为乏力和修复慢</span>';
+    if (off.has('Fe') || off.has('Mg')) h += '<span>铁、镁同时作用于两条通路：复制所需的 ATP 与 GTP 来自产能主线，因此铁、镁缺乏可同时表现为疲劳与组织修复迟缓</span>';
     ro.innerHTML = h;
   }
   function ui() {
@@ -454,20 +453,20 @@ ferment(大豆)    -&gt; 微生物的酶拆掉植酸和蛋白，新合成维生�
 
 <pre class="txt"><code>glycolysis(葡萄糖 C6)  -&gt; 2 丙酮酸 C3 + 2 ATP + 2 NADH       [胞质, 需 镁]
 PDH(丙酮酸)            -&gt; 乙酰CoA C2 + CO₂ + NADH              [需 B1, B2, B3, B5]
-beta_ox(脂肪酸 Cn)     -&gt; 每轮切下一个 乙酰CoA C2              [需 肉碱 运进线粒体, B2, B3]
+beta_ox(脂肪酸 Cn)     -&gt; 每轮生成一分子 乙酰CoA C2           [需 肉碱 转运入线粒体基质, B2, B3]
 TCA(乙酰CoA)           -&gt; 2 CO₂ + 3 NADH + 1 FADH₂ + 1 GTP
-ETC(NADH, FADH₂, O₂)   -&gt; H₂O + 膜两侧质子浓度差               [需 铁(细胞色素/铁硫簇), 铜, CoQ10]
-ATP_synthase(质子回流) -&gt; ADP + Pi =&gt; ATP                      [ATP 实际以 Mg-ATP 形式工作]</code></pre>
-<p>PDH 是丙酮酸脱氢，beta_ox 是脂肪酸的 β 氧化，TCA 是三羧酸循环，ETC 是电子传递链。碳链就沿这条线被拆掉：乙酰CoA 进三羧酸循环变成 CO₂，电子装进 NADH，交给氧气生成水，途中泵出的质子回流推动 ATP 合酶转动造 ATP。一个葡萄糖约得 30–32 ATP（常见估值），废物输出是 CO₂、H₂O 和热量。</p>
-<p>微量营养素的挂点：B1、B5 主要在丙酮酸脱氢那一步；B2 变成 FAD、B3 变成 NAD，整条线搬电子都要用；铁在细胞色素和铁硫簇里，也负责血红蛋白运氧；铜在细胞色素c氧化酶；CoQ10 在电子传递链；肉碱把脂肪酸运进线粒体；镁让 ATP 以 Mg-ATP 形式工作。电子传递链会漏出少量自由基（ROS），硒通过谷胱甘肽过氧化物酶参与清理。</p>
-<p>这些参数按化学身份分两大类：无机离子（见离子）和维生素。维生素是按人体营养功能划出来的一类，不是一个化学结构家族；A、B、C、D、E、K 是历史命名，字母顺序不表示结构或作用相近。从有机化学看，它们跨了醇、醛、酸、固醇、醌好几种完全不同的官能团，维C 是个小分子，B12 却含配位结合的钴；光 B 族内部结构就差异巨大。下表只记长什么样、挂在哪一步：</p>
+ETC(NADH, FADH₂, O₂)   -&gt; H₂O + 跨线粒体内膜质子梯度          [需 铁(细胞色素/铁硫簇), 铜, CoQ10]
+ATP_synthase(质子回流) -&gt; ADP + Pi =&gt; ATP                      [ATP 以 Mg-ATP 复合物形式作为底物]</code></pre>
+<p>PDH 为丙酮酸脱氢酶复合体催化的氧化脱羧，beta_ox 为脂肪酸 β 氧化，TCA 为三羧酸循环，ETC 为电子传递链。碳骨架沿此途径被氧化：乙酰CoA 进入三羧酸循环生成 CO₂，电子以 NADH 形式携带，经电子传递链最终还原 O₂ 生成 H₂O，传递过程中泵出的质子经 ATP 合酶回流，驱动其旋转合成 ATP。每分子葡萄糖约生成 30–32 ATP（常用估值），终产物为 CO₂、H₂O 与热。</p>
+<p>微量营养素的作用位点：B1、B5 主要作用于丙酮酸脱氢酶复合体；B2 转化为 FAD、B3 转化为 NAD，在整条途径中作为电子载体；铁位于细胞色素与铁硫簇，也是血红蛋白结合运输 O₂ 所必需；铜位于细胞色素c氧化酶；CoQ10 在电子传递链中传递电子；肉碱介导脂肪酸转运入线粒体；镁使 ATP 以 Mg-ATP 形式参与反应。电子传递链会产生少量活性氧（ROS），硒作为谷胱甘肽过氧化物酶的组分参与其清除。</p>
+<p>这些辅因子按化学身份分为两大类：无机离子（见离子）与维生素。维生素是按人体营养功能划定的类别，并非一个化学结构家族；A、B、C、D、E、K 为历史命名，字母顺序不反映结构或功能相近。按有机化学分类，它们分属醇、醛、酸、固醇、醌等完全不同的官能团类别，维C 为小分子，B12 则含配位结合的钴；B 族内部结构差异也很大。下表只列化学结构与作用环节：</p>
 <div class="tw"><table>
 <thead>
 <tr class="header">
 <th>维生素</th>
 <th>化学身份</th>
 <th>分子式</th>
-<th>挂在哪一步</th>
+<th>作用环节</th>
 </tr>
 </thead>
 <tbody>
@@ -475,102 +474,102 @@ ATP_synthase(质子回流) -&gt; ADP + Pi =&gt; ATP                      [ATP �
 <td>A（视黄醇）</td>
 <td>不饱和一元醇：β-紫罗兰酮环 + 带四个双键的类异戊二烯侧链</td>
 <td>C₂₀H₃₀O</td>
-<td>不在供能线上；视黄醛是视觉光转导里的光敏发色团</td>
+<td>不参与能量代谢途径；视黄醛是视觉光转导中的光敏发色团</td>
 </tr>
 <tr class="even">
 <td>D3（胆钙化醇）</td>
 <td>开环类固醇，活性代谢物结合维生素D受体、调控基因表达</td>
 <td>C₂₇H₄₄O</td>
-<td>不在供能线上；镁参与维生素D代谢，光照那条线见维生素D3</td>
+<td>不参与能量代谢途径；镁参与维生素D代谢，皮肤光合成见维生素D3</td>
 </tr>
 <tr class="odd">
 <td>E（α-生育酚）</td>
-<td>酚类：苯并二氢吡喃环 + 饱和 16 碳侧链，环上酚羟基供氢抵御自由基</td>
+<td>酚类：苯并二氢吡喃环 + 饱和 16 碳侧链，环上酚羟基供氢淬灭自由基</td>
 <td>C₂₉H₅₀O₂</td>
-<td>不挂在某一步上，守在细胞膜里，保护膜中的多不饱和脂肪酸</td>
+<td>不作用于特定反应步骤，定位于细胞膜脂质双层，保护膜中多不饱和脂肪酸免于过氧化</td>
 </tr>
 <tr class="even">
 <td>K1（叶绿醌）</td>
-<td>萘醌衍生物，K1、K2 共享萘醌核心、侧链不同</td>
+<td>萘醌衍生物，K1、K2 共享萘醌母核、侧链不同</td>
 <td>C₃₁H₄₆O₂</td>
-<td>不在供能线上；参与若干蛋白质的羧化</td>
+<td>不参与能量代谢途径；参与若干蛋白质的 γ-羧化</td>
 </tr>
 <tr class="odd">
 <td>B1（硫胺素）</td>
 <td>嘧啶环 + 噻唑环</td>
 <td>—</td>
-<td>丙酮酸脱氢（PDH）</td>
+<td>丙酮酸脱氢酶复合体（PDH）</td>
 </tr>
 <tr class="even">
 <td>B2（核黄素）</td>
 <td>异咯嗪三环系统</td>
 <td>—</td>
-<td>变成 FAD：PDH、β 氧化、TCA、电子传递链，整条线搬电子</td>
+<td>转化为 FAD：PDH、β 氧化、TCA、电子传递链中的电子载体</td>
 </tr>
 <tr class="odd">
 <td>B3（烟酸）</td>
 <td>吡啶衍生物（吡啶-3-羧酸）</td>
 <td>—</td>
-<td>变成 NAD：同上，整条线搬电子</td>
+<td>转化为 NAD：同上，全途径电子载体</td>
 </tr>
 <tr class="even">
 <td>B5（泛酸）</td>
 <td>泛解酸与 β-丙氨酸以酰胺键相连，是辅酶A 的组成部分</td>
 <td>—</td>
-<td>丙酮酸脱氢（PDH）</td>
+<td>丙酮酸脱氢酶复合体（PDH）</td>
 </tr>
 <tr class="odd">
 <td>B12（钴胺素）</td>
 <td>咕啉环，中心结合钴离子</td>
 <td>—</td>
-<td>分裂线：一碳单位，合成胸腺嘧啶</td>
+<td>细胞增殖：一碳单位代谢，胸腺嘧啶核苷酸合成</td>
 </tr>
 <tr class="even">
 <td>叶酸</td>
 <td>蝶啶环 + 对氨基苯甲酸 + 谷氨酸</td>
 <td>—</td>
-<td>分裂线：一碳单位，合成胸腺嘧啶</td>
+<td>细胞增殖：一碳单位代谢，胸腺嘧啶核苷酸合成</td>
 </tr>
 <tr class="odd">
 <td>C（抗坏血酸）</td>
 <td>己糖衍生物，类似葡萄糖的六碳结构，含烯二醇基团，可作还原剂</td>
 <td>C₆H₈O₆</td>
-<td>不在这两条线上；剂量和吸收见维生素C</td>
+<td>不参与上述两条途径；剂量与吸收见维生素C</td>
 </tr>
 </tbody>
 </table></div>
-<p>维生素E 的食物来源里有鸡蛋，含量随饲料和产品变。脂溶性维生素和同餐脂肪一起吃吸收更好，这个方向成立；但蛋黄里的 E 是否一定比片剂更易吸收，还没有对应数据（待查）。</p>
-<p class="rel">连着：<a href="mol.html#bglu">葡萄糖</a>（烧成 ATP）、<a href="mol.html#bfe">铁</a>（铁硫簇传电子）、<a href="mol.html#hacoa">乙酰CoA</a>（三羧酸循环）、<a href="mol.html#hatp">ATP</a>（产出）、<a href="cell.html#hrbc">红细胞</a>（送氧）、<a href="cell.html#hfib">肌纤维</a>（慢缩肌多）</p></section>
-<section class="nd" id="hribo"><h2>核糖体</h2><p class="core">按 mRNA 的配方把氨基酸串成蛋白，缺的那一种决定能装多少。</p>
-<p>这就是蛋白质质量看氨基酸组成的原因：任何一种必需氨基酸不够，核糖体就在那里停下，其余氨基酸再多也装不成完整的蛋白。</p>
-<p class="rel">连着：<a href="mol.html#baa">氨基酸</a>（按配方装配）、<a href="cell.html#hfib">肌纤维</a>（塞进收缩蛋白）、<a href="all.html#htrain">训练与恢复</a>（恢复期合成）</p></section>
-<section class="nd" id="hnuc"><h2>细胞核</h2><p class="core">分裂的瓶颈在 DNA 复制：叶酸和 B12 供一碳单位，铁把造 RNA 的原料改成造 DNA 的，锌、镁给聚合酶。</p>
-<pre class="txt"><code>G1 期长大     需要 氨基酸
-S 期复制 DNA  胸腺嘧啶 &lt;- 一碳单位        [叶酸, B12]
-              核糖核苷酸 -&gt; 脱氧核糖核苷酸 [铁：核糖核苷酸还原酶]
-              DNA 聚合酶                  [锌, 镁]；锌指转录因子 [锌]
-M 期分离      纺锤体微管反复组装、拆解      [耗 GTP]</code></pre>
-<p>叶酸和 B12 提供合成胸腺嘧啶要用的一碳单位，缺乏时分裂最快的细胞先出问题，例如巨幼细胞性贫血。铁是核糖核苷酸还原酶的辅因子，负责把造 RNA 的原料改成造 DNA 的原料。锌用于 DNA 聚合酶和大量锌指转录因子，镁是聚合酶的辅因子。纺锤体微管反复组装、拆解要消耗 GTP，G1 期细胞长大需要氨基酸。</p>
-<p>下面这张图是 DNA 复制叉加分裂后期的细胞。S 期（DNA 复制）和 M 期（纺锤体分离）画在一起只为一张图看全，时间上是先复制、后分离。</p>
+<p>维生素E 的膳食来源包括鸡蛋，含量随饲料与产品而异。脂溶性维生素与同餐膳食脂质共摄时，经胆汁酸乳化进入混合胶束，吸收率更高，这一方向成立；但蛋黄中的维生素E 是否比片剂生物利用度更高，尚无对应数据（待查）。</p>
+<p class="rel">连着：<a href="mol.html#bglu">葡萄糖</a>（氧化磷酸化产 ATP）、<a href="mol.html#bfe">铁</a>（铁硫簇电子传递）、<a href="mol.html#hacoa">乙酰CoA</a>（三羧酸循环）、<a href="mol.html#hatp">ATP</a>（产出）、<a href="cell.html#hrbc">红细胞</a>（供 O₂）、<a href="cell.html#hfib">肌纤维</a>（I 型纤维富集）</p></section>
+<section class="nd" id="hribo"><h2>核糖体</h2><p class="core">按 mRNA 的密码子顺序把氨基酸聚合成多肽，限制性氨基酸决定合成上限。</p>
+<p>蛋白质合成持续进行：组织损伤时需要纤维蛋白聚合成网封闭创面；O₂ 的全身运输需要红细胞中的血红蛋白；抗阻训练后肌纤维修复需要合成新的收缩蛋白。这些蛋白均在核糖体上按 mRNA 编码顺序翻译合成。</p><p>因此蛋白质质量取决于氨基酸组成：任何一种必需氨基酸供应不足，翻译即在对应密码子处停滞，其余氨基酸再多也无法合成完整肽链。</p>
+<p class="rel">连着：<a href="mol.html#baa">氨基酸</a>（按 mRNA 翻译）、<a href="cell.html#hfib">肌纤维</a>（合成肌原纤维蛋白）、<a href="all.html#htrain">训练与恢复</a>（恢复期蛋白合成）</p></section>
+<section class="nd" id="hnuc"><h2>细胞核</h2><p class="core">细胞增殖的限速环节在 DNA 复制：叶酸和 B12 提供一碳单位，铁是核糖核苷酸还原酶的辅因子，锌、镁是 DNA 聚合酶的辅因子。</p>
+<pre class="txt"><code>G1 期 细胞生长      需要 氨基酸
+S 期 DNA 复制       胸腺嘧啶 &lt;- 一碳单位        [叶酸, B12]
+                    核糖核苷酸 -&gt; 脱氧核糖核苷酸 [铁：核糖核苷酸还原酶]
+                    DNA 聚合酶                  [锌, 镁]；锌指转录因子 [锌]
+M 期 染色体分离     纺锤体微管动态组装、解聚      [消耗 GTP]</code></pre>
+<p>叶酸和 B12 为胸腺嘧啶合成提供一碳单位，缺乏时增殖最快的细胞最先受影响，例如巨幼细胞性贫血。铁是核糖核苷酸还原酶的辅因子，催化核糖核苷酸还原为脱氧核糖核苷酸，即将 RNA 合成前体转化为 DNA 合成前体。锌用于 DNA 聚合酶和大量锌指转录因子，镁是聚合酶的辅因子。纺锤体微管的动态组装与解聚消耗 GTP，G1 期细胞生长需要氨基酸。</p>
+<p>下图为 DNA 复制叉与分裂后期细胞。S 期（DNA 复制）和 M 期（纺锤体介导的染色体分离）画在同一张图中只为便于对照，时间上先复制、后分离。</p>
 
 <figure class="orig"><img src="../orig/energy-dna.svg" alt="DNA 复制与有丝分裂" loading="lazy"><figcaption>DNA 复制与有丝分裂</figcaption></figure>
 
-<p>放大一层看：细胞分化成组织，组织构成器官，但身体里还有细胞外基质这类非细胞成分。多数体细胞靠有丝分裂增殖，生殖细胞靠减数分裂形成；不同组织更新快慢相差很大，复制、分离、分裂都受细胞周期检查点和一串蛋白信号管着。叶酸、B12、铁、锌各自在上面那串步骤里起作用，这说明的是它们在哪一步被用到，不是补了就能清除突变或直接控制分裂。</p>
-<p>分裂所需的 ATP 和 GTP 就是发电线的产出，铁和镁又在两条线上都要用，所以缺铁、缺镁可能同时表现为乏力和修复慢。</p>
-<p class="rel">连着：<a href="mol.html#bfe">铁</a>（造 DNA 原料）、<a href="mol.html#hfol">叶酸</a>（一碳单位）、<a href="cell.html#hsat">卫星细胞</a>（分裂）</p></section>
-<section class="nd" id="hsarc"><h2>肌节</h2><p class="core">肌动蛋白细丝和肌球蛋白粗丝交错排列。Ca²⁺ 露出结合位点后，肌球蛋白头一抓、一扭、一松，五步一循环把细丝往中间拉。</p>
-<p>肌肉是 ATP 的最终用户：肌球蛋白头水解 ATP 拉动肌动蛋白做功，Ca²⁺ 触发收缩；放松也耗 ATP，因为钙泵要把 Ca²⁺ 收回肌质网。</p>
-<p>肌动蛋白的单体是球形的 G-actin，聚合成双螺旋的纤维状 F-actin，构成细肌丝；细肌丝上还有原肌球蛋白和肌钙蛋白复合物，负责盖住或露出结合位点。肌球蛋白由两条重链加四条轻链共六条链组成，两条重链缠成二聚体，组成粗肌丝；头部有 ATP 水解酶活性和肌动蛋白结合位点。</p>
-<pre class="txt"><code>1 钙离子结合：动作电位 → 肌质网放出 Ca²⁺ → Ca²⁺ 结合肌钙蛋白 C → 原肌球蛋白移位，露出肌动蛋白上的结合位点
-2 横桥结合：  头部带着 ADP + Pi，搭上肌动蛋白形成横桥
-3 摆动划水：  放出 Pi 和 ADP → 头部扭转（动力构象改变）→ 细肌丝被拉向肌节中心（Z 盘向内移）
-4 结合解离：  结合一个新 ATP → 头部从肌动蛋白上松开
-5 ATP 水解：  ATP → ADP + Pi，头部复位，回到第 2 步</code></pre>
-<p>ATP 在第 4 步的作用是松手，不是用力；用力的那一下靠的是第 5 步预先存进头部的能量。这也解释了放松为什么同样要花 ATP：没有 ATP，头部松不开，钙也泵不回去。</p>
-<p class="rel">连着：<a href="mol.html#hatp">ATP</a>（松手靠它）、<a href="mol.html#hion">离子</a>（Ca²⁺ 触发收缩）、<a href="cell.html#hfib">肌纤维</a>（串成）</p></section>
-<section class="nd" id="hsyn"><h2>突触</h2><p class="core">神经元之间传信号的地方。同一种递质，受体亚型不同效果就不同，调质不是全局开关。</p>
-<p>递质的效应受扩散范围、受体亚型和回路当时的状态共同决定，比如多巴胺在不同受体通路里的作用并不相同。所以凡是“某物质升高 → 情绪变好”这种单链推断，都要打问号。</p>
-<p class="rel">连着：<a href="mol.html#htyr">酪氨酸</a>（多巴胺原料）、<a href="mol.html#h5ht">血清素</a>（递质）、<a href="cell.html#hneu">神经元</a>（连着）</p></section></article>
+<p>在组织层面：细胞分化形成组织，组织构成器官，此外还有细胞外基质等非细胞成分。多数体细胞通过有丝分裂增殖，生殖细胞通过减数分裂形成；不同组织的更新速率差异很大，复制、分离和分裂都受细胞周期检查点和一系列蛋白信号调控。叶酸、B12、铁、锌分别作用于上述步骤，这说明的是它们在哪一步被利用，不意味着补充即可清除突变或直接调控分裂。</p>
+<p>分裂所需的 ATP 和 GTP 来自能量代谢（三羧酸循环与氧化磷酸化），铁和镁同时参与能量代谢与 DNA 合成，所以缺铁、缺镁可能同时表现为乏力和修复迟缓。</p>
+<p class="rel">连着：<a href="mol.html#bfe">铁</a>（核糖核苷酸还原酶）、<a href="mol.html#hfol">叶酸</a>（一碳单位）、<a href="cell.html#hsat">卫星细胞</a>（增殖）</p></section>
+<section class="nd" id="hsarc"><h2>肌节</h2><p class="core">肌动蛋白细丝与肌球蛋白粗丝交错排列。Ca²⁺ 结合肌钙蛋白、暴露结合位点后，肌球蛋白头经结合、动力冲程、解离、复位的横桥循环牵拉细丝滑行。</p>
+<p>骨骼肌是 ATP 的终端消耗者：肌球蛋白头部水解 ATP，驱动其与肌动蛋白相对滑动做功，Ca²⁺ 触发收缩；舒张同样消耗 ATP，因为钙泵须将 Ca²⁺ 主动转运回肌质网。</p>
+<p>肌动蛋白单体为球状 G-actin，聚合为双螺旋纤维状 F-actin，构成细肌丝；细肌丝上还有原肌球蛋白与肌钙蛋白复合物，调控肌动蛋白上肌球蛋白结合位点的遮蔽与暴露。肌球蛋白由两条重链和四条轻链共六条多肽链组成，两条重链缠绕成二聚体，组装为粗肌丝；头部具有 ATP 酶活性与肌动蛋白结合位点。</p>
+<pre class="txt"><code>1 Ca²⁺ 结合：  动作电位 → 肌质网释放 Ca²⁺ → Ca²⁺ 结合肌钙蛋白 C → 原肌球蛋白移位，暴露肌动蛋白上的结合位点
+2 横桥形成：  头部结合 ADP + Pi，与肌动蛋白结合形成横桥
+3 动力冲程：  释放 Pi 和 ADP → 头部构象改变 → 细肌丝被拉向肌节中心（Z 盘向内移）
+4 横桥解离：  结合一分子新 ATP → 头部与肌动蛋白解离
+5 ATP 水解：  ATP → ADP + Pi，头部恢复预备构象，回到第 2 步</code></pre>
+<p>ATP 在第 4 步的作用是使横桥解离，而非驱动动力冲程；动力冲程的能量来自第 5 步 ATP 水解后储存在头部构象中的能量。这也解释了舒张同样需要 ATP：缺乏 ATP 时横桥无法解离，Ca²⁺ 也无法泵回肌质网。</p>
+<p class="rel">连着：<a href="mol.html#hatp">ATP</a>（横桥解离）、<a href="mol.html#hion">离子</a>（Ca²⁺ 触发收缩）、<a href="cell.html#hfib">肌纤维</a>（串联成肌原纤维）</p></section>
+<section class="nd" id="hsyn"><h2>突触</h2><p class="core">神经元之间的信号传递部位。同一递质作用于不同受体亚型效应不同，调质并非全局性开关。</p>
+<p>神经递质的效应由扩散范围、受体亚型与回路当时的状态共同决定，例如多巴胺经不同受体通路介导的效应并不相同。因此“某物质升高 → 情绪改善”这类单链推断都需存疑。</p>
+<p class="rel">连着：<a href="mol.html#htyr">酪氨酸</a>（多巴胺前体）、<a href="mol.html#h5ht">血清素</a>（神经递质）、<a href="cell.html#hneu">神经元</a>（突触连接）</p></section></article>
 <nav class="pn"><a href="mol.html"><span>←</span>分子</a><a class="n" href="cell.html"><span>→</span>细胞</a></nav>
 </main>
 </body>

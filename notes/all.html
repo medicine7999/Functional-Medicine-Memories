@@ -5,20 +5,22 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>整体与生活 · 生活系统</title>
 <meta name="claude:search" content="生活系统大图的一层：按植物、加工与进入、人体三列，每个节点一段笔记，点大图里的圆直接跳到这里。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;
---paper:#0c0b12;--ink:#e9e8f1;--mute:#9a97ad;--faint:#625f75;
---rule:rgba(233,232,241,.18);--line:rgba(233,232,241,.08);--plane:rgba(255,255,255,.035);
---g1:rgba(255,255,255,.035);--acc:#b1a6ff;--accfill:#6f5ce8;--accink:#fff;
---hov:rgba(177,166,255,.10);--glow:rgba(177,166,255,.45);--link:#c3baff;--hin:#7fa8e6;--hbd:#e06d7b;--hfl:#86c9a0}
+--paper:#0a0a0a;--ink:#e6dfcc;--mute:#8f8b80;--faint:#55534d;
+--rule:rgba(230,223,204,.2);--line:rgba(230,223,204,.09);--plane:rgba(230,223,204,.045);
+--g1:rgba(230,223,204,.025);--acc:#e3b15f;--accfill:#b98a3e;--accink:#0a0a0a;
+--hov:rgba(227,177,95,.10);--glow:transparent;--link:#d9b26a;--hin:#6fc3d6;--hbd:#e08a72;--hfl:#93c47d}
 :root[data-gn=light]{color-scheme:light;
---paper:#f6f5f9;--ink:#17151f;--mute:#5f5c6f;--faint:#a19eb0;
---rule:rgba(23,21,31,.22);--line:rgba(23,21,31,.09);--plane:rgba(23,21,31,.035);
---g1:rgba(40,30,90,.06);--acc:#5a48d8;--accfill:#6a58e6;
---hov:rgba(106,88,230,.09);--glow:transparent;--link:#4a3ac9;--hin:#2f6fc0;--hbd:#c0303f;--hfl:#2f8a55}
+--paper:#efe6d2;--ink:#2b2418;--mute:#6b5f4c;--faint:#a3957c;
+--rule:rgba(43,36,24,.25);--line:rgba(43,36,24,.1);--plane:rgba(43,36,24,.045);
+--g1:rgba(43,36,24,.04);--acc:#9a6b1f;--accfill:#a8772a;--accink:#fbf5e6;
+--hov:rgba(154,107,31,.09);--glow:transparent;--link:#8a5a14;--hin:#2f7f92;--hbd:#b3563d;--hfl:#4f8a3a}
 *{box-sizing:border-box;min-width:0}
 html{background:var(--paper);scroll-padding-top:60px}
-html body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans","Noto Sans CJK SC","Source Han Sans SC","Microsoft YaHei","Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+html body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 "Noto Sans SC","PingFang SC","Hiragino Sans","Microsoft YaHei",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}
 a:hover{text-decoration-thickness:2px}
 a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
@@ -44,7 +46,7 @@ mark{background:none;color:var(--acc);font-weight:600;text-shadow:0 0 14px var(-
 linear-gradient(var(--c),var(--c)) top right/12px 1px,linear-gradient(var(--c),var(--c)) top right/1px 12px;background-repeat:no-repeat}
 .box::after{background:linear-gradient(var(--c),var(--c)) bottom left/12px 1px,linear-gradient(var(--c),var(--c)) bottom left/1px 12px,
 linear-gradient(var(--c),var(--c)) bottom right/12px 1px,linear-gradient(var(--c),var(--c)) bottom right/1px 12px;background-repeat:no-repeat}
-.tag{position:absolute;top:-9px;left:20px;background:var(--accfill);color:var(--accink);padding:0 6px;font:600 10.5px/18px ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;letter-spacing:.14em}
+.tag{position:absolute;top:-11px;left:16px;background:var(--paper);color:var(--acc);padding:0 8px;font:500 13px/22px "Noto Sans SC",sans-serif}
 
 .col{max-width:720px;margin:0 auto;padding:0 22px}
 .top{padding:64px 0 8px}
@@ -65,17 +67,17 @@ blockquote{margin:1.4em 0;padding:0 0 0 16px;border-left:1px solid var(--rule);c
 .pn a:hover{color:var(--acc)}
 .pn span{display:block;font:11px/1.8 ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;letter-spacing:.14em;color:var(--mute)}
 .pn .n{text-align:end}
-figure{margin:2.2em 0}figcaption{font-size:14px;line-height:1.7;color:var(--mute);margin-top:10px}figcaption a{color:var(--acc)}.src{font-size:13.5px;color:var(--mute);border-left:1px solid var(--acc)}figure.orig img{display:block;width:100%;height:auto;background:#fff;border-radius:4px}figure.orig iframe{display:block;width:100%;border:1px solid var(--line);border-radius:4px;background:#fff}.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory}.gal img{flex:0 0 88%;scroll-snap-align:start;border:1px solid var(--line)}
+figure{margin:2.2em 0}figcaption{font-size:14px;line-height:1.7;color:var(--mute);margin-top:10px}figcaption a{color:var(--acc)}.src{font-size:13.5px;color:var(--mute);border-left:1px solid var(--acc)}figure.orig img{display:block;width:100%;height:auto;background:#f3ecdc;border-radius:4px}figure.orig iframe{display:block;width:100%;border:1px solid var(--line);border-radius:4px;background:#f3ecdc}.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory}.gal img{flex:0 0 88%;scroll-snap-align:start;border:1px solid var(--line)}
 </style>
 <style>
 .lay{display:flex;flex-wrap:wrap;gap:6px 14px;margin:18px 0 0;font-size:14px}
 .lay a{color:var(--mute);text-decoration:none}.lay a:hover,.lay a.on{color:var(--acc)}
 .toc{margin:26px 0 0;font-size:14.5px;line-height:2}
 .toc div{display:flex;flex-wrap:wrap;gap:2px 12px}
-.toc b{font:500 11px/2.4 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.14em;color:var(--mute);margin-right:6px}
+.toc b{font:500 13px/2.2 "Noto Sans SC",sans-serif;color:var(--mute);margin-right:6px}
 .toc a{text-decoration:none;color:var(--ink)}.toc a:hover{color:var(--acc)}
 .toc a.thin{color:var(--faint)}
-.colh{margin:3.4em 0 0;font:500 11px/1.4 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.2em;color:var(--acc)}
+.colh{margin:3.4em 0 0;font:500 14px/1.4 "Noto Sans SC",sans-serif;color:var(--acc)}
 section.nd{padding-top:6px}
 section.nd h2{margin-top:2em}
 section.nd .fm{font:600 15px ui-monospace,"JetBrains Mono",Menlo,monospace;color:var(--acc);margin:-.4em 0 .4em}
@@ -91,31 +93,94 @@ article h3{font-size:16.5px;color:var(--mute);font-weight:600}
 <body>
 <nav class="bar"><div class="col in"><a href="../index.html">生活系统大图</a><span class="sp"></span><a href="sys.html" aria-label="上一层">←</a><span class="dim">第 6 层 · 整体与生活</span><a href="method.html" aria-label="下一层">→</a><button class="thm" type="button" onclick="const r=document.documentElement,n=r.dataset.gn==='light'?'dark':'light';r.dataset.gn=n;try{localStorage.setItem('gn-mode',n)}catch(e){}">亮 / 暗</button></div></nav>
 <main class="col">
-<div class="top"><h1>整体与生活</h1><div class="lay"><a href="mol.html">分子</a><a href="org.html">细胞器与分子机器</a><a href="cell.html">细胞</a><a href="tis.html">组织</a><a href="sys.html">器官与系统</a><a href="all.html" class=on>整体与生活</a><a href="method.html">方法</a></div></div>
-<div class="toc"><div><b>植物</b><a href="#pdef">化学防御</a></div><div><b>加工与进入</b><a href="#bsun">日光</a><a href="#bday">每日摄入</a></div><div><b>人体</b><a href="#htrain">训练与恢复</a><a href="#hsleep">睡眠</a><a href="#hortho">牙齿矫正</a></div></div><article><div class="colh">植物</div>
-<section class="nd" id="pdef"><h2>化学防御</h2><p class="core">植物不能跑，就用分子自保：草酸、植酸、多酚、硫苷、生物碱。对植物是武器，对人有没有好处要看剂量和吸收，不能直接画等号。</p>
-<p>这些分子在加工与进入这一步还会变：浸泡、焯水能带走一部分水溶性的草酸，发酵能分解一部分植酸；进到肠道后，草酸和植酸会和钙、铁、锌结合，降低这些矿物质的吸收。所以同一种菜，生吃、焯过、发酵过，对人体的净效果可以不一样。</p>
-<p class="rel">连着：<a href="mol.html#poxa">草酸</a>（防御）、<a href="mol.html#pphy">植酸</a>（防御）、<a href="mol.html#pcga">绿原酸</a>（防御）、<a href="mol.html#pcaf">咖啡因</a>（防御）</p></section>
-<div class="colh">加工与进入</div>
-<section class="nd" id="bsun"><h2>日光</h2><p class="core">同一束光三条去路：给叶绿体供能，给视交叉上核对表，UVB 在皮肤里把 7-脱氢胆固醇开环成维生素D3。</p>
-<pre class="txt"><code>light(白天)       -&gt; 视网膜 -&gt; 视交叉上核(SCN)：对表           # 节律通路
-light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另一条通路，和节律无关</code></pre>
-<p>节律这一路靠的是强光。昼伏夜出会打破神经递质的平衡：睡眠时长可以补回来，但生物钟的相位移动和神经递质浓度，很难在缺乏强光刺激时靠单纯休息弥补。即便白天睡够了，醒来已是黄昏或深夜，身体也错过了一天里光照最强的时段。</p>
-<p>人工光源替代不了日光。室内照明通常只有 300–500 lux，室外能到 10,000 lux 以上，晴天高达 100,000 lux。视交叉上核需要足够强的光照才能完成昼夜节律重置；长期低光照会让大脑处在类似“永恒黄昏”的状态，白天不够清醒，夜里信号也不够分明，表现为困倦和脑雾。光照还会间接影响多巴胺系统的活性，牵动奖赏机制和执行功能。</p>
-<p>维生素D 这一路：皮肤在 UVB 作用下合成维生素D，合成量受季节、纬度、云层、肤色、年龄、暴露面积、衣着和防晒影响，所以没有一个固定的晒太阳分钟数能保证某个剂量；紫外线同时增加皮肤损伤风险，不必为了维生素D 刻意晒伤。白天接触自然光管的是节律，是另一个机制，两件事不要串成“晒太阳 → 维生素D → 血清素 → 褪黑素”一条单链。镁参与多种酶反应，也和维生素D 代谢有关，但这不等于每个人补镁都会“激活”维生素D。</p>
-<p class="rel">连着：<a href="org.html#pchlo">叶绿体</a>（供能）、<a href="mol.html#hvd">维生素D3</a>（UVB 开环）、<a href="sys.html#hscn">节律中枢</a>（对表）</p></section>
-<section class="nd" id="bday"><h2>每日摄入</h2><p class="core">围着每日能量消耗调：太少是虚，太多是毒，长期高出约 30% 会给多个器官加负担。</p>
-<h3>能量：围着 TDEE 调</h3>
-<p>TDEE 是每日总能量消耗，BMR 是基础代谢，也就是躺着不动时呼吸、心跳、大脑运转、肝肾排毒、体温调节的开销。每天吃多少不看一个死数字，而是围着 TDEE 动态调整。这是“毒与虚”落在能量上的版本：每种输入都有合适的区间，有效区间满足酶促反应的辅因子需求，超出系统处理能力就进入毒性区间，和维生素C 的效益曲线是同一个道理。“失衡”只是理解用的比喻，不是诊断，边界见方法。</p>
-<pre class="txt"><code>target(TDEE, BMR, 目标):
-    维持          → 摄入 = TDEE
-    健康增重/增肌 → 摄入 = TDEE × 1.10 ~ 1.15      # 同时保证充足的抗阻训练，不直接冲到 30%
-    减脂          → 摄入 = TDEE × 0.80 ~ 0.90      # 通常少 300 到 500 大卡，但 摄入 ≥ BMR
-    长期 × 1.30   → 多器官负担：线粒体过载、消化与解毒负担、胰岛功能过载
-    摄入 &lt; BMR    → 代谢适应：甲状腺激素↓ → 心跳变缓、体温降低、免疫力下降</code></pre>
-<p>“毒”这一头：TDEE 2000 大卡时，高出 30% 就是每天多 600 大卡。短期（几天到几周）的干净增重配合高强度力量训练，这部分热量会用于合成肌肉；长期、没有运动配套的超量摄入则带来三种负担。线粒体过载：处理过剩的糖和脂肪时产生大量自由基，氧化应激加速细胞老化和炎症。消化与解毒负担：胃肠持续分泌胃酸和消化酶，肝脏把多余的糖转成脂肪储存，肾脏过滤更多代谢产物（高蛋白时尤其如此）。胰岛功能过载：胰岛素长期高分泌，细胞逐渐产生胰岛素抵抗，这是糖尿病的前兆。</p>
-<p>“虚”这一头：器官不会因为“给多少吃多少”而偷懒退化，这个说法在生理学上不成立。心跳、胃肠蠕动由植物神经和激素严格调控，只要有能量供应就照常全力运转，吃够基础代谢正是器官正常运转的底线。吃得太少反而适得其反：摄入低于 BMR 时身体当成饥荒，甲状腺激素减少，主动让器官节能（心跳变缓、体温降低、免疫力下降），等于自己压低了代谢底线，这就是代谢适应。</p>
-<p>TDEE 和 BMR 都是估算，体重又受水分、活动和饮食记录误差影响，所以看一段时间的体重趋势比看单日数字有用。10%–15%、10%–20%、30% 是常用起点，不是对所有人都精确的界线；“不低于 BMR”也是保守下限，不是生理上一刀切的线。碳水化合物补充糖原损耗、防止肌肉分解；蛋白质负责肌肉合成与组织修复。</p>
+<div class="top"><h1>整体与生活</h1></div>
+<article><section class="nd" id="pdef"><h2>化学防御</h2><p class="core">植物不能移动，以次生代谢物作化学防御：草酸、植酸、多酚、硫苷、生物碱。对植物是防御，对人体是否有益取决于剂量与生物利用度，不能直接等同。</p>
+<p>这些分子在加工与进入阶段继续变化：浸泡与短时湿热处理（焯水）使部分可溶性草酸溶出至水相，发酵过程中植酸被部分水解；进入肠腔后，草酸和植酸与钙、铁、锌结合形成难溶复合物，降低这些矿物质的吸收。因此同一种蔬菜在未加工、湿热处理和发酵三种状态下，对人体的净效应可以不同。</p>
+<p class="rel">连着：<a href="mol.html#poxa">草酸</a>（化学防御）、<a href="mol.html#pphy">植酸</a>（化学防御）、<a href="mol.html#pcga">绿原酸</a>（化学防御）、<a href="mol.html#pcaf">咖啡因</a>（化学防御）</p></section>
+<section class="nd" id="bsun"><h2>日光</h2><p class="core">同一光源的三种作用：为叶绿体光反应供能，经视网膜校准视交叉上核相位，UVB 在皮肤中使 7-脱氢胆固醇光解开环生成维生素D3。</p>
+<pre class="txt"><code>light(白天)  -&gt; 视网膜 -&gt; 视网膜下丘脑束 -&gt; 视交叉上核(SCN)：相位校准(光同步)   # 昼夜节律通路
+light.UVB    -&gt; 皮肤 -&gt; 维生素D 光化学合成                                     # 独立通路，与节律无关</code></pre>
+<p>节律通路依赖高照度光。昼夜颠倒会扰乱神经递质稳态：睡眠时长可以补足，但生物钟的相位偏移与神经递质浓度在缺乏高照度光刺激时很难靠单纯休息纠正。即使白天睡眠充足，醒来时已是黄昏或深夜，也错过了一天中照度最高的时段。</p>
+<p>人工光源不能替代日光。室内照明通常只有 300–500 lux，室外可达 10,000 lux 以上，晴天高达 100,000 lux。视交叉上核需要足够照度才能完成昼夜节律相位重置；长期低照度使昼夜光信号对比不足，白天觉醒度不够，夜间信号也不够分明，表现为困倦与脑雾。光照还间接影响多巴胺系统活性，进而影响奖赏机制与执行功能。</p>
+<p>同一组结构在白天与夜间的功能状态不同，见下图（可切换昼夜）：</p>
+<figure class="f-clock box"><span class="tag">图 · 白天与夜晚的节律通路</span>
+<style>
+.f-clock{margin:2.2em 0;padding:34px 20px 18px}
+.f-clock svg{width:100%;height:auto;display:block;user-select:none}
+.f-clock .ctl{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.f-clock button{font:13px ui-monospace,Menlo,Consolas,monospace;padding:7px 14px;min-height:40px;border:1px solid var(--rule);background:none;color:var(--ink);cursor:pointer}
+.f-clock button.on{background:var(--accfill);border-color:var(--accfill);color:var(--accink)}
+.f-clock .ro{margin:12px 0 0;font-size:14.5px;line-height:1.75;color:var(--ink)}
+.f-clock .bg{transition:fill .4s}
+.f-clock.day .bg{fill:#f2c36b;fill-opacity:.12}.f-clock.night .bg{fill:#3a2c1a;fill-opacity:.45}
+.f-clock .head{fill:var(--ink);fill-opacity:.07;stroke:var(--ink);stroke-opacity:.55;stroke-width:1.4}
+.f-clock .brain{fill:var(--acc);fill-opacity:.16;stroke:var(--acc);stroke-opacity:.6;stroke-width:1.2}
+.f-clock .cb{fill:var(--acc);fill-opacity:.1;stroke:var(--acc);stroke-opacity:.45}
+.f-clock .cord{fill:var(--ink);fill-opacity:.1;stroke:var(--ink);stroke-opacity:.4}
+.f-clock .lb{font-size:13.5px;fill:var(--ink)}.f-clock .sm{font-size:12px;fill:var(--mute)}
+.f-clock .ld{stroke:var(--mute);stroke-width:.8;stroke-dasharray:2 3;fill:none}
+.f-clock .nd{stroke:var(--paper);stroke-width:1.5}
+.f-clock .scn{fill:#f0a030}.f-clock .raphe{fill:#e06d7b}.f-clock .pin{fill:#b5b0a3;transition:fill .4s}.f-clock .scg{fill:var(--hin)}
+.f-clock.night .pin{fill:#ffd65c}
+.f-clock .ray{stroke:#f0a030;stroke-width:2.4;stroke-dasharray:7 6;fill:none}
+.f-clock .tract{stroke:#f0a030;stroke-width:2.6;fill:none}
+.f-clock .symp{stroke:#ffd65c;stroke-width:2.4;stroke-dasharray:6 6;fill:none}
+.f-clock .mel{stroke:#ffd65c;stroke-width:2;fill:none}
+.f-clock .d{transition:opacity .4s}.f-clock.day .n,.f-clock.night .d{opacity:0}.f-clock.day .d,.f-clock.night .n{opacity:1}
+.f-clock.night .tract{opacity:.25}
+@media (prefers-reduced-motion:no-preference){.f-clock.night .symp{animation:fc-flow 1.6s linear infinite}.f-clock.day .ray{animation:fc-flow 1.2s linear infinite reverse}}
+@keyframes fc-flow{to{stroke-dashoffset:-24}}
+</style>
+<svg viewBox="0 0 640 430" role="img" aria-label="头部侧面剖视示意：日间光信号经视网膜下丘脑束校准视交叉上核相位，中缝核合成 5-羟色胺；暗期视交叉上核经脊髓与颈上神经节的交感通路支配松果体，松果体将 5-羟色胺转化为褪黑素并释放入血液与脑脊液">
+<rect class="bg" x="0" y="0" width="640" height="430" rx="10"/>
+<g class="d"><circle cx="590" cy="48" r="20" fill="#f0a030"/><g stroke="#f0a030" stroke-width="2.5"><path d="M590 14v10M590 72v10M556 48h10M614 48h10M566 24l7 7M607 65l7 7M566 72l7-7M607 31l7-7"/></g></g>
+<g class="n"><path d="M592 28a22 22 0 1 0 22 30a18 18 0 1 1-22-30z" fill="#ffd65c" fill-opacity=".85"/><g fill="var(--ink)" fill-opacity=".6"><circle cx="520" cy="40" r="1.6"/><circle cx="470" cy="22" r="1.2"/><circle cx="560" cy="100" r="1.4"/><circle cx="60" cy="60" r="1.4"/><circle cx="110" cy="30" r="1.2"/></g></g>
+<path class="head" d="M190 420 L188 318 C130 280 112 170 160 100 C210 34 350 22 430 62 C478 88 500 132 498 176 L522 214 C526 222 518 228 508 230 L504 258 C506 280 494 294 472 296 L448 300 L446 420 Z"/>
+<ellipse class="brain" cx="318" cy="150" rx="146" ry="88"/>
+<ellipse class="cb" cx="222" cy="236" rx="46" ry="28"/>
+<path class="cord" d="M292 200 L326 200 L314 420 L290 420 Z"/>
+<circle cx="478" cy="178" r="11" fill="var(--paper)" stroke="var(--ink)" stroke-opacity=".6"/><circle class="d" cx="482" cy="178" r="5" fill="var(--ink)"/><path class="n" d="M467 180 q11 6 22 0" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path class="ray d" d="M574 66 L488 170"/>
+<path class="tract" d="M467 182 L398 204"/>
+<path class="symp n" d="M392 208 C360 214 330 214 318 226 L308 330 C312 344 330 352 344 346 C372 330 372 280 356 246 C344 222 314 200 292 184"/>
+<path class="mel n" d="M286 186 C272 214 258 250 252 300"/><path class="mel n" d="M246 292 l6 10 l6-10"/>
+<circle class="nd scn" cx="394" cy="206" r="8"/>
+<circle class="nd pin" cx="286" cy="180" r="9"/>
+<circle class="nd raphe" cx="309" cy="244" r="7"/>
+<circle class="nd scg n" cx="340" cy="344" r="6"/>
+<path class="ld" d="M398 212 L440 262"/><text x="444" y="270" class="lb">视交叉上核（中枢节律起搏点）</text><text x="444" y="287" class="sm">视网膜下丘脑束投射至此</text>
+<path class="ld" d="M280 176 L150 128"/><text x="56" y="118" class="lb">松果体</text><text x="56" y="134" class="sm d">日间光照抑制，褪黑素不分泌</text><text x="56" y="134" class="sm n">5-羟色胺 → 褪黑素，合成中</text>
+<path class="ld d" d="M302 250 L150 300"/><text class="lb d" x="40" y="300">中缝核</text><text class="sm d" x="40" y="316">色氨酸 → 5-羟色胺，觉醒期放电增加</text>
+<path class="ld n" d="M346 348 L420 372"/><text class="lb n" x="424" y="372">颈上神经节</text><text class="sm n" x="424" y="388">交感通路经此支配松果体</text>
+<text class="sm n" x="150" y="330">褪黑素释放入血液与脑脊液</text>
+<text class="sm d" x="510" y="128">光</text>
+<text class="lb" id="f-clock-t" x="24" y="34">白天</text>
+</svg>
+<div class="ctl"><button id="f-clock-d" class="on" type="button">白天</button><button id="f-clock-n" type="button">夜晚</button></div>
+<p class="ro" id="f-clock-ro"></p>
+<figcaption>头部侧面示意，结构位置与比例均为简化。日间光信号经视网膜下丘脑束投射至视交叉上核，校准节律相位，同时抑制松果体；暗期视交叉上核解除抑制，信号经下丘脑室旁核、沿脊髓下行至颈上神经节，再经交感节后纤维返回松果体，松果体以胞内 5-羟色胺合成褪黑素，释放入血液与脑脊液。暗期强光暴露会急性抑制这条通路。</figcaption>
+<script>
+{const f=document.querySelector('.f-clock'),ro=document.getElementById('f-clock-ro'),bd=document.getElementById('f-clock-d'),bn=document.getElementById('f-clock-n'),lab=document.getElementById('f-clock-t');
+const T={day:'日间：光信号经视网膜下丘脑束投射至视交叉上核，校准节律相位；中缝核以色氨酸合成 5-羟色胺，参与觉醒与情绪调节；光照抑制松果体，褪黑素分泌停止。',night:'暗期：视交叉上核解除抑制，信号经下丘脑室旁核、脊髓中间外侧柱至颈上神经节，再经交感节后纤维支配松果体；松果体以胞内 5-羟色胺经 N-乙酰化、O-甲基化合成褪黑素，释放入血液与脑脊液。此时强光暴露会急性抑制褪黑素分泌。'};
+function set(m){f.classList.remove('day','night');f.classList.add(m);bd.classList.toggle('on',m==='day');bn.classList.toggle('on',m==='night');ro.textContent=T[m];lab.textContent=m==='day'?'白天':'夜晚'}
+bd.addEventListener('click',()=>set('day'));bn.addEventListener('click',()=>set('night'));set('day')}
+</script>
+</figure>
+
+<p>维生素D 通路：皮肤在 UVB 作用下合成维生素D，合成量受季节、纬度、云层、肤色、年龄、暴露面积、衣着和防晒影响，因此不存在保证某一剂量的固定日晒时长；紫外线同时增加皮肤损伤风险，不应为维生素D 刻意晒伤。白天暴露于自然光作用于昼夜节律，是另一机制，两者不应串联成“日晒 → 维生素D → 血清素 → 褪黑素”的单一链条。镁参与多种酶反应，也与维生素D 代谢有关，但不等于每个人补镁都会“激活”维生素D。</p>
+<p class="rel">连着：<a href="org.html#pchlo">叶绿体</a>（光反应能量来源）、<a href="mol.html#hvd">维生素D3</a>（UVB 光解开环）、<a href="sys.html#hscn">节律中枢</a>（光同步相位）</p></section>
+<section class="nd" id="bday"><h2>每日摄入</h2><p class="core">围绕每日能量消耗调整摄入：不足与过量都偏离稳态，长期超出约 30% 会增加多个器官的代谢负担。</p>
+<h3>能量：以每日总能量消耗为基准调节</h3>
+<p>基础代谢率即静息清醒状态下维持呼吸、心搏、脑功能、肝脏生物转化与肾脏排泄、体温调节的能量消耗。每日能量摄入不设固定值，而以每日总能量消耗为基准动态调整。这是“毒与虚”框架在能量摄入上的体现：每种输入存在适宜区间，区间内满足酶促反应的辅因子与底物需求，超过机体代谢处理能力即进入毒性区间，与维生素C 的剂量—效应曲线同理。“失衡”是概念性表述，不是诊断，适用边界见方法。</p>
+<pre class="txt"><code>energy_target(每日总能量消耗, 基础代谢率, 目标):
+    维持          → 摄入 = 每日总能量消耗
+    增重/增肌     → 摄入 = 每日总能量消耗 × 1.10 ~ 1.15      # 需配合充足抗阻训练；不直接提高至 × 1.30
+    减脂          → 摄入 = 每日总能量消耗 × 0.80 ~ 0.90      # 通常每日能量缺口 300–500 kcal，且 摄入 ≥ 基础代谢率
+    长期 × 1.30   → 多器官代谢负荷：线粒体底物过载、消化与生物转化负荷、胰岛 β 细胞分泌负荷
+    摄入 &lt; 基础代谢率  → 代谢适应：甲状腺激素↓ → 心率下降、体温降低、免疫功能下降</code></pre>
+<p>“毒”一端：以每日总能量消耗 2000 kcal 计，× 1.30 即每日能量盈余 600 kcal。短期（数天至数周）以低加工食物构成的能量盈余配合高强度抗阻训练，盈余能量用于肌蛋白合成；长期且无训练配合的能量过剩则造成三类负荷。线粒体底物过载：过量葡萄糖与脂肪酸氧化时活性氧（自由基）生成增多，氧化应激促进细胞衰老与炎症。消化与生物转化负荷：胃酸与消化酶持续分泌；肝脏将过剩的糖经从头脂肪生成转化为甘油三酯储存；肾脏滤过的代谢产物增加（高蛋白摄入时尤甚）。胰岛负荷：胰岛素长期高分泌，外周组织逐渐出现胰岛素抵抗，为糖尿病的前期改变。</p>
+<p>“虚”一端：“能量供应充足时器官会减少做功、发生失用性退化”的说法在生理学上不成立。心搏与胃肠蠕动受自主神经和激素严格调控，有能量供应即维持正常功能；能量摄入满足基础代谢率是器官正常运转的下限。摄入不足反而适得其反：能量摄入低于基础代谢率时机体进入饥饿应答，甲状腺激素分泌减少，器官能耗主动下调（心率减慢、体温降低、免疫功能下降），静息能量消耗随之降低，即代谢适应。</p>
+<p>每日总能量消耗与基础代谢率均为估算值，体重又受体液、活动量和膳食记录误差影响，因此以一段时间的体重趋势为依据比单日数值可靠。10%–15%、10%–20%、30% 是常用起始参数，并非对所有个体都精确的阈值；“不低于基础代谢率”是保守下限，不是生理学上的硬阈值。碳水化合物用于补充糖原、减少肌蛋白分解供能；蛋白质提供肌蛋白合成与组织修复所需的氨基酸。</p>
 
 <figure class="f-intake box"><span class="tag">图 · 能量轴</span>
 <style>
@@ -135,7 +200,7 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
 .f-intake .tg rect{fill:var(--accfill)}
 .f-intake .tg text{font:600 10px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.1em;fill:var(--accink)}
 </style>
-<svg viewBox="0 0 540 304" role="img" aria-label="能量轴交互图：以 TDEE 为中心画出减脂、维持、增肌、长期高出 30% 几个区间和 BMR 下限，拖动摄入量看落在哪个区间">
+<svg viewBox="0 0 540 304" role="img" aria-label="能量轴交互图：以每日总能量消耗为中心画出减脂、维持、增肌、长期高出 30% 几个区间和基础代谢率下限，拖动摄入量看落在哪个区间">
 <defs>
 <pattern id="f-intake-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" style="stroke:var(--hbd);stroke-width:1.2;stroke-opacity:.7"/></pattern>
 <pattern id="f-intake-hatch2" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" style="stroke:var(--mute);stroke-width:1;stroke-opacity:.5"/></pattern>
@@ -143,8 +208,8 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
 <g id="f-intake-g"></g>
 </svg>
 <div class="ctl">
-<label>TDEE <input type="range" id="f-intake-tdee" min="1400" max="2700" step="50" value="2000"><b id="f-intake-tdee-v"></b></label>
-<label>BMR <input type="range" id="f-intake-bmr" min="1000" max="2000" step="10" value="1400"><b id="f-intake-bmr-v"></b></label>
+<label>每日总能量消耗 <input type="range" id="f-intake-tdee" min="1400" max="2700" step="50" value="2000"><b id="f-intake-tdee-v"></b></label>
+<label>基础代谢率 <input type="range" id="f-intake-bmr" min="1000" max="2000" step="10" value="1400"><b id="f-intake-bmr-v"></b></label>
 <label>摄入 <input type="range" id="f-intake-in" min="1000" max="3000" step="10" value="2600"><b id="f-intake-in-v"></b></label>
 </div>
 <div class="ctl">
@@ -155,7 +220,7 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
 <button id="f-intake-dur" class="on">持续：长期</button>
 </div>
 <p class="ro" id="f-intake-ro"></p>
-<figcaption>横轴是每日摄入，刻度按 TDEE 的百分比排开、下面同时写出大卡数：维持就是 TDEE 那条竖线，增肌高出 10% 到 15%，减脂少 10% 到 20% 但不能低于 BMR（斜线是低于 BMR 的代谢适应区），长期高出 30% 是长期的多器官负担。拖动紫色圆点或"摄入"滑块看落在哪一段；改 TDEE 时摄入的大卡数不动，同一份饭可以从盈余变成缺口。底下三组小块是两头的后果，落到哪头哪组亮。"持续"切到短期时，+30% 那段改读成"几天到几周的干净增重、配合高强度力量训练"。BMR 默认 1400 是示意，数值不对应个人情况。</figcaption>
+<figcaption>横轴是每日能量摄入，刻度按每日总能量消耗的百分比排列，下方同时标出千卡：维持即每日总能量消耗那条竖线，增肌高出 10% 到 15%，减脂减少 10% 到 20% 但不低于基础代谢率（斜线为低于基础代谢率的代谢适应区），长期高出 30% 为多器官代谢负担区。拖动紫色圆点或"摄入"滑块看落在哪一段；改每日总能量消耗时摄入千卡数不变，同一摄入量可由盈余变为缺口。下方三组小块是两端的后果，落到哪端哪组高亮。"持续"切到短期时，+30% 一段改为"几天到几周的能量盈余、配合高强度抗阻训练"。基础代谢率默认 1400 是示意，数值不对应个人情况。</figcaption>
 <script>
 {
   const F = document.querySelector('.f-intake');
@@ -168,23 +233,23 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
   const st = { tdee: 2000, bmr: 1400, intake: 2600, longTerm: true };
   function zone(intake, tdee, bmr, longTerm) {
     const r = intake / tdee, b = bmr / tdee;
-    if (intake < bmr) return { k: 'low', zh: '低于 BMR：代谢适应' };
+    if (intake < bmr) return { k: 'low', zh: '低于基础代谢率：代谢适应' };
     if (r < 0.8) return { k: 'deep', zh: '缺口超过 20%' };
     if (r <= 0.9) return { k: 'cut', zh: '减脂（−10% 到 −20%）' };
-    if (r < 1.1) return { k: 'keep', zh: Math.abs(r - 1) < 0.005 ? '维持 = TDEE' : '维持附近' };
+    if (r < 1.1) return { k: 'keep', zh: Math.abs(r - 1) < 0.005 ? '维持 = 每日总能量消耗' : '维持附近' };
     if (r <= 1.15) return { k: 'bulk', zh: '增肌（+10% 到 +15%）' };
     if (r < 1.3) return { k: 'over', zh: '超出增肌区间' };
-    return longTerm ? { k: 'burden', zh: '长期 +30%：多器官负担' } : { k: 'short', zh: '短期 +30%：配合力量训练' };
+    return longTerm ? { k: 'burden', zh: '长期 +30%：多器官负担' } : { k: 'short', zh: '短期 +30%：配合抗阻训练' };
   }
   const NOTE = {
-    low: '如果摄入的热量低于基础代谢，身体会误以为遭遇饥荒：甲状腺激素分泌减少，心跳变缓、体温降低、免疫力下降。"身体为了省能而主动降低了代谢底线。"',
-    deep: '还在 BMR 之上，但比常用减脂区间少得更多。减脂比 TDEE 少 10% 到 20%（通常 300 到 500 大卡），但不能低于 BMR。',
-    cut: '想减脂，比 TDEE 减少 10% 到 20%（通常是 300 到 500 大卡），但不能低于基础代谢（BMR）。',
-    keep: '想维持现状，目标摄入量等于 TDEE。"吃够基础代谢不仅不会让器官偷懒，反而是维持器官正常运转的底层底线。"',
-    bulk: '想健康增重/增肌，比 TDEE 高出 10% 到 15% 即可，同时必须保证充足的抗阻力训练。',
-    over: '增肌高出 10% 到 15% 即可，"而不是直接冲到 30%"。',
-    burden: '长期、无运动配套的超量摄入会给器官带来沉重负担：线粒体过载（自由基、氧化应激），消化与解毒负担（胃肠、肝、肾），胰岛功能过载（胰岛素抵抗）。',
-    short: '短期（几天到几周）的"干净增重"并配合高强度力量训练，这部分热量会用于合成肌肉。'
+    low: '能量摄入低于基础代谢率时出现代谢适应：甲状腺激素（T3）下降，心率减慢、体温降低、免疫功能下降，静息能量消耗随之降低。',
+    deep: '仍高于基础代谢率，但缺口超过常用减脂区间。减脂比每日总能量消耗少 10% 到 20%（通常 300 到 500 大卡），但不低于基础代谢率。',
+    cut: '减脂：比每日总能量消耗减少 10% 到 20%（通常是 300 到 500 大卡），但不低于基础代谢。',
+    keep: '维持体重：摄入等于每日总能量消耗。摄入不低于基础代谢率是维持器官正常代谢的下限。',
+    bulk: '增肌：比每日总能量消耗高出 10% 到 15%，并配合充足的抗阻训练。',
+    over: '增肌高出 10% 到 15% 即可，不必达到 30%。',
+    burden: '长期无运动配合的能量过剩增加多器官代谢负担：线粒体底物过载（活性氧、氧化应激），消化与生物转化负担（胃肠、肝、肾），胰岛 β 细胞负荷增加（胰岛素抵抗）。',
+    short: '短期（几天到几周）能量盈余并配合高强度抗阻训练，盈余能量用于肌蛋白合成。'
   };
 
   /* ---------- 画面 ---------- */
@@ -222,7 +287,7 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
   function render() {
     const T = st.tdee, b = st.bmr / T, r = st.intake / T, Z = zone(st.intake, T, st.bmr, st.longTerm);
     let s = strip(24, 8, [0]);
-    s += tag(24, 50, '每日摄入 · 以 TDEE 为中心');
+    s += tag(24, 50, '每日摄入 · 以每日总能量消耗为中心');
     // 色带
     s += seg(R0, R1, 'fill:var(--plane);stroke:none');
     s += seg(Math.max(b, 0.8), 0.9, 'fill:var(--hin);fill-opacity:.38');
@@ -236,10 +301,10 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
     if (b > R0 + 0.02) s += callout((R0 + b) / 2, 1, '代谢适应', '--hbd');
     if (b < 0.9) s += callout((Math.max(b, 0.8) + 0.9) / 2, 0, '减脂 −10~20%', '--hin');
     s += callout(1.125, 1, '增肌 +10~15%', '--hfl');
-    s += callout(1.4, 0, st.longTerm ? '长期 +30%' : '短期 +30% · 练', '--hbd');
-    // TDEE 竖线
+    s += callout(1.4, 0, st.longTerm ? '长期 +30%' : '短期 +30% · 抗阻训练', '--hbd');
+    // 每日总能量消耗竖线
     s += '<line x1="' + X(1) + '" y1="' + (BY - 12) + '" x2="' + X(1) + '" y2="' + (BY + BH + 6) + '" style="stroke:var(--ink);stroke-width:1.6"/>';
-    s += '<text class="mono" x="' + X(1) + '" y="' + (BY - 16) + '" text-anchor="middle" style="fill:var(--ink)">维持 = TDEE</text>';
+    s += '<text class="mono" x="' + X(1) + '" y="' + (BY - 16) + '" text-anchor="middle" style="fill:var(--ink)">维持 = 每日总能量消耗</text>';
     // 刻度：百分比 + 大卡
     for (let k = 0; k <= 10; k++) {
       const rr = R0 + k * 0.1, x = X(rr);
@@ -250,14 +315,14 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
       }
     }
     s += '<text class="mono" x="' + X1 + '" y="' + (BY + BH + 44) + '" text-anchor="end">kcal / 天</text>';
-    // BMR 三角
+    // 基础代谢率三角
     if (b >= R0) {
       const bx = X(b), by = BY + BH + 1;
       s += '<line x1="' + bx.toFixed(1) + '" y1="' + BY + '" x2="' + bx.toFixed(1) + '" y2="' + (BY + BH) + '" style="stroke:var(--hbd);stroke-width:1.4;stroke-dasharray:3 2"/>';
       s += '<polygon points="' + bx.toFixed(1) + ',' + (by + 34) + ' ' + (bx - 5).toFixed(1) + ',' + (by + 43) + ' ' + (bx + 5).toFixed(1) + ',' + (by + 43) + '" style="fill:var(--hbd)"/>';
-      s += '<text class="mono" x="' + (bx + 8).toFixed(1) + '" y="' + (by + 43) + '" style="fill:var(--hbd)">BMR ' + st.bmr + '</text>';
+      s += '<text class="mono" x="' + (bx + 8).toFixed(1) + '" y="' + (by + 43) + '" style="fill:var(--hbd)">基础代谢率 ' + st.bmr + '</text>';
     }
-    // 摄入与 TDEE 的差
+    // 摄入与每日总能量消耗的差
     const ix = X(clamp(r, R0, R1)), dy = BY + BH + 62;
     const dcol = st.intake >= T ? '--hfl' : '--hin';
     s += '<line x1="' + X(1) + '" y1="' + dy + '" x2="' + ix.toFixed(1) + '" y2="' + dy + '" style="stroke:var(' + dcol + ');stroke-width:5;stroke-opacity:.7"/>';
@@ -269,26 +334,26 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
     s += '<circle cx="' + ix.toFixed(1) + '" cy="' + (BY + BH / 2) + '" r="8" style="fill:var(--acc);stroke:var(--paper);stroke-width:2;cursor:ew-resize"/>';
     // 后果三组
     const CY = 236, low = Z.k === 'low', bur = Z.k === 'burden', ok = !low && !bur;
-    s += '<text class="zh" x="24" y="' + (CY - 8) + '" style="font-size:11px;fill:var(' + (low ? '--hbd' : '--mute') + ')">低于 BMR · 代谢适应</text>';
-    s += chip(24, CY, 86, '甲状腺激素↓', low, '--hbd') + chip(116, CY, 76, '心跳变缓', low, '--hbd') + chip(24, CY + 26, 86, '体温降低', low, '--hbd') + chip(116, CY + 26, 76, '免疫力下降', low, '--hbd');
-    s += '<text class="zh" x="210" y="' + (CY - 8) + '" style="font-size:11px;fill:var(' + (ok ? '--acc' : '--mute') + ')">吃够 BMR · 器官不偷懒</text>';
-    s += chip(210, CY, 124, '器官照常运转', ok, '--acc') + chip(210, CY + 26, 124, '像精密时钟 100% 出力', ok, '--acc');
+    s += '<text class="zh" x="24" y="' + (CY - 8) + '" style="font-size:11px;fill:var(' + (low ? '--hbd' : '--mute') + ')">低于基础代谢率 · 代谢适应</text>';
+    s += chip(24, CY, 86, '甲状腺激素↓', low, '--hbd') + chip(116, CY, 76, '心率减慢', low, '--hbd') + chip(24, CY + 26, 86, '体温降低', low, '--hbd') + chip(116, CY + 26, 76, '免疫功能下降', low, '--hbd');
+    s += '<text class="zh" x="210" y="' + (CY - 8) + '" style="font-size:11px;fill:var(' + (ok ? '--acc' : '--mute') + ')">摄入不低于基础代谢率</text>';
+    s += chip(210, CY, 124, '器官代谢正常', ok, '--acc') + chip(210, CY + 26, 124, '维持正常代谢率', ok, '--acc');
     s += '<text class="zh" x="352" y="' + (CY - 8) + '" style="font-size:11px;fill:var(' + (bur ? '--hbd' : '--mute') + ')">长期 +30% · 多器官负担</text>';
-    s += chip(352, CY, 78, '线粒体过载', bur, '--hbd') + chip(436, CY, 80, '胰岛功能过载', bur, '--hbd') + chip(352, CY + 26, 164, '消化与解毒负担（胃肠 肝 肾）', bur, '--hbd');
+    s += chip(352, CY, 78, '线粒体过载', bur, '--hbd') + chip(436, CY, 80, '胰岛 β 细胞负荷', bur, '--hbd') + chip(352, CY + 26, 164, '消化与生物转化负担（胃肠 肝 肾）', bur, '--hbd');
     G.innerHTML = s;
     readout(Z, diff);
   }
   function readout(Z, diff) {
     const T = st.tdee;
-    $('ro').innerHTML = '摄入 ' + st.intake + ' kcal · TDEE ' + T + ' · BMR ' + st.bmr + ' · 比 TDEE ' + (diff >= 0 ? '多 ' : '少 ') + Math.abs(diff) + ' kcal（' + (diff >= 0 ? '+' : '−') + Math.abs(Math.round(diff / T * 100)) + '%）→ ' + Z.zh +
+    $('ro').innerHTML = '摄入 ' + st.intake + ' kcal · 每日总能量消耗 ' + T + ' · 基础代谢率 ' + st.bmr + ' · 比每日总能量消耗 ' + (diff >= 0 ? '多 ' : '少 ') + Math.abs(diff) + ' kcal（' + (diff >= 0 ? '+' : '−') + Math.abs(Math.round(diff / T * 100)) + '%）→ ' + Z.zh +
       '<span>' + NOTE[Z.k] + '</span>' +
-      '<span>例子：TDEE ' + T + ' 时高出 30% 是每天多 ' + Math.round(T * 0.3) + ' kcal；减脂区间是 ' + Math.max(st.bmr, Math.round(T * 0.8)) + '–' + Math.round(T * 0.9) + ' kcal' + (st.bmr > T * 0.9 ? '（BMR 已高过整个减脂区间）' : st.bmr > T * 0.8 ? '（下端被 BMR 截住）' : '') + '</span>';
+      '<span>例子：每日总能量消耗 ' + T + ' 时高出 30% 是每天多 ' + Math.round(T * 0.3) + ' kcal；减脂区间是 ' + Math.max(st.bmr, Math.round(T * 0.8)) + '–' + Math.round(T * 0.9) + ' kcal' + (st.bmr > T * 0.9 ? '（基础代谢率已高过整个减脂区间）' : st.bmr > T * 0.8 ? '（下端被基础代谢率截住）' : '') + '</span>';
   }
   function ui() {
     $('tdee').value = st.tdee; $('tdee-v').textContent = st.tdee;
     $('bmr').max = st.tdee - 100; $('bmr').value = st.bmr; $('bmr-v').textContent = st.bmr;
     $('in').min = Math.round(st.tdee * R0 / 10) * 10; $('in').max = Math.round(st.tdee * R1 / 10) * 10; $('in').value = st.intake; $('in-v').textContent = st.intake;
-    $('dur').textContent = st.longTerm ? '持续：长期' : '持续：短期 + 力量训练';
+    $('dur').textContent = st.longTerm ? '持续：长期' : '持续：短期 + 抗阻训练';
     $('dur').classList.toggle('on', st.longTerm);
   }
   function fix() {
@@ -321,9 +386,9 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
 </script>
 </figure>
 
-<h3>蛋白质的总量和早餐奶昔</h3>
-<p>配比说的是每 1 g 蛋白质的质量，总量是一天吃够多少。53 kg、每天抗阻训练，约需 65–85 g/天（每公斤 1.2–1.6 g）；到每公斤 1.6 g 左右以后，再多吃对增肌帮助很有限。这个拐点常引的出处是 2018 年一篇抗阻训练加蛋白质补充的荟萃分析，置信区间上限约 2.2 g/kg。必需氨基酸的配比规则见氨基酸。</p>
-<p>早餐奶昔的定稿配方，基底为了方便用无调整豆乳约 400 ml（Marusan 有机无调整豆乳，200 mL 两盒）：</p>
+<h3>蛋白质总量与早餐奶昔</h3>
+<p>必需氨基酸构成描述每 1 g 蛋白质的质量，总量描述每日摄入量。体重 53 kg、每日抗阻训练，需要量约 65–85 g/天（1.2–1.6 g/kg）；超过约 1.6 g/kg 后，继续增加摄入对肌肉增长的边际效益很小。该拐点常引自 2018 年一篇抗阻训练合并蛋白质补充的荟萃分析，置信区间上限约 2.2 g/kg。必需氨基酸构成规则见氨基酸。</p><p>蛋白质摄入受两个上限约束：单餐小肠的消化吸收能力，以及机体氨基酸分解代谢、尿素合成与排泄的负荷。因此分多餐摄入优于单餐大量摄入，并需增加饮水（见肠道、肾）。</p>
+<p>早餐奶昔定稿配方，液相基底出于便利采用无调整豆乳约 400 ml（Marusan 有机无调整豆乳，200 mL × 2 盒）：</p>
 <ul>
 <li>无调整豆乳 400 ml</li>
 <li>香蕉 1 根</li>
@@ -337,35 +402,35 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
 <li>きな粉 10–20 g</li>
 <li>橄榄油 一勺</li>
 </ul>
-<p>不加きな粉也够：氨基酸是互补的，乳蛋白九种必需氨基酸齐全、赖氨酸富余，把燕麦和坚果缺的部分盖过去，整杯九项全部超过 100%。きな粉只多给 4–7 g 蛋白质，有没有它结论一样。</p>
-<p>必需氨基酸达标率（不加きな粉，100% 为够用线；长条一格约 20%，五格为够用线）：</p>
+<p>不加きな粉时必需氨基酸已满足：各来源氨基酸互补，乳蛋白含全部九种必需氨基酸且赖氨酸富余，补足燕麦与坚果蛋白的限制性氨基酸，整杯九项达标率均超过 100%。きな粉仅增加 4–7 g 蛋白质，不改变结论。</p>
+<p>必需氨基酸达标率（不加きな粉；100% 为参照需要量；条形每格约 20%，五格对应 100%）：</p>
 <div class="tw"><table>
 <thead>
-<tr class="header"><th>氨基酸</th><th>参照线 mg/g</th><th>达标率</th><th>长条</th></tr>
+<tr class="header"><th>氨基酸</th><th>参照值（mg/g 蛋白质）</th><th>达标率</th><th>条形</th></tr>
 </thead>
 <tbody>
 <tr class="odd"><td>组氨酸</td><td>15</td><td>166%</td><td>████████</td></tr>
 <tr class="even"><td>异亮氨酸</td><td>30</td><td>157%</td><td>████████</td></tr>
 <tr class="odd"><td>亮氨酸</td><td>59</td><td>141%</td><td>███████</td></tr>
 <tr class="even"><td>赖氨酸（最低）</td><td>45</td><td>134%</td><td>███████</td></tr>
-<tr class="odd"><td>蛋+胱氨酸</td><td>22</td><td>155%</td><td>████████</td></tr>
-<tr class="even"><td>苯丙+酪氨酸</td><td>38</td><td>227%</td><td>███████████</td></tr>
+<tr class="odd"><td>蛋氨酸+胱氨酸</td><td>22</td><td>155%</td><td>████████</td></tr>
+<tr class="even"><td>苯丙氨酸+酪氨酸</td><td>38</td><td>227%</td><td>███████████</td></tr>
 <tr class="odd"><td>苏氨酸</td><td>23</td><td>173%</td><td>█████████</td></tr>
 <tr class="even"><td>色氨酸</td><td>6</td><td>220%</td><td>███████████</td></tr>
 <tr class="odd"><td>缬氨酸</td><td>39</td><td>151%</td><td>████████</td></tr>
 </tbody>
 </table></div>
-<p>这组数是按牛奶 400 ml 做基底算的。换成无调整豆乳 400 ml，蛋白质总量相近（豆乳每 100 ml 约 3.5–4.5 g，以包装为准），赖氨酸略少，粗估每 1 g 蛋白质仍在参照线 45 mg 以上，结论不变。赖氨酸的算法（蛋白质 g → 赖氨酸 mg）：牛奶 400 ml 约 13 g → 1050；燕麦 35 g 约 4.8 g → 190；坚果 20 g 约 3.8 g → 120；蔬菜和凯尔粉约 4.5 g → 220；香蕉等约 1 g → 50。合计约 27 g 蛋白质、1630 mg，每 1 g 蛋白质约 60 mg。这是按食物成分典型值粗算，非实测，未逐项查表，未扣除消化率。</p>
-<p>按装配规则读这张表：最低的赖氨酸也有 134%，没有哪一项卡住别人，27 g 蛋白质按配方都能用上；超出的部分（比如苯丙+酪氨酸的 227%）不会让这杯“更能长肌肉”，只会被分解当能量。这杯要补的是总量：一天约需 65–85 g，其余 40–55 g 靠别的餐。亮氨酸约 2–2.5 g（59 × 1.41 × 27 ≈ 2.2 g），刚到够用线；想更稳可加 100–150 g 无糖酸奶，或豆乳加到 500 ml。</p>
+<p>上表以牛奶 400 ml 为基底计算。基底换为无调整豆乳 400 ml 后，蛋白质总量相近（豆乳约 3.5–4.5 g/100 ml，以包装标示为准），赖氨酸略低，粗估仍高于参照值 45 mg/g 蛋白质，结论不变。赖氨酸估算（蛋白质 g → 赖氨酸 mg）：牛奶 400 ml 约 13 g → 1050；燕麦 35 g 约 4.8 g → 190；坚果 20 g 约 3.8 g → 120；蔬菜和凯尔粉约 4.5 g → 220；香蕉等约 1 g → 50。合计约 27 g 蛋白质、1630 mg 赖氨酸，约 60 mg/g 蛋白质。以上为按食物成分典型值的粗算，非实测，未逐项查成分表，未校正消化率。</p>
+<p>按限制性氨基酸原则解读：最低的赖氨酸为 134%，不存在限制性氨基酸，27 g 蛋白质均可按 mRNA 编码顺序用于蛋白质合成；超出需要的部分（如苯丙氨酸+酪氨酸 227%）不增加肌蛋白合成，经脱氨基后碳骨架氧化供能。该奶昔的缺口在总量：每日需要约 65–85 g，其余 40–55 g 由其他餐次提供。亮氨酸约 2–2.5 g（59 × 1.41 × 27 ≈ 2.2 g），刚达到参照水平；如需余量，可加入无糖酸奶 100–150 g，或将豆乳增至 500 ml。</p>
 <h3>牛奶与豆乳</h3>
-<p>牛奶和豆乳各管一件事。牛奶管钙、维生素 B12 和乳蛋白，九种必需氨基酸齐全、赖氨酸富余，现在用来做可可牛奶，按胃肠耐受选普通或无乳糖牛奶。无调整豆乳管大豆蛋白、不饱和脂肪酸、大豆异黄酮和卵磷脂，不含乳糖，大豆脂质有助于脂溶性营养吸收；但没强化的产品钙和 B12 通常低于牛奶，靠牛奶、鱼罐头和别的餐补上。反复腹泻要就医，不能只凭症状认定乳糖不耐受。</p>
+<p>牛奶与豆乳的营养贡献不同。牛奶提供钙、维生素 B12 和乳蛋白（含全部九种必需氨基酸，赖氨酸富余），目前用作可可牛奶的液相基底，按胃肠耐受性选择普通或无乳糖牛奶。无调整豆乳提供大豆蛋白、不饱和脂肪酸、大豆异黄酮和卵磷脂，不含乳糖；其中的大豆脂质可作为同餐脂溶性营养素经胆汁酸乳化进入混合胶束的载体；未强化产品的钙和 B12 通常低于牛奶，由牛奶、鱼罐头及其他餐次补充。反复腹泻应就医，不能仅凭症状判定乳糖不耐受。</p>
 <div class="tw"><table>
 <thead>
 <tr class="header"><th>Marusan 的大豆加工技术</th><th>原理与作用</th></tr>
 </thead>
 <tbody>
-<tr class="odd"><td>脱皮与去胚轴</td><td>减轻苦涩味，也可能损失部分植物化学成分</td></tr>
-<tr class="even"><td>两阶段精细研磨</td><td>减小颗粒，改善细腻度</td></tr>
+<tr class="odd"><td>脱皮与去胚轴</td><td>降低苦涩味，同时可能损失部分植物化学成分</td></tr>
+<tr class="even"><td>两阶段精细研磨</td><td>减小粒径，改善口感细腻度</td></tr>
 <tr class="odd"><td>氮气隔氧</td><td>降低氧浓度，抑制酶促脂质氧化</td></tr>
 <tr class="even"><td>加热与酶失活</td><td>抑制脂氧合酶活性</td></tr>
 <tr class="odd"><td>真空脱臭</td><td>去除部分挥发性异味</td></tr>
@@ -374,7 +439,7 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
 <tr class="even"><td>无菌灌装</td><td>支持未开封常温保存</td></tr>
 </tbody>
 </table></div>
-<p>豆腥味的来路：大豆一破碎，脂氧合酶、氧气和不饱和脂质碰到一起，生成氧化产物和豆腥味；氮气置换和加热就是在这一步把链条掐断，实际营养保留率要靠检测。研磨和均质改善的是物理稳定性，合规的食品添加剂不因此就有害。</p>
+<p>豆腥味的来源：大豆组织破碎后细胞区室化被破坏，脂氧合酶与不饱和脂质、O₂ 接触，催化脂质氧化，生成具豆腥味的氧化产物；氮气置换降低氧浓度、加热使脂氧合酶失活，即在这一步阻断反应。实际营养保留率需检测确认。研磨与均质改善的是物理稳定性，合规的食品添加剂不因此即有害。</p>
 <div class="tw"><table>
 <thead>
 <tr class="header"><th>技术</th><th>Marusan</th><th>Kikkoman</th></tr>
@@ -392,34 +457,34 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
 <tr class="even"><td>高浓度豆乳</td><td>有</td><td>有</td></tr>
 </tbody>
 </table></div>
-<p>Marusan 公开资料侧重氧化控制、风味和均质，Kikkoman 体现原料管理、规模化生产和加工积累。未公开不代表没有采用，没有独立对照实验，判断不了两家营养保留率谁高。厂商资料入口：Marusan 工厂介绍、豆乳工艺、有机无调整豆乳页面，Kikkoman 豆乳生产工艺、豆乳一丁（未逐页复查）。</p>
-<p>豆腐和豆乳共用前半段：大豆筛选 → 预处理 → 研磨与蛋白质抽提 → 加热 → 豆渣分离 → 豆乳；豆腐再往下：豆乳 → 加凝固剂 → 蛋白质凝胶化 → 成型 → 包装，品质取决于蛋白质浓度、凝固条件、持水性和凝胶结构。Marusan 饮用豆乳的工艺不能直接当成它的豆腐工艺（待查）。包装上，200 mL 小盒现开现用、少一道开封后储存；1 L 装单位成本和包装消耗低，开封后冷藏尽快喝完。工业隔氧管的是生产阶段，不是开封后永久隔氧，目前没有定量证据说小包装的营养保留明显好于正确冷藏的大包装。</p>
+<p>Marusan 公开资料侧重氧化控制、风味和均质，Kikkoman 体现原料管理、规模化生产和加工积累。未公开不代表未采用；缺乏独立对照实验，无法判断两家营养保留率高低。厂商资料入口：Marusan 工厂介绍、豆乳工艺、有机无调整豆乳页面，Kikkoman 豆乳生产工艺、豆乳一丁（未逐页复查）。</p>
+<p>豆腐与豆乳共用前段工艺：大豆筛选 → 预处理 → 研磨与蛋白质抽提 → 加热 → 豆渣分离 → 豆乳；豆腐继续：豆乳 → 加凝固剂 → 蛋白质凝胶化 → 成型 → 包装，品质取决于蛋白质浓度、凝固条件、持水性和凝胶结构。Marusan 饮用豆乳的工艺不能直接视为其豆腐工艺（待查）。包装：200 mL 小盒单次开封即用完，无开封后储存环节；1 L 装单位成本与包材消耗低，开封后需冷藏并尽快饮用完。工业隔氧仅作用于生产阶段，开封后不再隔氧；目前无定量证据表明小包装的营养保留显著优于正确冷藏的大包装。</p>
 <h3>鱼罐头</h3>
-<p>鱼罐头是核心动物蛋白，几样常吃食材在一天里各补什么：</p>
-<pre class="txt"><code>foods(day):
-    protein_core = 鱼罐头(每周 2～4 餐) + 牛奶 + 豆腐 + 青豌豆 + 坚果     # 蛋白质合成的原料
+<p>鱼罐头是核心动物蛋白来源。常用食材在每日膳食中的营养分工：</p>
+<pre class="txt"><code>daily_intake(day):
+    protein_core = 鱼罐头(每周 2～4 餐) + 牛奶 + 豆腐 + 青豌豆 + 坚果     # 蛋白质合成的氨基酸来源
     minerals    += 可可粉(铜, 锰, 镁)                                   # 挂在加工步骤上的参数接口
-    vitamins    += 蔬菜(维C, 维K, 叶酸, 胡萝卜素)                        # 可可几乎不补
-    caffeine     = 咖啡 或 抹茶                                         # 看剂量、茶氨酸、自己的睡眠反应
-    cook(鱼罐头) = 倒掉汤汁 → 番茄或味噌同煮 → 出锅淋柠檬汁和生橄榄油      # 不煎、不烤焦
-    constraint   = 不放刺激性调味料</code></pre>
-<p>鱼罐头控制在每周 2～4 餐，其余餐次由豆腐、牛奶、青豌豆和坚果提供蛋白，避免长期只吃海鱼。鱼罐头在维生素 B12、维生素D 和 EPA、DHA 上明显优于牛肉、鸡肉；B12 植物性食物普遍缺乏，靠鱼罐头和牛奶补。连骨装罐的沙丁鱼还能补钙。青豌豆、豆腐和谷物意面的氨基酸能互补，但一天的蛋白质和氨基酸够不够要按实际份量算。沙丁鱼是高嘌呤食物，每周几餐要和嘌呤一起看；金枪鱼类注意汞，不当唯一固定的鱼。植物里锌密度更高的是南瓜子、火麻仁，腰果、杏仁、核桃次之；植酸对锌、铁吸收的影响没法用一个固定比例抵消。</p>
-<p>无油版（オイル不使用）不含大豆油，但为了补口感会加增稠或胶凝成分。by Amazon 无油鲣鱼的配料是鲣鱼、食盐、寒天、蔬菜提取物／调味剂（氨基酸等）、增粘剂（加工淀粉）；by Amazon 油泡鲣鱼／黄鳍金枪鱼是鱼肉、大豆油、食盐、（蔬菜提取物）／调味剂（氨基酸等），没有增稠剂和加工淀粉。</p>
+    vitamins    += 蔬菜(维生素C, 维生素K, 叶酸, 胡萝卜素)                # 可可几乎不提供
+    caffeine     = 咖啡 或 抹茶                                         # 取决于剂量、茶氨酸、个体睡眠反应
+    process(鱼罐头) = discard_liquid → moist_heat(番茄 或 味噌) → co_ingest_lipid(柠檬汁 + 未加热橄榄油)   # 无煎制、无表面碳化
+    constraint   = 不使用刺激性调味料</code></pre>
+<p>鱼罐头控制在每周 2～4 餐，其余餐次由豆腐、牛奶、青豌豆和坚果提供蛋白质，避免长期单一依赖海鱼。鱼罐头的维生素 B12、维生素D 和 EPA、DHA 含量明显高于牛肉、鸡肉；B12 在植物性食物中普遍缺乏，由鱼罐头和牛奶提供。带骨装罐的沙丁鱼还可提供钙。青豌豆、豆腐和谷物意面的氨基酸可互补，但每日蛋白质与氨基酸是否充足需按实际摄入量计算。沙丁鱼为高嘌呤食物，每周餐次需结合嘌呤摄入评估；金枪鱼类注意汞暴露，不作为唯一固定鱼种。植物性来源中锌密度较高的是南瓜子、火麻仁，腰果、杏仁、核桃次之；植酸对锌、铁吸收的抑制无法用固定比例折算抵消。</p>
+<p>无油版（オイル不使用）不含大豆油，为改善质构添加增稠或胶凝成分。by Amazon 无油鲣鱼的配料是鲣鱼、食盐、寒天、蔬菜提取物／调味剂（氨基酸等）、增粘剂（加工淀粉）；by Amazon 油浸鲣鱼／黄鳍金枪鱼是鱼肉、大豆油、食盐、（蔬菜提取物）／调味剂（氨基酸等），不含增稠剂和加工淀粉。</p>
 <div class="tw"><table>
 <thead>
-<tr class="header"><th>项目（每罐约 70 g）</th><th>油泡鲣鱼（シーチキンマイルド フレーク）</th><th>无油鲣鱼（オイル不使用 シーチキンマイルド）</th></tr>
+<tr class="header"><th>项目（每罐约 70 g）</th><th>油浸鲣鱼（シーチキンマイルド フレーク）</th><th>无油鲣鱼（オイル不使用 シーチキンマイルド）</th></tr>
 </thead>
 <tbody>
 <tr class="odd"><td>热量</td><td>约 191–202 kcal（含液汁）</td><td>约 52–54 kcal</td></tr>
 <tr class="even"><td>蛋白质</td><td>约 12.0–12.6 g</td><td>约 12.0–12.1 g</td></tr>
-<tr class="odd"><td>脂肪</td><td>约 15.8–16.8 g</td><td>约 0.3–0.5 g</td></tr>
+<tr class="odd"><td>脂质</td><td>约 15.8–16.8 g</td><td>约 0.3–0.5 g</td></tr>
 </tbody>
 </table></div>
-<p>两者蛋白质几乎一样，差别全在油。油泡版脂肪里约 15.3–16.3 g 是加进去的大豆油，鱼自己的脂肪不到 1 g；沥掉多余的油后残留脂肪约 4–6 g，热量约 95–110 kcal，看产品和沥得多干净。沥油这一步就砍掉一半左右热量，留下的油正好让鱼肉不干。油泡鲣鱼开罐即食、肉质滑润；无油鲣鱼直接吃偏干，往往要另加橄榄油或酱料，而且含加工淀粉和寒天。</p>
-<p>鱼种：鲣鱼（マイルド系列）是红肉鱼，铁和维生素 B12 较丰富，可能略带酸味和鱼腥味，甲基汞蓄积较低是相对大型金枪鱼而言（待查）。黄鳍金枪鱼（Lフレーク／L 片状）肉质细腻、风味清淡，油泡版单罐蛋白质约 13.5 g、脂肪约 16.9 g。</p>
-<p>价格（2026-11，会过期）：7-Eleven 联名 3 罐装油泡鲣鱼税前 448 日元、含税 483 日元，约 161 日元／罐；by Amazon 12 罐装常见约 2,239–2,246 日元（约 187 日元／罐），定期购 9 折后约 168 日元／罐，促销时约 1,357–1,800 日元（约 113–150 日元／罐）；L 片状油泡黄鳍金枪鱼和油泡鲣鱼价格接近。</p>
+<p>两者蛋白质含量几乎相同，差异全部来自添加的大豆油。油浸版脂质中约 15.3–16.3 g 来自添加的大豆油，鱼肉自身脂质不足 1 g；去除游离油相后残留脂质约 4–6 g，能量约 95–110 kcal，取决于产品与去油程度。去油可使能量下降约一半，残留脂质维持鱼肉的湿润质构。油浸鲣鱼开罐即可食用，质地润滑；无油鲣鱼单独食用质构偏干，通常需另加橄榄油或调味料，且含加工淀粉与寒天。</p>
+<p>鱼种：鲣鱼（マイルド系列）为红肉鱼，铁和维生素 B12 含量较高，可能略带酸味和腥味；甲基汞蓄积较低是相对大型金枪鱼而言（待查）。黄鳍金枪鱼（Lフレーク／L 片状）肉质细腻、风味清淡，油浸版单罐蛋白质约 13.5 g、脂质约 16.9 g。</p>
+<p>价格（2026-11，会过期）：7-Eleven 联名 3 罐装油浸鲣鱼税前 448 日元、含税 483 日元，约 161 日元／罐；by Amazon 12 罐装常见约 2,239–2,246 日元（约 187 日元／罐），定期购 9 折后约 168 日元／罐，促销时约 1,357–1,800 日元（约 113–150 日元／罐）；L 片状油浸黄鳍金枪鱼与油浸鲣鱼价格接近。</p>
 
-<figure class="f-foods box"><span class="tag">图 · 鱼罐头沥油</span>
+<figure class="f-foods box"><span class="tag">图 · 鱼罐头去除填充油前后的脂质</span>
 <style>
 .f-foods{margin:2.2em 0;padding:34px 20px 18px}
 .f-foods svg{width:100%;height:auto;display:block;background-image:linear-gradient(var(--g1) 1px,transparent 1px),linear-gradient(90deg,var(--g1) 1px,transparent 1px);background-size:20px 20px}
@@ -438,18 +503,18 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
 .f-foods .tg rect{fill:var(--accfill)}
 .f-foods .tg text{font:600 10px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.1em;fill:var(--accink)}
 </style>
-<svg viewBox="0 0 540 300" role="img" aria-label="三种鱼罐头每罐约 70 g 的热量、蛋白质、脂肪对比条；沥油开关让油泡版的脂肪和热量条缩短">
+<svg viewBox="0 0 540 300" role="img" aria-label="三种鱼罐头每罐约 70 g 的热量、蛋白质、脂肪对比条；去除填充油开关让油浸版的脂肪和热量条缩短">
 <defs>
 <pattern id="f-foods-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" style="stroke:var(--acc);stroke-width:1.4"/></pattern>
 </defs>
 <g id="f-foods-g"></g>
 </svg>
 <div class="ctl">
-<button id="f-foods-drain" class="main">沥油</button>
-<label>沥油程度 <input type="range" id="f-foods-t" min="0" max="100" step="1" value="0"><b id="f-foods-tv">0%</b></label>
+<button id="f-foods-drain" class="main">去除填充油</button>
+<label>去除填充油程度 <input type="range" id="f-foods-t" min="0" max="100" step="1" value="0"><b id="f-foods-tv">0%</b></label>
 </div>
 <p class="ro" id="f-foods-ro"></p>
-<figcaption>三行是三种罐头（每罐约 70 g），三栏是热量、蛋白质、脂肪，数字取选购页；条形实心部分到范围下限，浅色延伸到上限。脂肪条里实心紫是鱼自己的脂肪（不到 1 g），斜线是加进去的大豆油。按"沥油"或拖滑块，油泡版的大豆油被倒掉，脂肪从 15.8–16.8 g 降到约 4–6 g，热量从 191–202 降到约 95–110 kcal，虚框留着沥油前的长度；蛋白质那栏不动。黄鳍金枪鱼的热量和沥油后数值选购页没记，标"估"的是按每克蛋白质 4 kcal、脂肪 9 kcal 和鲣鱼的沥油结果推的，示意。</figcaption>
+<figcaption>三行是三种罐头（每罐约 70 g），三栏是能量、蛋白质、脂质，数字取自商品页；条形实心部分到范围下限，浅色延伸到上限。脂质条中实心紫为鱼肉内源脂质（不到 1 g），斜线为添添加的大豆油。按"去除填充油"或拖滑块，油浸版的大豆油被去除，脂质从 15.8–16.8 g 降到约 4–6 g，能量从 191–202 降到约 95–110 kcal，虚框保留去除前的长度；蛋白质一栏不变。黄鳍金枪鱼的能量和去除后数值商品页未标，标"估"的按蛋白质 4 kcal/g、脂质 9 kcal/g 和鲣鱼的去除结果推算，示意。</figcaption>
 <script>
 {
   const F = document.querySelector('.f-foods');
@@ -461,12 +526,12 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
 
   /* ---------- 数值部分（选购页，每罐约 70 g） ---------- */
   const CANS = [
-    { n: '油泡鲣鱼', sub: 'シーチキンマイルド', kcal: [191, 202], kcalD: [95, 110], pro: [12.0, 12.6], own: 0.5, fat: [15.8, 16.8], fatD: [4, 6], oil: true },
-    { n: '无油鲣鱼', sub: 'オイル不使用', kcal: [52, 54], kcalD: [52, 54], pro: [12.0, 12.1], own: 0, fat: [0.3, 0.5], fatD: [0.3, 0.5], oil: false },
-    { n: '油泡黄鳍金枪鱼', sub: 'Lフレーク', kcal: [206, 206], kcalD: [90, 108], pro: [13.5, 13.5], own: 0, fat: [16.9, 16.9], fatD: [4, 6], oil: true, est: true }
+    { n: '油浸鲣鱼', sub: 'シーチキンマイルド', kcal: [191, 202], kcalD: [95, 110], pro: [12.0, 12.6], own: 0.5, fat: [15.8, 16.8], fatD: [4, 6], oil: true },
+    { n: '非油浸鲣鱼', sub: 'オイル不使用', kcal: [52, 54], kcalD: [52, 54], pro: [12.0, 12.1], own: 0, fat: [0.3, 0.5], fatD: [0.3, 0.5], oil: false },
+    { n: '油浸黄鳍金枪鱼', sub: 'Lフレーク', kcal: [206, 206], kcalD: [90, 108], pro: [13.5, 13.5], own: 0, fat: [16.9, 16.9], fatD: [4, 6], oil: true, est: true }
   ];
   const lerp = (a, b, t) => a + (b - a) * t;
-  function state(c, t) {                          // t = 沥油程度 0..1
+  function state(c, t) {                          // t = 去除填充油程度 0..1
     return {
       kcal: [lerp(c.kcal[0], c.kcalD[0], t), lerp(c.kcal[1], c.kcalD[1], t)],
       fat: [lerp(c.fat[0], c.fatD[0], t), lerp(c.fat[1], c.fatD[1], t)],
@@ -481,7 +546,7 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
   const P = [                                     // 三栏：热量、蛋白质、脂肪
     { x: 150, w: 121, max: 220, ticks: [0, 100, 200], h: '热量', u: 'kcal' },
     { x: 292, w: 100, max: 20, ticks: [0, 10, 20], h: '蛋白质', u: 'g' },
-    { x: 414, w: 100, max: 20, ticks: [0, 10, 20], h: '脂肪', u: 'g' }
+    { x: 414, w: 100, max: 20, ticks: [0, 10, 20], h: '脂质', u: 'g' }
   ];
   const RY = [104, 160, 216], BH = 14, AXY = 238;
   const X = (p, v) => p.x + Math.min(v, p.max) / p.max * p.w;
@@ -525,11 +590,11 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
       const pk = P[0];
       s += bar(pk, y, st.kcal[0], st.kcal[1], 'fill:var(--acc);fill-opacity:.75', c.oil && t > 0.01 ? c.kcal[1] : 0);
       s += '<text class="num" x="' + pk.x + '" y="' + (y - 11) + '">' + rg(st.kcal[0], st.kcal[1], k0) + (c.est ? e : '') + '</text>';
-      // 蛋白质（沥油不动）
+      // 蛋白质（去除填充油不动）
       const pp = P[1];
       s += bar(pp, y, c.pro[0], c.pro[1], 'fill:var(--hfl);fill-opacity:.8', 0);
       s += '<text class="num" x="' + pp.x + '" y="' + (y - 11) + '">' + rg(c.pro[0], c.pro[1], r1) + '</text>';
-      // 脂肪：鱼自己的脂肪 + 大豆油
+      // 脂肪：鱼肉内源脂质 + 大豆油
       const pf = P[2];
       if (c.oil && t > 0.01) s += '<rect x="' + pf.x + '" y="' + (y - BH / 2) + '" width="' + (X(pf, c.fat[1]) - pf.x).toFixed(1) + '" height="' + BH + '" style="fill:none;stroke:var(--mute);stroke-width:.8;stroke-dasharray:3 2"/>';
       if (c.oil) {
@@ -543,7 +608,7 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
       const fe = c.est && t > 0.01 ? e : '';
       s += '<text class="num" x="' + pf.x + '" y="' + (y - 11) + '">' + rg(st.fat[0], st.fat[1], r1) + fe + '</text>';
     });
-    // 标注：大豆油 / 沥掉
+    // 标注：大豆油 / 去除
     const pf = P[2], st0 = state(CANS[0], t);
     if (t < 0.5) {
       const ax = X(pf, 9);
@@ -552,15 +617,15 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
     } else {
       const ax = (X(pf, st0.fat[1]) + X(pf, CANS[0].fat[1])) / 2;
       s += '<line x1="' + ax.toFixed(1) + '" y1="' + (RY[0] + BH / 2) + '" x2="' + ax.toFixed(1) + '" y2="' + (RY[0] + 19) + '" style="stroke:var(--acc);stroke-width:.8"/>';
-      s += tag(Math.min(ax - 24, 474), RY[0] + 30, '沥掉');
+      s += tag(Math.min(ax - 24, 474), RY[0] + 30, '去除');
     }
     // 图例
     const ly = 280;
-    s += '<rect x="34" y="' + (ly - 9) + '" width="12" height="10" style="fill:var(--acc)"/><text class="zh" x="52" y="' + ly + '">鱼自己的脂肪</text>';
-    s += '<rect x="150" y="' + (ly - 9) + '" width="12" height="10" style="fill:url(#f-foods-hatch);stroke:var(--acc);stroke-width:.8"/><text class="zh" x="168" y="' + ly + '">加的大豆油</text>';
-    s += '<rect x="256" y="' + (ly - 9) + '" width="12" height="10" style="fill:none;stroke:var(--mute);stroke-dasharray:3 2"/><text class="zh" x="274" y="' + ly + '">沥油前</text>';
-    s += '<circle cx="356" cy="' + (ly - 4) + '" r="3.5" style="fill:var(--acc)"/><text class="zh" x="366" y="' + ly + '">油泡</text>';
-    s += '<circle cx="410" cy="' + (ly - 4) + '" r="3.5" style="fill:none;stroke:var(--acc)"/><text class="zh" x="420" y="' + ly + '">无油</text>';
+    s += '<rect x="34" y="' + (ly - 9) + '" width="12" height="10" style="fill:var(--acc)"/><text class="zh" x="52" y="' + ly + '">鱼肉内源脂质</text>';
+    s += '<rect x="150" y="' + (ly - 9) + '" width="12" height="10" style="fill:url(#f-foods-hatch);stroke:var(--acc);stroke-width:.8"/><text class="zh" x="168" y="' + ly + '">添加的大豆油</text>';
+    s += '<rect x="256" y="' + (ly - 9) + '" width="12" height="10" style="fill:none;stroke:var(--mute);stroke-dasharray:3 2"/><text class="zh" x="274" y="' + ly + '">去除填充油前</text>';
+    s += '<circle cx="356" cy="' + (ly - 4) + '" r="3.5" style="fill:var(--acc)"/><text class="zh" x="366" y="' + ly + '">油浸</text>';
+    s += '<circle cx="410" cy="' + (ly - 4) + '" r="3.5" style="fill:none;stroke:var(--acc)"/><text class="zh" x="420" y="' + ly + '">非油浸</text>';
     G.innerHTML = s;
     readout();
   }
@@ -570,18 +635,18 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
     const dF = [a.fat[1] - s.fat[1], a.fat[0] - s.fat[0]], dK = [a.kcal[1] - s.kcal[1], a.kcal[0] - s.kcal[0]];
     const keep = Math.round((s.kcal[0] + s.kcal[1]) / (a.kcal[0] + a.kcal[1]) * 100);
     const per = (g, v) => (g / v * 100).toFixed(1);
-    let h = '沥油 ' + pct + '%：油泡鲣鱼 脂肪 ' + rg(s.fat[0], s.fat[1], r1) + ' g';
+    let h = '去除填充油 ' + pct + '%：油浸鲣鱼 脂质 ' + rg(s.fat[0], s.fat[1], r1) + ' g';
     if (pct > 0) h += '（少约 ' + rg(dF[0], dF[1], r1) + ' g），热量 ' + rg(s.kcal[0], s.kcal[1], k0) + ' kcal（少约 ' + rg(dK[0], dK[1], k0) + '，剩原来的 ' + keep + '%）';
-    else h += '，其中约 15.3–16.3 g 是加的大豆油；热量 191–202 kcal';
+    else h += '，其中约 15.3–16.3 g 是添加的大豆油；热量 191–202 kcal';
     h += '；蛋白质 12.0–12.6 g 不变';
-    h += '<span>每 100 kcal 的蛋白质：油泡鲣鱼现在约 ' + per(12.3, (s.kcal[0] + s.kcal[1]) / 2) + ' g，无油鲣鱼约 ' + per(12.05, 53) + ' g。</span>';
-    h += '<span>和无油鲣鱼比，油泡版现在多 ' + rg(s.kcal[0] - b.kcal[1], s.kcal[1] - b.kcal[0], k0) + ' kcal；' + (pct >= 100 ? '沥油后留下的油正好让鱼肉不干，无油版直接吃偏干，还含加工淀粉和寒天。' : '差别全在油，蛋白质几乎一样。') + '</span>';
+    h += '<span>每 100 kcal 的蛋白质：油浸鲣鱼现在约 ' + per(12.3, (s.kcal[0] + s.kcal[1]) / 2) + ' g，非油浸鲣鱼约 ' + per(12.05, 53) + ' g。</span>';
+    h += '<span>和非油浸鲣鱼比，油浸版现在多 ' + rg(s.kcal[0] - b.kcal[1], s.kcal[1] - b.kcal[0], k0) + ' kcal；' + (pct >= 100 ? '去除填充油后残留脂质约 4–6 g；非油浸版含水量低，并含加工淀粉与琼脂。' : '差异全部来自添加的脂质，蛋白质含量几乎相同。') + '</span>';
     $('ro').innerHTML = h;
     $('tv').textContent = pct + '%';
     $('t').value = pct;
     $('drain').classList.toggle('on', t > 0.5);
     $('drain').classList.toggle('main', t <= 0.5);
-    $('drain').textContent = t > 0.5 ? '还原（不沥油）' : '沥油';
+    $('drain').textContent = t > 0.5 ? '还原（保留填充油）' : '去除填充油';
   }
 
   function animateTo(target) {
@@ -603,19 +668,19 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
 </script>
 </figure>
 
-<p>青花鱼（鲭鱼）是油脂丰富的青皮鱼，腥味主要来自不饱和脂肪酸的氧化产物和三甲胺，只用蒜和橄榄油容易压不住。思路不是单纯掩盖鱼味，而是结合酸度、脂溶性香料和发酵鲜味。酸：做意面或冷荞麦面时出锅前挤半个柠檬，或淋柚子醋（ポン酢）；番茄富含谷氨酸又带果酸，用番茄膏或碎番茄罐头和青花鱼同煮就是一锅海鲜红酱，两种鲜味叠在一起；吃荞麦面时把 1–2 颗梅干（梅干し）捏碎拌进鱼肉。香料：鱼油能带出脂溶性香气，姜黄粉和鱼同煮形成底味；咖喱粉多数配方里有辣椒和胡椒，要按配料表挑不含这些的，挑不到就只用姜黄；干迷迭香、百里香可以用，不配黑胡椒。发酵：水煮青花鱼罐头煮面汤时加一小勺味噌，或直接选味噌煮青花鱼罐头；管装生姜泥（おろし生姜）和酱油调匀淋在鱼肉上。</p>
-<p>对腥味敏感就倒掉罐头汤汁只取鱼肉，必要时用厨房纸吸干表面水分。不产生油烟是硬规则，所以不煎，最省事的公式是：</p>
-<pre class="txt"><code>倒掉罐头汤汁 + 番茄或味噌同煮 + 出锅淋柠檬汁和生橄榄油</code></pre>
-<p>橄榄油出锅后再淋，不冒烟，脂溶性香气和营养照样靠同一餐的油带走。味噌煮青花鱼罐头已经用盐曲和味噌调过味，钠很足，配意面或冷冻蔬菜时不用再加盐；和清淡的水煮沙丁鱼罐头交替，可以平衡全天的热量和钠。单罐热量约 492 kcal、约 391 kcal 和保质期 2～3 年这几个数以罐头标签为准（待查）。</p>
-<p>长期储备：冷冻条件和保存周期有限时，用耐储存食材替代新鲜牛肉、鸡肉。动物性核心是国产味噌煮青花鱼罐头、盐姜水煮沙丁鱼罐头和常温牛奶；植物蛋白和碳水是意大利面、青豌豆、豆腐；微量元素和脂肪来自混合坚果、70% 以上可可黑巧克力和植物油；维生素和纤维基底是冷冻菠菜、冷冻西兰花、冷冻蓝莓和 100% 野菜汁。</p>
+<p>青花鱼（鲭鱼）为高脂青皮鱼，腥味主要来自不饱和脂肪酸的氧化产物和三甲胺，仅用大蒜与橄榄油难以掩蔽。处理思路不是单纯掩盖，而是组合酸度、脂溶性香气成分与发酵来源的鲜味物质。酸：与意面或冷荞麦面同食时，在加热结束后加入半个柠檬的汁液或柚子醋（ポン酢）；番茄含谷氨酸与有机酸，以番茄膏或番茄碎罐头与青花鱼共同湿热加热，番茄谷氨酸与鱼肉呈味成分产生鲜味叠加；配荞麦面时将 1–2 颗梅干（梅干し）破碎后与鱼肉混合。香料：鱼体脂质可溶解并携带脂溶性香气成分，姜黄粉与鱼共同加热形成基础风味；多数咖喱粉配方含辣椒和胡椒，需按配料表选择不含者，无合适产品则仅用姜黄；可用干迷迭香、百里香，不使用黑胡椒。发酵：水煮青花鱼罐头加入面汤加热时加少量味噌（一小勺），或直接选用味噌煮青花鱼罐头；管装生姜泥（おろし生姜）与酱油混合后加于鱼肉。</p>
+<p>对腥味敏感时，弃去罐内液相、仅取鱼肉，必要时用吸水纸去除表面水分。不产生烹调油烟是硬性规则，因此不采用煎制；最简流程：</p>
+<pre class="txt"><code>discard_liquid(罐头) + moist_heat(番茄 或 味噌) + co_ingest_lipid(柠檬汁 + 未加热橄榄油, 加热结束后加入)</code></pre>
+<p>有水相存在时加热体系温度受限于约 100°C，不发生脂质热解与表面碳化；橄榄油在加热结束后加入，不经高温、不产生油烟，同餐脂质仍作为脂溶性香气成分与脂溶性营养素的载体，经胆汁酸乳化进入混合胶束后吸收。味噌煮青花鱼罐头已以盐曲和味噌调味，钠含量高，与意面或冷冻蔬菜同食时不再加盐；与调味较淡的水煮沙丁鱼罐头交替，用于平衡每日能量与钠摄入。单罐能量约 492 kcal、约 391 kcal 和保质期 2～3 年这几个数值以罐头标签为准（待查）。</p>
+<p>长期储备：冷冻条件与保存期有限时，以耐储存食材替代新鲜牛肉、鸡肉。动物蛋白核心为国产味噌煮青花鱼罐头、盐姜水煮沙丁鱼罐头和常温牛奶；植物蛋白与碳水化合物来源为意大利面、青豌豆、豆腐；微量元素与脂质来源为混合坚果、70% 以上可可黑巧克力和植物油；维生素与膳食纤维来源为冷冻菠菜、冷冻西兰花、冷冻蓝莓和 100% 野菜汁。</p>
 <h3>可可</h3>
-<p>可可补的主要是矿物质（镁、铜、锰、铁、锌），维生素几乎没有。蔬菜正好相反，矿物质密度不一定更高，但维生素（C、K、叶酸、胡萝卜素）和膳食纤维多得多，热量低很多。</p>
+<p>可可提供的主要是矿物质（镁、铜、锰、铁、锌），几乎不含维生素。蔬菜相反：矿物质密度未必更高，但维生素（C、K、叶酸、胡萝卜素）与膳食纤维含量高得多，能量密度低得多。</p>
 <div class="tw"><table>
 <thead>
-<tr class="header"><th>每 100 g（USDA，约数）</th><th>无糖可可粉</th><th>70–85% 黑巧</th><th>牛奶巧克力</th><th>菠菜（生）</th><th>西兰花（生）</th><th>成人每日需要</th></tr>
+<tr class="header"><th>每 100 g（USDA，约数）</th><th>无糖可可粉</th><th>70–85% 黑巧</th><th>牛奶巧克力</th><th>菠菜（生）</th><th>西兰花（生）</th><th>成人每日需要量</th></tr>
 </thead>
 <tbody>
-<tr class="odd"><td>热量 kcal</td><td>230</td><td>~600</td><td>~535</td><td>23</td><td>34</td><td>—</td></tr>
+<tr class="odd"><td>能量 kcal</td><td>230</td><td>~600</td><td>~535</td><td>23</td><td>34</td><td>—</td></tr>
 <tr class="even"><td>镁 mg</td><td>~500</td><td>~230</td><td>~63</td><td>79</td><td>21</td><td>310–420</td></tr>
 <tr class="odd"><td>铁 mg</td><td>~14</td><td>~12</td><td>~2.4</td><td>2.7</td><td>0.7</td><td>男 8 / 女 18</td></tr>
 <tr class="even"><td>铜 mg</td><td>~3.8</td><td>~1.8</td><td>~0.5</td><td>0.13</td><td>0.05</td><td>0.9</td></tr>
@@ -625,17 +690,19 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
 <tr class="even"><td>维生素C / K / 叶酸</td><td>≈0</td><td>≈0</td><td>≈0</td><td>很高</td><td>很高</td><td>—</td></tr>
 </tbody>
 </table></div>
-<p>铜和锰是可可真正突出的地方，一份就能补到可观比例，蔬菜基本比不上。镁方面纯可可和深绿叶菜大致一个量级。铁的数字看着高，但是非血红素铁，可可里的多酚和草酸又抑制吸收，实际吸收率很低，不能靠它补铁。</p>
-<p>成分参考（待查，随样品和测量方法变）：可可脂占生可可豆干重约 50%–55%，压榨后可可粉约 10%–24% 脂肪，脂肪酸约 60% 饱和（硬脂酸约 33%–35%、棕榈酸约 25%–26%）、40% 不饱和（油酸约 33%–35%、亚油酸约 2%–3%）；膳食纤维生豆约 15%–18%、脱脂可可粉约 30%–35%；植物蛋白生豆约 11%–14%、纯可可粉约 20%–25%；碳水生豆干重约 8%–10%；多酚约 6%–8%、可可碱 1.8%–2.5%、咖啡因 0.1%–0.3%。</p>
-<p>加工分四种。碱化可可粉用碱处理降低酸涩、调整颜色和分散性，pH 从约 5.2–5.6 升到 7.0–8.2，黄烷醇损失约 60%–90%（待查，工艺差别很大）；矿物质比多酚耐加工。天然非碱化可可粉保留酸味和烘焙香气，但发酵、烘焙本身也会改变多酚，它能保留多少黄烷醇同样待查。“生可可”的“生”没有统一温度标准，保留了什么要看检测。预调可可饮品粉常加糖、植脂末、乳化剂、香料，看配料顺序，不要和无糖纯可可粉混为一谈。下面这张可可果剖面图，点豆仁和可可脂看营养说明；外果皮、果肉不进可可粉，没设选区。</p>
+<p>铜和锰是可可的突出项，一份即可提供每日需要量的可观比例，蔬菜远不及。镁含量方面，纯可可与深绿叶菜处于同一量级。铁含量数值高，但为非血红素铁，且可可多酚与草酸抑制其吸收，实际吸收率很低，不能作为铁的补充来源。</p>
+<p>成分参考（待查，随样品和测量方法变化）：可可脂占生可可豆干重约 50%–55%，压榨后可可粉含脂质约 10%–24%，脂肪酸约 60% 饱和（硬脂酸约 33%–35%、棕榈酸约 25%–26%）、40% 不饱和（油酸约 33%–35%、亚油酸约 2%–3%）；膳食纤维生豆约 15%–18%、脱脂可可粉约 30%–35%；植物蛋白生豆约 11%–14%、纯可可粉约 20%–25%；碳水化合物生豆干重约 8%–10%；多酚约 6%–8%、可可碱 1.8%–2.5%、咖啡因 0.1%–0.3%。</p>
+<p>加工分四类。碱化可可粉经碱处理中和有机酸、降低酸涩，调整颜色和分散性，pH 从约 5.2–5.6 升至 7.0–8.2，黄烷醇损失约 60%–90%（待查，工艺差异很大）；矿物质对加工的稳定性高于多酚。天然非碱化可可粉保留酸味和烘焙香气，但发酵、烘焙本身也改变多酚，其黄烷醇保留量同样待查。“生可可”的“生”无统一加工温度标准，成分保留需以检测为准。预调可可饮品粉常添加糖、植脂末、乳化剂、香料，按配料表顺序判断，与无糖纯可可粉不同类。下图为可可果剖面，豆仁与可可脂区域可点击查看营养说明；外果皮、果肉不进入可可粉，未设可选区域。</p>
 
 <figure class="orig"><iframe src="../orig/foods-cocoa.html" title="可可果剖面" loading="lazy" style="height:720px"></iframe><figcaption>可可果剖面　·　<a href="../orig/foods-cocoa.html">单独打开</a></figcaption></figure>
 
-<p>冲出来有渣的原因：可可粉不溶于水，只是悬浮，颗粒外裹着可可脂，冷液体浸不透；粉倒进冷奶，外层一湿就把里面的干粉包成小团，搅拌机只能把大团打成小团。解决办法是先用热液体把每个颗粒浸透、把可可脂化开，后面加冷奶就能均匀分散。水温是取舍：60–70°C 足够调开，也更照顾黄烷醇（不是精确的临界温度）；80–90°C 分散更容易、香味更足，但多酚损失可能更多。牛奶可可的做法：纯可可粉分次加进少量约 40°C 温水里，边加边搅成顺滑的可可浆，再兑牛奶，牛奶不用加热。</p>
-<p>可可多酚值不值得追：运动是主引擎，饮食端保留十字花科和常规蔬果，可可按口感选。表儿茶素、原花青素这类多酚在体内是低剂量的异源性化学信号分子，不是直接清除自由基的试剂：轻微刺激 Keap1，温和激活 Nrf2（上调自身抗氧化酶）和 AMPK / PGC-1α（线粒体生物合成），并经内皮型一氧化氮合酶释放一氧化氮，带来几小时的温和血管舒张。规律运动走同一批通路，还多了心输出量带来的血流剪切力、血管结构重塑和毛细血管增生，所以在规律运动的前提下，多酚的增益相对小；具体差多少倍没有定量来源。可可（黄烷-3-醇、原花青素）和蓝莓（花青素）同属类黄酮，基础的心血管和抗炎作用高度重叠，日常有浆果或绿茶就能替代可可多酚；蓝莓在血脑屏障穿透和视网膜微循环上的研究略多。西兰花的萝卜硫素是较强的膳食 Nrf2 激活物，走的不是这条路，见萝卜硫素。</p>
-<p>结论：直接选溶解度好、口感顺滑的碱化可可粉，当风味剂和膳食纤维来源，不为保留多酚牺牲口感，也不追单一多酚补充剂。可可里同时有可可碱，可能干扰深度睡眠（半衰期 6–10 小时，待查）。</p>
-<h3>现在吃的东西</h3>
-<p>常买的是番茄、鱼类罐头、冷冻蔬菜和蓝莓、意大利面、坚果、鸡蛋、奶类、香蕉和纳豆，早餐奶昔基底是无调整豆乳约 400 ml。按食欲、体重趋势和活动量调整分量，尽量轮换来源。</p>
+<p>分散后出现颗粒团块的原因：可可粉不溶于水，仅形成悬浮体系，颗粒表面包覆可可脂，冷液体难以润湿；粉末投入冷乳后，外层润湿即将内部干粉包裹成团，机械搅拌只能将大团破碎为小团。处理方法是先用热液体使颗粒充分润湿、可可脂熔化，之后加入冷乳即可均匀分散。水温存在取舍：60–70°C 足以分散，对黄烷醇破坏较小（不是精确的临界温度）；80–90°C 分散更容易、香气更足，但多酚损失可能更多。可可牛奶制备：纯可可粉分次加入少量约 40°C 温水中，持续搅拌形成均匀浆体，再与牛奶混合，牛奶无需加热。</p>
+<p>可可多酚的取舍：规律运动是主要干预手段，膳食端保留十字花科与常规蔬果，可可按感官品质选择。表儿茶素、原花青素这类多酚在体内是低剂量的异源性化学信号分子，不是直接清除自由基的抗氧化剂：轻度作用于 Keap1，温和激活 Nrf2（上调内源性抗氧化酶）和 AMPK / PGC-1α（线粒体生物合成），并经内皮型一氧化氮合酶生成一氧化氮，产生持续数小时的温和血管舒张。规律运动激活同一组通路，此外还有心输出量增加带来的血流剪切力、血管结构重塑和毛细血管增生，因此在规律运动前提下，多酚的增益相对较小；具体差距倍数无定量来源。可可（黄烷-3-醇、原花青素）和蓝莓（花青素）同属类黄酮，基础的心血管与抗炎作用高度重叠，日常摄入浆果或绿茶即可替代可可多酚；蓝莓在血脑屏障穿透和视网膜微循环方面的研究略多。西兰花的萝卜硫素是较强的膳食 Nrf2 激活物，作用途径与类黄酮不同，见萝卜硫素。</p>
+<p>结论：选用分散性好、口感顺滑的碱化可可粉，作为风味成分与膳食纤维来源，不为保留多酚牺牲感官品质，也不使用单一多酚补充剂。可可同时含可可碱，可能干扰深睡眠（半衰期 6–10 小时，待查）。</p>
+<h3>当前膳食构成</h3>
+<p>常购食物为番茄、鱼类罐头、冷冻蔬菜和蓝莓、意大利面、坚果、鸡蛋、乳制品、香蕉和纳豆，早餐奶昔基底为无调整豆乳约 400 ml。份量按食欲、体重趋势和活动量调整，尽量轮换来源。</p><p>鸡蛋是常用完整食物中结构分区最清楚的：蛋清几乎只由水和蛋白质组成；卵黄是胚胎的营养储备，脂质、胆固醇、卵磷脂、铁、锌集中于此；胚盘含遗传物质，不属于营养储备。全蛋必需氨基酸评分约 1.1，无限制性氨基酸。</p>
+<figure class="f-egg box"><span class="tag">图 · 鸡蛋剖面</span><style>.f-egg{margin:2.2em 0;padding:34px 20px 18px}.f-egg svg{width:100%;height:auto;display:block}.f-egg .w{fill:var(--ink);fill-opacity:.1;stroke:var(--ink);stroke-width:1.2}.f-egg .y{fill:#f2b84b;fill-opacity:.75;stroke:#e0a030}.f-egg .g{fill:#b9741c}.f-egg .ld{stroke:var(--mute);stroke-width:1;fill:none}.f-egg .h{font-size:15px;fill:var(--ink);font-weight:600}.f-egg .s{font-size:13px;fill:var(--mute)}</style><svg viewBox="0 0 640 300" role="img" aria-label="鸡蛋剖面：外层蛋白，中间卵黄，卵黄上方一小块胚盘"><ellipse cx="320" cy="150" rx="105" ry="135" class="w"/><circle cx="320" cy="168" r="62" class="y"/><ellipse cx="320" cy="114" rx="12" ry="5" class="g"/><path d="M332 114 L420 60 L450 60" class="ld"/><text x="456" y="56" class="h">胚盘</text><text x="456" y="76" class="s">遗传物质，不是营养储备</text><path d="M378 175 L430 175 L450 175" class="ld"/><text x="456" y="170" class="h">卵黄</text><text x="456" y="190" class="s">脂肪约 26–27%、蛋白质约 16%</text><text x="456" y="208" class="s">胆固醇、卵磷脂、铁、锌</text><path d="M250 240 L200 262 L186 262" class="ld"/><text x="180" y="256" class="h" text-anchor="end">蛋白</text><text x="180" y="276" class="s" text-anchor="end">水约 88%、蛋白质约 10–11%</text></svg><figcaption>数值是生鸡蛋每 100 g 的常见值，随鸡种和饲料变。</figcaption></figure>
+
 <div class="tw"><table>
 <thead>
 <tr class="header"><th>食物</th><th>主要营养贡献</th></tr>
@@ -710,58 +777,57 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
 <tr class="odd"><td>植物甾醇</td><td>坚果、谷物</td><td>影响胆固醇吸收</td></tr>
 <tr class="even"><td>鞣花单宁</td><td>核桃</td><td>可经肠道微生物代谢</td></tr>
 <tr class="odd"><td>牛磺酸</td><td>鱿鱼、虾、贝类</td><td>非植物来源</td></tr>
-<tr class="even"><td>番茄红素</td><td>番茄、番茄料理</td><td>不是必需营养素，从番茄料理来就够，不用设每日任务</td></tr>
+<tr class="even"><td>番茄红素</td><td>番茄、番茄制品</td><td>非必需营养素，经番茄制品摄入即可，不设每日摄入目标</td></tr>
 </tbody>
 </table></div>
-<p>加工会改变这些数：冷冻西兰花冷冻前可能经过漂烫，影响黑芥子酶活性；充氮包装有助于减少氧化，但不等于所有营养素完整保留；可可碱化会降低黄烷醇；加热能提高部分脂溶性类胡萝卜素的利用率，也可能造成氧化损耗；红薯绿原酸加工后的保留比例没有成品检测和工艺数据，估不出来。果蔬汁（7-Eleven 野菜果物ミックス、伊藤园 1日分の野菜）都能提供胡萝卜、番茄来源的类胡萝卜素，伊藤园标示较详细，7-Eleven 绿色包装的具体版本和含量待查；它们只是普通饮品，替代不了完整饮食。</p>
-<p>整体看，饮食接近鱼素结构，蛋白质、脂肪酸、维生素和矿物质来源互补；值得关注的是维生素D、B1、铁、锌、钙、碘和总能量够不够。黄鳍金枪鱼不当唯一固定的鱼，和鲑鱼、沙丁鱼、鲣鱼轮换；豆类、全谷物和不同水果可以增加多样性；保持充足的正餐与加餐；不拿抗氧化成分的多少当健康评分。实际食用量、意面干熟重量、产品标签都还没完整确认，食物成分也没逐项查数据库，所以这几张表不计算每日达标率，也不判定缺乏或充足。要重估每日热量和蛋白质目标，就用上面的能量框架，拿当前体重、训练量和食物标签重算。</p>
-<p class="rel">连着：<a href="sys.html#hdig">消化吸收</a>（吃多少）、<a href="sys.html#hene">供能三通道</a>（能量消耗）</p></section>
-<div class="colh">人体</div>
-<section class="nd" id="htrain"><h2>训练与恢复</h2><p class="core">运动时 AMPK 压住 mTOR，肌肉在花能量；停下后 mTOR 抬头，蛋白合成持续一两天。运动发信号，恢复期施工。</p>
-<p>在肌肉内部，运动和生长是错开的。运动时 ATP 大量消耗，能量传感器 AMPK 被激活并压住 mTOR（启动蛋白合成和细胞生长的总开关），收缩的那段时间肌肉在花能量，不在造东西。停下后 AMPK 回落、mTOR 抬头，蛋白质合成上升并持续一两天；卫星细胞增殖大约在训练后 1–3 天达到高峰（常见估值）。运动阶段负责发信号和消耗，恢复期负责施工，氨基酸以及叶酸、锌、铁等分裂原料主要在这个窗口被用掉。</p>
-<pre class="txt"><code>训练中   AMPK ↑ → mTOR ↓   花 ATP、发信号，不造东西
-恢复期   AMPK ↓ → mTOR ↑   蛋白质合成升高，持续一两天
-1–3 天   卫星细胞增殖到高峰  吃掉氨基酸、叶酸、锌、铁</code></pre>
-<p>放到全身是同时发生的：运动时骨髓仍在持续造红细胞，肠道上皮、皮肤基底层也在不断分裂，只是剧烈运动时血流和能量优先供给肌肉和心肺。</p>
-<p>健康目标不需要达到某个固定的卧推、深蹲或引体向上数字，力量标准受体重、训练经历、技术、年龄和测试方式影响。WHO 给成年人的是每周的有氧活动量，加上每周至少两天肌力活动，这是公共健康建议，不是个人必须达到的举重门槛（<a href="https://iris.who.int/server/api/core/bitstreams/f3885485-e7eb-4504-8026-edd9bb53a6ee/content">WHO 身体活动指南</a>）。</p>
+<p>加工会改变上述数值：冷冻西兰花冷冻前可能经过漂烫，影响黑芥子酶活性；充氮包装有助于减少氧化，但不等于所有营养素完整保留；可可碱化降低黄烷醇；加热可提高部分脂溶性类胡萝卜素的生物利用度，也可能造成氧化损耗；红薯绿原酸加工后的保留比例缺乏成品检测和工艺数据，无法估算。果蔬汁（7-Eleven 野菜果物ミックス、伊藤园 1日分の野菜）均可提供胡萝卜、番茄来源的类胡萝卜素，伊藤园标示较详细，7-Eleven 绿色包装的具体版本和含量待查；它们只是普通饮品，不能替代完整膳食。</p>
+<p>整体看，膳食接近鱼素结构，蛋白质、脂肪酸、维生素和矿物质来源互补；需关注维生素D、B1、铁、锌、钙、碘和总能量是否充足。黄鳍金枪鱼不作为唯一固定鱼种，与鲑鱼、沙丁鱼、鲣鱼轮换；豆类、全谷物和不同水果可增加多样性；保持充足的正餐与加餐；不以抗氧化成分含量作为健康评分。实际摄入量、意面干重与熟重、产品标签均未完整确认，食物成分也未逐项查数据库，因此这几张表不计算每日达标率，也不判定缺乏或充足。重估每日能量与蛋白质目标时，以上述能量框架按当前体重、训练量和食品标签重新计算。</p>
+<p class="rel">连着：<a href="sys.html#hdig">消化吸收</a>（摄入量）、<a href="sys.html#hene">三条供能途径</a>（每日能量消耗）</p></section>
+<section class="nd" id="htrain"><h2>训练与恢复</h2><p class="core">运动时 AMPK 激活、抑制 mTOR，肌肉处于分解供能状态；停止后 mTOR 激活，肌蛋白合成持续一到两天。运动提供信号，合成发生在恢复期。</p>
+<p>在肌肉内部，收缩与生长在时间上分离。运动时 ATP 大量消耗，能量感受器 AMPK 被激活并抑制 mTOR（启动蛋白质合成与细胞生长的核心调控激酶），收缩期间肌肉以能量消耗为主，合成受抑。运动停止后 AMPK 活性回落、mTOR 激活，肌蛋白合成上升并持续一两天；卫星细胞增殖约在训练后 1–3 天达到高峰（常见估值）。运动阶段提供信号并消耗能量，恢复期完成合成与修复，氨基酸以及叶酸、锌、铁等细胞增殖所需底物和辅因子主要在这一时段被消耗。</p>
+<pre class="txt"><code>训练中   AMPK ↑ → mTOR ↓   消耗 ATP、产生信号，合成受抑
+恢复期   AMPK ↓ → mTOR ↑   肌蛋白合成升高，持续一两天
+1–3 天   卫星细胞增殖高峰    消耗氨基酸、叶酸、锌、铁</code></pre>
+<p>在全身层面这些过程同时进行：运动时骨髓持续生成红细胞，肠上皮、表皮基底层持续分裂，只是剧烈运动时血流和能量优先分配给骨骼肌和心肺。</p>
+<p>健康目标不需要达到某个固定的卧推、深蹲或引体向上数值，力量水平受体重、训练经历、技术、年龄和测试方式影响。WHO 对成年人的建议是每周的有氧活动量，加每周至少两天肌力活动；这是公共卫生建议，不是个人必须达到的负荷标准（<a href="https://iris.who.int/server/api/core/bitstreams/f3885485-e7eb-4504-8026-edd9bb53a6ee/content">WHO 身体活动指南</a>）。</p>
 <pre class="txt"><code>week():
     基础   = 规律有氧活动
-    抗阻   = 每周至少两天肌力活动 → 维持肌力，给骨骼适当负荷
-    高强度 = 身体状况、训练基础、恢复允许时，偶尔短时间歇或短冲刺 → 补快速发力
-    负荷   = 循序渐进，结合技术、恢复、睡眠和既往伤病
-    比例   = 不固定，按个人目标、健康状况和耐受度调</code></pre>
-<p>训练比例按个人目标、健康状况和耐受度定，演化上说得通不等于对个人合适。肌肉、肌腱和关节的适应速度不同，所以加负荷要慢，负荷、动作范围和恢复安排按自己的耐受调；但并不存在一个对所有人都成立的“体重倍数上限”，也没有对所有人都完美的深蹲或硬拉重量。抗阻运动帮助维持肌力，也是骨骼健康活动的一部分；核心训练改善躯干力量和控制。哑铃、杠铃和器械各有适用场景，风险取决于动作、负荷、个体和训练计划。肾功能正常时，一般的肌肉增长和常见的高蛋白摄入不等于肾损伤；已有肾病的按医疗建议。</p>
-<p>滚筒型平衡板是不稳定表面，是练平衡和本体感觉的工具。常见的说法是它能强化腹横肌、多裂肌和韧带、预防运动损伤，但实际上肌肉怎么参与、带来什么适应取决于具体动作、难度和练的人，单凭用了平衡板推不出这些选择性的效果。</p>
-<p class="rel">连着：<a href="sys.html#hmot">运动系统</a>（输出）、<a href="sys.html#hene">供能三通道</a>（供能）、<a href="org.html#hribo">核糖体</a>（恢复期合成）</p></section>
-<section class="nd" id="hsleep"><h2>睡眠</h2><p class="core">两个问题还没讨论：深度睡眠怎么增加，脑力工作加轻度训练每天怎么吃。</p>
-<p>睡眠这一格还没展开，挂着两个问题。</p>
-<p>第一，怎么增加深度睡眠（慢波睡眠）。展开前需要的信息：平时几点睡、几点起，有没有用手环之类记录睡眠，晚上咖啡因、酒精和屏幕使用的习惯。可以并进来的已有材料：Gemini 里关于腺苷与褪黑素、神经递质的对话。可可里的可可碱可能干扰深度睡眠，见每日摄入的可可部分。</p>
-<p>第二，脑力工作加轻度无氧训练，每天的饮食结构怎么安排。展开前需要的信息：目前体重和目标（增肌、维持还是减脂），每周训练几次、每次多久，一天吃几顿。可以并进来的已有材料：Gemini 里关于蛋白质来源、线粒体与运动、蔬菜含水量与加工的对话。这个问题大半已经由氨基酸、早餐奶昔和每日摄入回答了，所以深度睡眠是这一格真正待写的内容。</p>
-<p class="rel">连着：<a href="sys.html#hscn">节律中枢</a>（节律）、<a href="sys.html#hhpa">压力轴</a>（压力）</p></section>
-<section class="nd" id="hortho"><h2>牙齿矫正</h2><p class="core">重度深覆合要不要矫正、智齿先拔还是先做牙套、透明矫治器一副一副地搬：这些是落在生活里的决定，不是组织本身。</p>
-<p>背景：在日本生活，健康保险自付 30%；作息是集中进食、平时只喝水；有重度深覆合（上门牙完全盖住下门牙），感觉智齿受挤压。</p>
-<p>做不做正畸，先按口腔功能受损程度二选一，避免为纯外观微调过度医疗。选“不矫正”（只走保险拔阻生智齿 + 定期洗牙）的前提是：张闭口没有耳前关节弹响或酸痛、下门牙没顶伤上腭牙龈、没有明显的重度磨耗敏感，且对外观没有强烈不满；好处是没有正畸并发症、不用长期管保持器，总花费只是拔智齿的数万日元。选“规范全口正畸”的前提是临床检查确认深覆合已经造成下门牙切端严重磨耗、上腭牙龈长期受压红肿，或伴颞下颌关节弹响、疲劳疼痛；目标是恢复正常覆合，上门牙只遮下门牙 1/4–1/3（约 2–3 mm），解除关节压迫。下颌是否被锁在后缩位、矫正后能否回到自然位，要问正畸医生。</p>
-<p>智齿：感觉牙齿严重挤压智齿，多半是阻生智齿，留作备用的可能性较低，大概率要拔。顺序是先看方案 → 再拔智齿 → 后做牙套：</p>
-<pre class="txt"><code>1 拍全景片      一般牙科, 保险 30% 自付 (约 1,500–2,500 日元)   パノラマレントゲン
-2 正畸初诊      确认是否保留某颗智齿替代坏牙, 定拔哪几颗
-3 保险拔智齿    一般牙科或口腔外科, 30% 自付, 可分批 (4 颗约 1.5 万–3.5 万日元)
-4 愈合后口扫    拔后等 2–4 周牙槽窝初步长平, 再 3D 口扫生产牙套
-                # 避免牙套边缘不贴合报废, 也防戴牙套期间智齿急性发炎</code></pre>
-<p>智齿有时也能当替代牙：其他大牙严重蛀坏或预后差，而某颗智齿位置和条件合适时，正畸医生会评估保留并前移它来替代受损的大牙，可能减少将来种植牙的需要。适不适用要医生结合检查和影像个别判断。</p>
+    抗阻   = 每周至少两天肌力活动 → 维持肌力，对骨骼施加适度力学负荷
+    高强度 = 身体状况、训练基础、恢复允许时，偶尔短时间歇或短冲刺 → 维持快速发力能力
+    负荷   = 渐进递增，结合技术、恢复、睡眠和既往伤病
+    比例   = 不固定，按个人目标、健康状况和耐受度调整</code></pre>
+<p>训练比例按个人目标、健康状况和耐受度确定，演化上合理不等于对个体适宜。肌肉、肌腱和关节的适应速度不同，因此负荷递增要慢，负荷、动作幅度和恢复安排按自身耐受调整；不存在对所有人成立的“体重倍数上限”，也没有对所有人都最优的深蹲或硬拉重量。抗阻运动有助于维持肌力，也是骨骼健康所需力学负荷的一部分；核心训练改善躯干力量与控制。哑铃、杠铃和器械各有适用场景，风险取决于动作、负荷、个体和训练计划。肾功能正常时，一般的肌肉增长和常见的高蛋白摄入不等于肾损伤；已有肾病者遵医嘱。</p>
+<p>滚筒型平衡板提供不稳定支撑面，用于训练平衡与本体感觉。常见说法称其能强化腹横肌、多裂肌和韧带、预防运动损伤，但肌肉募集方式和训练适应取决于具体动作、难度和训练者，仅凭使用平衡板无法推出这些选择性效果。</p>
+<p class="rel">连着：<a href="sys.html#hmot">运动系统</a>（机械输出）、<a href="sys.html#hene">三条供能途径</a>（供能）、<a href="org.html#hribo">核糖体</a>（恢复期蛋白合成）</p></section>
+<section class="nd" id="hsleep"><h2>睡眠</h2><p class="core">两个问题尚未展开：如何增加慢波睡眠，以及脑力工作加轻度抗阻训练时的每日营养结构。</p>
+<p>睡眠节点尚未展开，列有两个待解决问题。</p>
+<p>其一，如何增加深度睡眠（慢波睡眠）。展开前需要的信息：平时入睡和起床时间，是否用手环等设备记录睡眠，晚间咖啡因、酒精和屏幕使用习惯。可并入的已有材料：Gemini 中关于腺苷与褪黑素、神经递质的对话。可可中的可可碱可能干扰深度睡眠，见每日摄入中的可可部分。</p>
+<p>其二，脑力工作加轻度无氧训练条件下的每日膳食结构。展开前需要的信息：目前体重和目标（增肌、维持或减脂），每周训练次数与时长，每日进餐次数。可并入的已有材料：Gemini 中关于蛋白质来源、线粒体与运动、蔬菜含水量与加工的对话。这一问题大部分已由氨基酸、早餐奶昔和每日摄入回答，因此深度睡眠是本节点真正待写的内容。</p>
+<p class="rel">连着：<a href="sys.html#hscn">节律中枢</a>（昼夜节律）、<a href="sys.html#hhpa">应激轴</a>（应激轴）</p></section>
+<section class="nd" id="hortho"><h2>牙齿矫正</h2><p class="core">重度深覆合是否矫治、第三磨牙先拔除还是先佩戴矫治器、透明矫治器逐副推进牙移动：这些是落在生活层面的决策，不是组织本身。</p>
+<p>背景：在日本居住，健康保险自付比例 30%；进食模式为集中进食、餐间仅饮水；存在重度深覆合（上颌切牙完全覆盖下颌切牙），自觉第三磨牙受邻牙挤压。</p>
+<p>是否进行正畸治疗，先按口腔功能受损程度二选一，避免为单纯美观调整而过度医疗。选择“不矫正”（仅在保险范围内拔除阻生第三磨牙 + 定期洁治）的前提：开闭口时无耳前颞下颌关节弹响或疼痛，下颌切牙未造成腭侧牙龈创伤，无明显重度磨耗与牙本质敏感，且对外观无强烈不满；优点是无正畸并发症、无需长期佩戴保持器，总费用仅为拔除第三磨牙的数万日元。选择“规范全口正畸”的前提：临床检查确认深覆合已导致下颌切牙切端严重磨耗、腭侧牙龈长期受压红肿，或伴颞下颌关节弹响、疲劳性疼痛；治疗目标是恢复正常覆合，上颌切牙仅覆盖下颌切牙冠高的 1/4–1/3（约 2–3 mm），解除对颞下颌关节的压迫。下颌是否被限制在后退位、矫治后能否回到自然颌位，需由正畸医生评估。</p>
+<p>第三磨牙：自觉受挤压提示多为阻生，作为备用牙保留的可能性较低，大概率需拔除。顺序为先定矫治方案 → 再拔除第三磨牙 → 后制作矫治器：</p>
+<pre class="txt"><code>1 全景 X 线片        一般牙科, 保险 30% 自付 (约 1,500–2,500 日元)   パノラマレントゲン
+2 正畸初诊           评估是否保留某颗第三磨牙替代预后差的磨牙, 确定拔除牙位
+3 保险拔除第三磨牙   一般牙科或口腔外科, 30% 自付, 可分次 (4 颗约 1.5 万–3.5 万日元)
+4 愈合后口内扫描     拔除后 2–4 周拔牙窝初步愈合, 再行 3D 口内扫描制作矫治器
+                     # 避免矫治器边缘不密合而报废, 并避免佩戴期间第三磨牙急性炎症</code></pre>
+<p>第三磨牙有时可作替代牙：其他磨牙严重龋坏或预后差、而某颗第三磨牙位置与条件合适时，正畸医生会评估保留并近中移动它以替代受损磨牙，可能减少日后种植修复的需要。是否适用需医生结合临床检查与影像个别判断。</p>
 <p>三种方案的全套成本，按 2026 年 11 月行情（1 万日元约合 421 元人民币）的 AI 估算，以诊所报价为准：</p>
 <div class="tw"><table>
 <thead>
 <tr class="header"><th>方案</th><th>医院账单</th><th>交通</th><th>保险与退税</th><th>总支出估算</th><th>适配度</th></tr>
 </thead>
 <tbody>
-<tr class="odd"><td>A 日本本地隐适美</td><td>70 万–100 万日元（约 2.9 万–4.2 万元）</td><td>本地交通</td><td>拔智齿走保险；次年可申报医疗费控除退税（约退 6 万–12 万日元）</td><td>约 72 万–86 万日元（约 3.0 万–3.6 万元）</td><td>不用频繁回国、突发状况随时处理，总价和国内隐适美接近</td></tr>
-<tr class="even"><td>B 日本本地传统 / 陶瓷托槽</td><td>60 万–85 万日元（约 2.5 万–3.6 万元）</td><td>本地交通</td><td>同上（退税约 5 万–10 万日元）</td><td>约 65 万–75 万日元（约 2.7 万–3.1 万元）</td><td>垂直向打开深覆合效率高，但外观明显，刷牙和进食不便</td></tr>
-<tr class="odd"><td>C 回国做国产隐形矫治</td><td>1.5 万–3.0 万元（拔智齿另计约 2,500 元）</td><td>两年往返 5–6 次（约 1.5 万元）</td><td>无日本保险和退税</td><td>约 3.95 万元（约 93.8 万日元）</td><td>只适合本来每年固定自费回国 2–3 次的情况，否则机票吃掉差价</td></tr>
+<tr class="odd"><td>A 日本本地隐适美</td><td>70 万–100 万日元（约 2.9 万–4.2 万元）</td><td>本地交通</td><td>拔除第三磨牙走保险；次年可申报医疗费控除退税（约退 6 万–12 万日元）</td><td>约 72 万–86 万日元（约 3.0 万–3.6 万元）</td><td>无需频繁回国，突发情况可就近处理，总价与国内隐适美接近</td></tr>
+<tr class="even"><td>B 日本本地传统 / 陶瓷托槽</td><td>60 万–85 万日元（约 2.5 万–3.6 万元）</td><td>本地交通</td><td>同上（退税约 5 万–10 万日元）</td><td>约 65 万–75 万日元（约 2.7 万–3.1 万元）</td><td>垂直向打开深覆合效率高，但外观明显，口腔清洁与进食受影响</td></tr>
+<tr class="odd"><td>C 回国做国产隐形矫治</td><td>1.5 万–3.0 万元（拔除第三磨牙另计约 2,500 元）</td><td>两年往返 5–6 次（约 1.5 万元）</td><td>无日本保险和退税</td><td>约 3.95 万元（约 93.8 万日元）</td><td>仅适用于本来每年固定自费回国 2–3 次的情况，否则往返交通费抵消价差</td></tr>
 </tbody>
 </table></div>
-<p>隐适美和这套作息很契合：集中进食加平时只喝白水（喝白水不用摘），每天戴满 22 小时以上没有压力，全天只在正餐前后摘戴一两次。前一周用牙套摘取器（アライナーリムーバー）辅助，熟练后双手摘戴 3–5 秒；每换一副新牙套配合咬胶确保贴合。选诊所看三条：主治医生有「日本矯正歯科学会 認定医」资格；实行总价制（トータルフィー制度），合同包含疗程内重启追加牙套（追加アライナー）和保持器费用；提前问清深覆合方案要不要配合树脂附件、橡皮圈或微种植钉。</p>
+<p>隐适美与上述进食模式匹配：集中进食、餐间仅饮白水（饮白水无需摘下），每日佩戴 22 小时以上容易达成，全天仅在正餐前后摘戴一两次。最初一周用矫治器摘取器（アライナーリムーバー）辅助，熟练后双手摘戴 3–5 秒；每更换一副新矫治器配合咬胶确保就位贴合。诊所选择看三条：主治医生具有「日本矯正歯科学会 認定医」资格；实行总价制（トータルフィー制度），合同包含疗程内重新设计的追加矫治器（追加アライナー）与保持器费用；事先确认深覆合方案是否需要配合树脂附件、颌间弹性牵引或微种植支抗钉。</p>
 
-<figure class="f-contact box"><span class="tag">图 · 一副一副地搬</span>
+<figure class="f-contact box"><span class="tag">图 · 逐副推进的牙移动</span>
 <style>
 .f-contact{margin:2.2em 0;padding:34px 20px 18px}
 .f-contact svg{width:100%;height:auto;display:block;background-image:linear-gradient(var(--g1) 1px,transparent 1px),linear-gradient(90deg,var(--g1) 1px,transparent 1px);background-size:20px 20px;user-select:none;-webkit-user-select:none;touch-action:none}
@@ -786,13 +852,13 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
 <g id="f-contact-g"></g>
 </svg>
 <div class="ctl">
-<label>第几副牙套 <input type="range" id="f-contact-k" min="0" max="45" step="1" value="12"><b id="f-contact-k-v"></b></label>
+<label>第几副矫治器 <input type="range" id="f-contact-k" min="0" max="45" step="1" value="12"><b id="f-contact-k-v"></b></label>
 <button id="f-contact-play" class="main">播放</button><button id="f-contact-one">单步 +1</button>
 </div>
 <div class="ctl"><i>每副移动</i><button data-s="0.2">0.20 mm</button><button data-s="0.22">0.22 mm</button><button data-s="0.25">0.25 mm</button>
 <i>每副戴</i><button data-d="7">7 天</button><button data-d="10">10 天</button><button data-d="14">14 天</button></div>
 <p class="ro" id="f-contact-ro"></p>
-<figcaption>左边是前牙正面：上门牙把下门牙整个盖住，紫色淡块是被盖住的部分，虚线是下门牙被挡住的轮廓，紫色虚线是目标咬合（上门牙只遮下门牙 1/4–1/3，约 2–3 mm）；右边是侧面剖视和覆合的尺寸。下面一排圆点是一次性生产的全套牙套。拖滑块或点圆点跳到第几副，播放时每副先"紧箍"再"变松"，然后换下一副。这里把整排牙各自的小移动压成一个量，整套合计约 10 mm、覆合从约 8 mm 走到 2.5 mm，都是示意，数值不对应个人方案。</figcaption>
+<figcaption>左侧为前牙正面：上切牙完全覆盖下切牙，紫色淡块为被覆盖部分，虚线为下切牙被遮挡的轮廓，紫色虚线为目标咬合（上切牙覆盖下切牙 1/4–1/3，约 2–3 mm）；右侧为侧面剖视与覆合尺寸。下方一排圆点是一次性生产的全套矫治器。拖滑块或点圆点跳到第几副，播放时每副先加力、再应力释放，然后更换下一副。这里把整个牙列各牙的小位移合并为一个量，全套合计约 10 mm、覆合由约 8 mm 减至 2.5 mm，均为示意，数值不对应个人方案。</figcaption>
 <script>
 {
   const F = document.querySelector('.f-contact');
@@ -849,7 +915,7 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
       const sY = LE + (O0 + (OT - O0) * S.k / n) * SC, tight = S.w < 1;
       s += '<rect x="70" y="' + f1(top - 6) + '" width="190" height="' + f1(sY - top + 9) + '" rx="8" style="fill:var(--acc);fill-opacity:.05;stroke:var(--acc);stroke-width:' + (tight ? 1.6 : 1) + '"/>';
       s += '<line x1="260" y1="' + f1(top + 10) + '" x2="282" y2="' + f1(top - 2) + '" style="stroke:var(--acc)"/>';
-      s += tag(284, top + 2, '第 ' + S.k + ' 副' + (tight ? ' · 紧' : ' · 松'));
+      s += tag(284, top + 2, '第 ' + S.k + ' 副' + (tight ? ' · 加力' : ' · 应力释放'));
     }
     // 侧面剖视
     const ex = 430, li = d => ex + 5 + Math.min(9, Math.max(0, (d - 6) / 39 * 9)), lx = li(eY - LE) + 1;
@@ -865,14 +931,14 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
     s += '<text class="mono" x="' + (dx - 8) + '" y="' + f1((LE + eY) / 2 + 18) + '" text-anchor="end" style="fill:var(--ink)">' + f1(c.O) + ' mm</text>';
     // 全套牙套时间线
     const X0 = 40, X1 = 440, sp = (X1 - X0) / (n - 1), TY = 292;
-    s += '<text class="zh" x="' + X0 + '" y="' + (TY - 14) + '">主动矫正期：正在搬家（全套 ' + n + ' 副）</text>';
+    s += '<text class="zh" x="' + X0 + '" y="' + (TY - 14) + '">主动矫治期：逐副推进牙移动（全套 ' + n + ' 副）</text>';
     s += '<line x1="' + X0 + '" y1="' + TY + '" x2="' + X1 + '" y2="' + TY + '" style="stroke:var(--line)"/>';
     for (let i = 1; i <= n; i++) {
       const cx = X0 + (i - 1) * sp, done = i < S.k || (i === S.k && S.w >= 1), cur = i === S.k;
       s += '<circle cx="' + f1(cx) + '" cy="' + TY + '" r="' + (cur ? 4.6 : 3) + '" style="fill:' + (done || cur ? 'var(--acc)' : 'var(--paper)') + ';stroke:' + (done || cur ? 'var(--acc)' : 'var(--rule)') + (cur ? ';filter:drop-shadow(0 0 3px var(--glow))' : '') + '"/>';
     }
     const fin = S.k === n && S.w >= 1;
-    s += '<text class="zh" x="456" y="' + (TY - 14) + '"' + (fin ? ' style="fill:var(--ink)"' : '') + '>打地基锁死</text>';
+    s += '<text class="zh" x="456" y="' + (TY - 14) + '"' + (fin ? ' style="fill:var(--ink)"' : '') + '>保持期</text>';
     s += '<rect x="456" y="' + (TY - 8) + '" width="66" height="16" style="fill:' + (fin ? 'var(--accfill)' : 'none') + ';stroke:' + (fin ? 'var(--accfill)' : 'var(--rule)') + '"/>';
     s += '<text x="489" y="' + (TY + 4) + '" text-anchor="middle" style="font-size:11px;fill:' + (fin ? 'var(--accink)' : 'var(--mute)') + '">保持器</text>';
     [[0, X0, 'start'], [Math.round(n / 2), X0 + (Math.round(n / 2) - 1) * sp, 'middle'], [n, X1, 'end']].forEach(t => {
@@ -885,11 +951,11 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
   function readout(c) {
     const n = c.n;
     let q;
-    if (S.k === 0) q = '戴上之前：3D 口扫 → 模拟方案，从现在的深覆合一步步走到目标咬合；全套 ' + n + ' 副一次性生产';
-    else if (S.k === n && S.w >= 1) q = '最后一副戴完，咬合到达设定位置 → 才算"纠正好了"；接着是保持器期：不再推牙，只防止回移';
-    else if (S.w < 0.35) q = '戴上第 ' + S.k + ' 副：比上一副整齐一点点，紧箍、轻微酸胀';
-    else if (S.w < 1) q = '戴满 7–14 天：牙齿在牙槽骨里移动 0.2–0.25 mm，牙套变松 → 换下一副';
-    else q = '"每换一副新牙套，牙齿才跟着移动极小的一点点"';
+    if (S.k === 0) q = '佩戴前：三维口内扫描 → 数字化排牙方案，由现有深覆合分步到达目标咬合；全套 ' + n + ' 副一次性生产';
+    else if (S.k === n && S.w >= 1) q = '最后一副完成后咬合到达设定位置；随后进入保持期：不再施加矫治力，只防止复发';
+    else if (S.w < 0.35) q = '佩戴第 ' + S.k + ' 副：较上一副位移一小步，施加矫治力，轻度酸胀';
+    else if (S.w < 1) q = '佩戴 7–14 天：牙周膜改建，牙在牙槽骨内移动 0.2–0.25 mm，矫治器应力释放 → 更换下一副';
+    else q = '每更换一副，牙只移动极小的距离';
     $('ro').innerHTML = '第 ' + S.k + ' 副 / ' + n + ' · 每副 ' + f2(S.step) + ' mm · 每副戴 ' + S.days + ' 天' +
       '<span>累计移动 ' + f2(c.moved) + ' mm · 离目标还差 ' + f2(c.left) + ' mm · 已用 ' + Math.round(c.day) + ' 天（约 ' + f1(c.day / 30.4) + ' 个月）</span>' +
       '<span>覆合 ' + f1(c.O) + ' mm → 目标 2–3 mm（上门牙只遮下门牙 1/4–1/3）</span>' +
@@ -944,18 +1010,18 @@ light.UVB         -&gt; 皮肤 -&gt; 维生素D                           # 另�
 </script>
 </figure>
 
-<p>透明矫治器不是一戴上牙齿就纠正好了：把约 2 年的移动过程切成 30 到 50 个微小阶段，每副牙套对应一个阶段，每换一副新牙套，牙齿才跟着移动极小的一点，全套按顺序戴完才算真正到位。写成离散步骤：</p>
-<pre class="txt"><code>plan  = 3D口扫(现在的牙) -&gt; 模拟方案(ClinCheck) : 从现在的深覆合一步步走到目标咬合
-trays = split(plan, 30–50 副)                   # 一次性全部生产
+<p>透明矫治器并非佩戴即完成矫正：约 2 年的牙移动过程被拆分为 30 到 50 个微小阶段，每副矫治器对应一个阶段，每更换一副，牙齿仅移动极小距离，全套按序佩戴完毕才到达目标位置。离散步骤如下：</p>
+<pre class="txt"><code>plan  = intraoral_scan(当前牙列) -&gt; simulate(ClinCheck) : 由当前深覆合分阶段过渡到目标咬合
+trays = segment(plan, 30–50 副)                   # 一次性全部制作
 for k in 1..N:
-    戴上第 k 副 : 比上一副整齐一点点, 紧箍、轻微酸胀
-    戴满 7–14 天 : 牙齿在牙槽骨里移动 0.2–0.25 mm, 牙套变松
-    -&gt; 换第 k+1 副
-最后一副戴完, 咬合到达设定位置 -&gt; 才算&quot;纠正好了&quot;</code></pre>
-<p>一格格推进的过程中，肉眼能看到上门牙一点点被压低、下门牙逐渐露出来。牙套只能移动牙齿和微调牙槽骨形态，改变不了下颌骨本身的长度，也改变不了牙齿原本的大小形状；个别牙天生偏小或切端已磨损缺角，矫正完可能还要少量树脂补牙或贴面。单副移动量、佩戴时间、总疗程和最终咬合效果因人而异，具体数值要由正畸医生结合个人方案确认。</p>
-<p>两个阶段两个比喻。主动矫正期（戴 1 到 50 号牙套，约 1.5–2.5 年）是“正在搬家”：每 1–2 周换一副新编号的牙套，推着牙齿走向目标。保持器期是“打地基锁死”：保持器不再推牙，只防止牙齿回移。保持器的时间线：第 1 年前 6 个月全天戴（20–22 小时），后 6 个月居家和夜间戴（12–14 小时）；第 2–3 年只在夜里睡觉时戴（7–8 小时）。常见的说法是第 3 年以后骨改建完成、彻底不戴也不会打回原形，但实际 5–10 年后下门牙仍可能出现 0.5–1.5 mm 的轻微扭转或覆合略加深，所以每周夜间戴 1–2 晚长期维护更稳妥，长期保持怎么安排要问正畸医生。另一个选项是拆牙套当天在上下前牙内侧粘舌侧固定保持丝（フィックスリテーナー），隐形、免摘戴。</p>
-<p>成人正畸的常见可控风险：轻微“黑三角”、牙根尖端 1 mm 左右的生理性钝化、初期刮嘴。隐形牙套可以摘下来彻底刷牙、用牙线，清洁到位很少引发牙周炎；只拔智齿不会导致前牙内收或“牙套脸”。</p>
-<p class="rel">连着：<a href="tis.html#htee">牙与牙菌斑</a>（矫正咬合）</p></section></article>
+    佩戴第 k 副   : 排列较上一副略整齐, 初戴有紧箍感与轻度酸胀
+    持续佩戴 7–14 天 : 牙齿在牙槽骨内移动 0.2–0.25 mm, 矫治器与牙列间力值衰减
+    -&gt; 更换第 k+1 副
+末副佩戴完毕, 咬合到达预设位置 -&gt; 矫治完成</code></pre>
+<p>分阶段推进过程中，可见上颌切牙逐步压低、下颌切牙逐步暴露。矫治器只能移动牙齿并微调牙槽骨形态，不能改变下颌骨长度，也不能改变牙齿固有大小与形态；个别牙先天过小或切端已磨损缺损时，矫治后可能还需少量树脂充填或贴面修复。单副移动量、佩戴时间、总疗程与最终咬合效果因人而异，具体数值需由正畸医生结合个人方案确认。</p>
+<p>疗程分两期。主动矫治期（佩戴第 1 至 50 副，约 1.5–2.5 年）：每 1–2 周更换一副新编号矫治器，逐步将牙齿移向目标位置。保持期：保持器不再施加移动力，仅防止牙齿复发回移。保持器佩戴时间线：第 1 年前 6 个月全天佩戴（20–22 小时），后 6 个月居家与夜间佩戴（12–14 小时）；第 2–3 年仅夜间睡眠时佩戴（7–8 小时）。常见说法是第 3 年后骨改建完成、完全停戴也不会复发，但实际 5–10 年后下颌切牙仍可能出现 0.5–1.5 mm 的轻度扭转或覆合略加深，因此每周夜间佩戴 1–2 晚作长期维持更稳妥，长期保持方案需咨询正畸医生。另一选项是拆除矫治器当日在上下前牙舌侧粘接固定舌侧保持丝（フィックスリテーナー），不可见、无需摘戴。</p>
+<p>成人正畸的常见可控风险：轻度“黑三角”（牙间龈乳头区间隙）、根尖约 1 mm 的生理性吸收钝化、初期矫治器边缘刺激口腔黏膜。透明矫治器可摘下彻底刷牙并使用牙线，菌斑控制到位时很少诱发牙周炎；仅拔除第三磨牙不会导致前牙内收或“牙套脸”。</p>
+<p class="rel">连着：<a href="tis.html#htee">牙与牙菌斑</a>（咬合矫治）</p></section></article>
 <nav class="pn"><a href="sys.html"><span>←</span>器官与系统</a><a class="n" href="method.html"><span>→</span>方法：证据与体测</a></nav>
 </main>
 </body>

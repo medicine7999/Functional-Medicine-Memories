@@ -5,20 +5,22 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>器官与系统 · 生活系统</title>
 <meta name="claude:search" content="生活系统大图的一层：按植物、加工与进入、人体三列，每个节点一段笔记，点大图里的圆直接跳到这里。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;
---paper:#0c0b12;--ink:#e9e8f1;--mute:#9a97ad;--faint:#625f75;
---rule:rgba(233,232,241,.18);--line:rgba(233,232,241,.08);--plane:rgba(255,255,255,.035);
---g1:rgba(255,255,255,.035);--acc:#b1a6ff;--accfill:#6f5ce8;--accink:#fff;
---hov:rgba(177,166,255,.10);--glow:rgba(177,166,255,.45);--link:#c3baff;--hin:#7fa8e6;--hbd:#e06d7b;--hfl:#86c9a0}
+--paper:#0a0a0a;--ink:#e6dfcc;--mute:#8f8b80;--faint:#55534d;
+--rule:rgba(230,223,204,.2);--line:rgba(230,223,204,.09);--plane:rgba(230,223,204,.045);
+--g1:rgba(230,223,204,.025);--acc:#e3b15f;--accfill:#b98a3e;--accink:#0a0a0a;
+--hov:rgba(227,177,95,.10);--glow:transparent;--link:#d9b26a;--hin:#6fc3d6;--hbd:#e08a72;--hfl:#93c47d}
 :root[data-gn=light]{color-scheme:light;
---paper:#f6f5f9;--ink:#17151f;--mute:#5f5c6f;--faint:#a19eb0;
---rule:rgba(23,21,31,.22);--line:rgba(23,21,31,.09);--plane:rgba(23,21,31,.035);
---g1:rgba(40,30,90,.06);--acc:#5a48d8;--accfill:#6a58e6;
---hov:rgba(106,88,230,.09);--glow:transparent;--link:#4a3ac9;--hin:#2f6fc0;--hbd:#c0303f;--hfl:#2f8a55}
+--paper:#efe6d2;--ink:#2b2418;--mute:#6b5f4c;--faint:#a3957c;
+--rule:rgba(43,36,24,.25);--line:rgba(43,36,24,.1);--plane:rgba(43,36,24,.045);
+--g1:rgba(43,36,24,.04);--acc:#9a6b1f;--accfill:#a8772a;--accink:#fbf5e6;
+--hov:rgba(154,107,31,.09);--glow:transparent;--link:#8a5a14;--hin:#2f7f92;--hbd:#b3563d;--hfl:#4f8a3a}
 *{box-sizing:border-box;min-width:0}
 html{background:var(--paper);scroll-padding-top:60px}
-html body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans","Noto Sans CJK SC","Source Han Sans SC","Microsoft YaHei","Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+html body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 "Noto Sans SC","PingFang SC","Hiragino Sans","Microsoft YaHei",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}
 a:hover{text-decoration-thickness:2px}
 a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
@@ -44,7 +46,7 @@ mark{background:none;color:var(--acc);font-weight:600;text-shadow:0 0 14px var(-
 linear-gradient(var(--c),var(--c)) top right/12px 1px,linear-gradient(var(--c),var(--c)) top right/1px 12px;background-repeat:no-repeat}
 .box::after{background:linear-gradient(var(--c),var(--c)) bottom left/12px 1px,linear-gradient(var(--c),var(--c)) bottom left/1px 12px,
 linear-gradient(var(--c),var(--c)) bottom right/12px 1px,linear-gradient(var(--c),var(--c)) bottom right/1px 12px;background-repeat:no-repeat}
-.tag{position:absolute;top:-9px;left:20px;background:var(--accfill);color:var(--accink);padding:0 6px;font:600 10.5px/18px ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;letter-spacing:.14em}
+.tag{position:absolute;top:-11px;left:16px;background:var(--paper);color:var(--acc);padding:0 8px;font:500 13px/22px "Noto Sans SC",sans-serif}
 
 .col{max-width:720px;margin:0 auto;padding:0 22px}
 .top{padding:64px 0 8px}
@@ -65,17 +67,17 @@ blockquote{margin:1.4em 0;padding:0 0 0 16px;border-left:1px solid var(--rule);c
 .pn a:hover{color:var(--acc)}
 .pn span{display:block;font:11px/1.8 ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;letter-spacing:.14em;color:var(--mute)}
 .pn .n{text-align:end}
-figure{margin:2.2em 0}figcaption{font-size:14px;line-height:1.7;color:var(--mute);margin-top:10px}figcaption a{color:var(--acc)}.src{font-size:13.5px;color:var(--mute);border-left:1px solid var(--acc)}figure.orig img{display:block;width:100%;height:auto;background:#fff;border-radius:4px}figure.orig iframe{display:block;width:100%;border:1px solid var(--line);border-radius:4px;background:#fff}.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory}.gal img{flex:0 0 88%;scroll-snap-align:start;border:1px solid var(--line)}
+figure{margin:2.2em 0}figcaption{font-size:14px;line-height:1.7;color:var(--mute);margin-top:10px}figcaption a{color:var(--acc)}.src{font-size:13.5px;color:var(--mute);border-left:1px solid var(--acc)}figure.orig img{display:block;width:100%;height:auto;background:#f3ecdc;border-radius:4px}figure.orig iframe{display:block;width:100%;border:1px solid var(--line);border-radius:4px;background:#f3ecdc}.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory}.gal img{flex:0 0 88%;scroll-snap-align:start;border:1px solid var(--line)}
 </style>
 <style>
 .lay{display:flex;flex-wrap:wrap;gap:6px 14px;margin:18px 0 0;font-size:14px}
 .lay a{color:var(--mute);text-decoration:none}.lay a:hover,.lay a.on{color:var(--acc)}
 .toc{margin:26px 0 0;font-size:14.5px;line-height:2}
 .toc div{display:flex;flex-wrap:wrap;gap:2px 12px}
-.toc b{font:500 11px/2.4 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.14em;color:var(--mute);margin-right:6px}
+.toc b{font:500 13px/2.2 "Noto Sans SC",sans-serif;color:var(--mute);margin-right:6px}
 .toc a{text-decoration:none;color:var(--ink)}.toc a:hover{color:var(--acc)}
 .toc a.thin{color:var(--faint)}
-.colh{margin:3.4em 0 0;font:500 11px/1.4 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.2em;color:var(--acc)}
+.colh{margin:3.4em 0 0;font:500 14px/1.4 "Noto Sans SC",sans-serif;color:var(--acc)}
 section.nd{padding-top:6px}
 section.nd h2{margin-top:2em}
 section.nd .fm{font:600 15px ui-monospace,"JetBrains Mono",Menlo,monospace;color:var(--acc);margin:-.4em 0 .4em}
@@ -91,19 +93,18 @@ article h3{font-size:16.5px;color:var(--mute);font-weight:600}
 <body>
 <nav class="bar"><div class="col in"><a href="../index.html">生活系统大图</a><span class="sp"></span><a href="tis.html" aria-label="上一层">←</a><span class="dim">第 5 层 · 器官与系统</span><a href="all.html" aria-label="下一层">→</a><button class="thm" type="button" onclick="const r=document.documentElement,n=r.dataset.gn==='light'?'dark':'light';r.dataset.gn=n;try{localStorage.setItem('gn-mode',n)}catch(e){}">亮 / 暗</button></div></nav>
 <main class="col">
-<div class="top"><h1>器官与系统</h1><div class="lay"><a href="mol.html">分子</a><a href="org.html">细胞器与分子机器</a><a href="cell.html">细胞</a><a href="tis.html">组织</a><a href="sys.html" class=on>器官与系统</a><a href="all.html">整体与生活</a><a href="method.html">方法</a></div></div>
-<div class="toc"><div><b>植物</b><a href="#pleaf">绿叶菜</a><a href="#pfruit">果实</a><a href="#proot" class=thin>根与茎</a><a href="#pseed">种子</a><a href="#pmush">蘑菇</a></div><div><b>人体</b><a href="#hdig">消化吸收</a><a href="#hliv" class=thin>肝</a><a href="#hkid">肾</a><a href="#hene">供能三通道</a><a href="#hmot" class=thin>运动系统</a><a href="#hhpa">压力轴</a><a href="#hscn">节律中枢</a></div></div><article><div class="colh">植物</div>
-<section class="nd" id="pleaf"><h2>绿叶菜</h2><p class="core">直接晒太阳、自由基多，所以密集合成维C、维K、叶酸、类胡萝卜素；草酸也多。</p>
-<p>草酸会和钙结合、降低钙的吸收，也是草酸钙结石的来源（见肾）；焯水能去掉一部分可溶性草酸。</p>
-<p class="rel">连着：<a href="tis.html#pmeso">叶肉</a>（叶片）、<a href="tis.html#pvasc">维管束</a>（铁运到叶）、<a href="mol.html#hfol">叶酸</a>（叶里多）、<a href="cell.html#pdiff">分化</a>（为了生存）</p></section>
-<section class="nd" id="pfruit"><h2>果实</h2><p class="core">包种子的诱饵：大量水分和糖，矿物质和纤维被稀释。番茄、南瓜这类果实又是有色体营养的主力。</p>
-<p>类胡萝卜素是脂溶性的，同一餐里有脂肪时吸收更好。</p>
-<p class="rel">连着：<a href="org.html#pchro">有色体</a>（番茄胡萝卜）、<a href="org.html#pvac">液泡</a>（糖水）、<a href="cell.html#pdiff">分化</a>（为了好吃）</p></section>
-<section class="nd" id="proot"><h2>根与茎</h2><p class="core">离土壤近，先拿到水和矿物质，是植物的骨架。</p>
+<div class="top"><h1>器官与系统</h1></div>
+<article><section class="nd" id="pleaf"><h2>叶片</h2><p class="core">直接受光、活性氧生成多，因此大量合成维C、维K、叶酸和类胡萝卜素；草酸含量也高。</p>
+<p>草酸与钙结合、降低钙的吸收，也是草酸钙结石的来源（见肾）；短时湿热处理（焯水）可使部分可溶性草酸溶出至水相。</p>
+<p class="rel">连着：<a href="tis.html#pmeso">叶肉</a>（构成叶片）、<a href="tis.html#pvasc">维管束</a>（向叶片转运铁）、<a href="mol.html#hfol">叶酸</a>（叶片富集）、<a href="cell.html#pdiff">分化</a>（抗逆次生代谢）</p></section>
+<section class="nd" id="pfruit"><h2>果实</h2><p class="core">种子散布的载体：含大量水和可溶性糖，矿质元素和纤维被稀释。番茄、南瓜等果实是类胡萝卜素的主要来源。</p>
+<p>类胡萝卜素为脂溶性，随膳食脂质经胆汁酸乳化进入混合胶束，经肠上皮吸收后装入乳糜微粒；同餐摄入脂质时吸收率更高。</p>
+<p class="rel">连着：<a href="org.html#pchro">有色体</a>（果实类胡萝卜素）、<a href="org.html#pvac">液泡</a>（可溶性糖与有机酸）、<a href="cell.html#pdiff">分化</a>（吸引取食、散布种子）</p></section>
+<section class="nd" id="proot"><h2>根与茎</h2><p class="core">贴近土壤，最先获取水与矿质元素，是植物的结构支撑。</p>
 
-<p class="rel">连着：<a href="tis.html#pvasc">维管束</a>（根往上送）、<a href="tis.html#psup">支撑组织</a>（纤维骨架）</p></section>
-<section class="nd" id="pseed"><h2>种子</h2><p class="core">米、豆、坚果、咖啡豆都是种子：淀粉体、油体、蛋白体，加上保护自己的植酸。红豆要浸泡，糙米植酸多。</p>
-<p>主食现在是杜兰小麦意面，按每天 200 g 干面算。全麦意面值不值得换，要按小肠最终吸收了多少来算，差距比标签上小得多，有几项几乎归零。下表的吸收率取文献中的常见范围，个体差异和产品差异都很大，只看量级：</p>
+<p class="rel">连着：<a href="tis.html#pvasc">维管束</a>（木质部上行）、<a href="tis.html#psup">支撑组织</a>（纤维素骨架）</p></section>
+<section class="nd" id="pseed"><h2>种子</h2><p class="core">稻米、豆类、坚果、咖啡豆都是种子：含淀粉体、油体、蛋白体，并以植酸储磷、兼作化学防御。豆类需浸泡，糙米糊粉层植酸含量高。</p>
+<p>主食目前为杜兰小麦意面，按每日 200 g 干面计。全麦意面是否值得替换，应按小肠最终吸收量计算，差异远小于标签含量差异，有几项接近零。下表吸收率取文献常见范围，个体与产品差异都很大，仅作量级参考：</p>
 <div class="tw"><table>
 <thead>
 <tr><th>营养素</th><th>普通意面 摄入→吸收</th><th>全麦意面 摄入→吸收</th><th>吸收差</th></tr>
@@ -113,71 +114,70 @@ article h3{font-size:16.5px;color:var(--mute);font-weight:600}
 <tr><td>锌</td><td>3 mg × ~30% ≈ 0.9 mg</td><td>6 mg × ~15% ≈ 0.9 mg</td><td>≈ 0</td></tr>
 <tr><td>铁</td><td>2.8 mg × ~7% ≈ 0.2 mg</td><td>7 mg × ~3% ≈ 0.2 mg</td><td>≈ 0</td></tr>
 <tr><td>维生素B1</td><td>0.4 mg，吸收良好</td><td>0.9 mg，吸收良好</td><td>+约 0.4 mg</td></tr>
-<tr><td>B6、烟酸、叶酸</td><td>—</td><td>全麦高约 1.5–3 倍</td><td>有实际差距</td></tr>
-<tr><td>淀粉、蛋白质</td><td>基本相同</td><td>略少，蛋白消化率略低</td><td>可忽略</td></tr>
+<tr><td>B6、烟酸、叶酸</td><td>—</td><td>全麦高约 1.5–3 倍</td><td>有实际差异</td></tr>
+<tr><td>淀粉、蛋白质</td><td>基本相同</td><td>略少，蛋白质消化率略低</td><td>可忽略</td></tr>
 </tbody>
 </table></div>
-<p>锌和铁基本被植酸抵消：植酸和锌的摩尔比超过 15 时，锌吸收率会落到约 15% 这一档，全麦正好在这个区间；精制面植酸少，吸收率能到 30% 左右。含量翻倍、吸收率减半，结果差不多，全麦多吸收的锌接近零。更麻烦的是，植酸还会拖累同一餐里其他食物的锌和铁，比如沙丁鱼。镁有真实收益，但不大，吸收后大约多 30 mg。B 族维生素是最可靠的差距：B1、B6、烟酸不受植酸影响，全麦多出来的基本都能吸收，B1 多出约 0.4 mg，相当于成年男性推荐量的三成左右；不过猪肉、纳豆、糙米都是 B1 的好来源，在日本不难补。纤维本来就不在小肠吸收，按小肠吸收的口径这一项是零，它的作用是延缓糖的吸收，以及到大肠后被菌群发酵成短链脂肪酸，要另外算。</p>
-<p>结论：以小肠吸收衡量，200 g 全麦意面每天真正多给的是约 30 mg 镁加一些 B 族维生素，锌和铁几乎没有。花三倍价钱买这些不划算，一盒纳豆（镁、B 族、蛋白质都有）或者偶尔吃点猪肉就能覆盖。</p>
-<p>糙米要看发芽没有。催芽到胚芽长出 0.5 到 1 毫米时，游离氨基酸大幅增加，其中 GABA（γ-氨基丁酸）是一种抑制性神经递质，与调节副交感神经、放松、睡眠质量和血压有关（吃进去的 GABA 能起多大作用，待查）。普通糙米的植酸会与矿物质结合、阻碍吸收；发芽激活了内源性植酸酶，植酸被降解，原本结合的钙、镁、铁、锌转为易吸收的游离态。发芽时糙米内部的酶还会部分分解粗纤维和顽固淀粉，使米糠层破裂软化，降低对胃肠道的刺激，减少胀气、提高消化吸收率。发芽糙米保留了完整的膳食纤维，部分淀粉转化为抗性淀粉，血糖上升更平稳，饱腹感更长。所以同样是糙米，发芽这一步正好减轻了胃肠负担，对容易受刺激的肠胃更合适（见肠道）。</p>
-<p class="rel">连着：<a href="org.html#pamy">淀粉体</a>（主食）、<a href="org.html#poil">油体与蛋白体</a>（豆和坚果）、<a href="mol.html#pcaf">咖啡因</a>（咖啡豆）、<a href="cell.html#bfer">发酵</a>（纳豆）</p></section>
-<section class="nd" id="pmush"><h2>蘑菇</h2><p class="core">真菌的子实体，麦角硫因的主要来源。</p>
-<p>麦角硫因人体自己不能合成，只能从食物来，蘑菇是含量最高的一类。</p>
-<p class="rel">连着：<a href="mol.html#perg">麦角硫因</a>（富含）</p></section>
-<div class="colh">人体</div>
-<section class="nd" id="hdig"><h2>消化吸收</h2><p class="core">把食物拆成葡萄糖、氨基酸、脂肪酸、离子和维生素，再一个个过转运蛋白。</p>
-<p>拆不完的部分，比如膳食纤维和一部分抗性淀粉，会进入大肠，见肠道。</p>
-<p class="rel">连着：<a href="mol.html#bacr">丙烯酰胺</a>（吃进去）、<a href="mol.html#bbap">苯并[a]芘</a>（吃进去，也吸进去）、<a href="all.html#bday">每日摄入</a>（吃多少）、<a href="tis.html#hgut">肠道</a>（小肠吸收）、<a href="sys.html#hliv">肝</a>（加工）</p></section>
-<section class="nd" id="hliv"><h2>肝</h2><p class="core">色氨酸九成以上在这里走犬尿氨酸途径；维D 在这里加上第一个羟基。</p>
+<p>锌与铁的增量基本被植酸抵消：植酸与锌的摩尔比超过 15 时，锌吸收率降至约 15% 这一档，全麦正处于该区间；精制面植酸含量低，锌吸收率可达约 30%。含量加倍、吸收率减半，净吸收量相近，全麦多提供的锌接近零。此外，植酸还会螯合同餐其他食物（如沙丁鱼）中的锌和铁，降低其吸收。镁有真实增益，但幅度不大，吸收量约多 30 mg。B 族维生素是最确定的差异：B1、B6、烟酸不受植酸影响，全麦多出的部分基本可被吸收，B1 多约 0.4 mg，约为成年男性推荐量的三成；不过猪肉、纳豆、糙米都是 B1 的良好来源，在日本不难补足。膳食纤维本身不在小肠吸收，按小肠吸收口径此项为零；其作用是延缓葡萄糖吸收，以及进入结肠后被菌群发酵生成短链脂肪酸，需另行计算。</p>
+<p>结论：以小肠吸收量衡量，每日 200 g 全麦意面实际多提供约 30 mg 镁及部分 B 族维生素，锌与铁几乎没有增量。以三倍价格换取这些增量成本效益低，一盒纳豆（含镁、B 族、蛋白质）或适量猪肉即可覆盖。</p>
+<p>糙米需区分是否发芽。发芽至胚芽伸长 0.5 到 1 mm 时，游离氨基酸大幅增加，其中 GABA（γ-氨基丁酸）是抑制性神经递质，与副交感神经调节、放松、睡眠质量和血压相关（经口摄入的 GABA 效应大小，待查）。未发芽糙米中的植酸与矿物质结合、阻碍其吸收；发芽激活内源性植酸酶，植酸被降解，原本结合的钙、镁、铁、锌转为易吸收的游离态。发芽过程中糙米内源性酶还部分降解粗纤维与难消化淀粉，使糠层结构破坏、软化，降低对胃肠道的刺激，减少产气，提高消化吸收率。发芽糙米保留完整膳食纤维，部分淀粉转化为抗性淀粉，餐后血糖上升更平缓，饱腹感持续更久。因此对胃肠易受刺激的情况，发芽糙米比未发芽糙米更合适（见肠道）。</p>
+<p class="rel">连着：<a href="org.html#pamy">淀粉体</a>（胚乳储淀粉）、<a href="org.html#poil">油体与蛋白体</a>（储脂与储藏蛋白）、<a href="mol.html#pcaf">咖啡因</a>（咖啡种子）、<a href="cell.html#bfer">发酵</a>（大豆发酵）</p></section>
+<section class="nd" id="pmush"><h2>蘑菇</h2><p class="core">真菌子实体，麦角硫因的主要膳食来源。</p>
+<p>人体不能合成麦角硫因，只能从膳食获取，蘑菇是含量最高的一类食物。</p>
+<p class="rel">连着：<a href="mol.html#perg">麦角硫因</a>（富集）</p></section>
+<section class="nd" id="hdig"><h2>消化吸收</h2><p class="core">把食物水解为葡萄糖、氨基酸、脂肪酸、离子和维生素，再分别经特异转运蛋白吸收。</p>
+<p>未被消化的部分，如膳食纤维和部分抗性淀粉，进入结肠，见肠道。</p>
+<p class="rel">连着：<a href="mol.html#bacr">丙烯酰胺</a>（经口摄入）、<a href="mol.html#bbap">苯并[a]芘</a>（经口与经呼吸道摄入）、<a href="all.html#bday">每日摄入</a>（摄入量）、<a href="tis.html#hgut">肠道</a>（小肠吸收）、<a href="sys.html#hliv">肝</a>（首过代谢）</p></section>
+<section class="nd" id="hliv"><h2>肝</h2><p class="core">色氨酸九成以上在此经犬尿氨酸途径分解；维生素D 在此进行 25-羟化。</p>
 
-<p class="rel">连着：<a href="mol.html#htrp">色氨酸</a>（九成走犬尿氨酸）、<a href="mol.html#hcort">皮质醇</a>（诱导截流）、<a href="mol.html#hvd">维生素D3</a>（加羟基）、<a href="sys.html#hdig">消化吸收</a>（加工）</p></section>
-<section class="nd" id="hkid"><h2>肾</h2><p class="core">排尿酸、草酸，浓度越过溶解度就析出结石；维D 的第二个羟基在这里加。</p>
-<p>多喝水把尿液稀释，是降低析出风险最直接的办法。</p>
-<p class="rel">连着：<a href="mol.html#hcox">草酸钙</a>（结石）、<a href="mol.html#hura">尿酸</a>（析出）、<a href="mol.html#hvd">维生素D3</a>（再加羟基）</p></section>
-<section class="nd" id="hene"><h2>供能三通道</h2><p class="core">磷酸肌酸、无氧糖酵解、有氧，三条按时间接力。</p>
-<p>磷酸肌酸约撑 10 秒，无氧糖酵解撑 1–2 分钟并产生乳酸，之后主要靠有氧。这些秒数是常见估值，实际随强度和训练状态变化。</p>
-<p class="rel">连着：<a href="all.html#bday">每日摄入</a>（能量消耗）、<a href="mol.html#hpcr">磷酸肌酸</a>（约 10 秒）、<a href="mol.html#hlac">乳酸</a>（1–2 分钟）、<a href="mol.html#hatp">ATP</a>（三条都为它）、<a href="all.html#htrain">训练与恢复</a>（供能）</p></section>
-<section class="nd" id="hmot"><h2>运动系统</h2><p class="core">骨骼肌拉着骨，神经下指令。</p>
+<p class="rel">连着：<a href="mol.html#htrp">色氨酸</a>（九成经犬尿氨酸途径）、<a href="mol.html#hcort">皮质醇</a>（诱导色氨酸 2,3-双加氧酶）、<a href="mol.html#hvd">维生素D3</a>（25-羟化）、<a href="sys.html#hdig">消化吸收</a>（首过代谢）</p></section>
+<section class="nd" id="hkid"><h2>肾</h2><p class="core">排泄尿酸、草酸，尿中浓度超过溶解度即结晶成石；维生素D 在此进行 1α-羟化。</p>
+<p>增加饮水量以稀释尿液，是降低尿中结晶析出风险最直接的措施。</p><p>蛋白质中的氮最终转化为尿素，经肾随尿排出，尿素作为溶质排泄需伴随一定水量，因此高蛋白膳食需水量上升。这只是需水量增加，与“上火”无关。肾功能正常时，常见的高蛋白摄入不等于肾损伤。</p>
+<p class="rel">连着：<a href="mol.html#hcox">草酸钙</a>（尿路结石）、<a href="mol.html#hura">尿酸</a>（过饱和结晶）、<a href="mol.html#hvd">维生素D3</a>（1α-羟化）</p></section>
+<section class="nd" id="hene"><h2>三条供能途径</h2><p class="core">磷酸肌酸、无氧糖酵解、有氧氧化三条途径按时间衔接。</p>
+<p>磷酸肌酸系统约维持 10 秒的 ATP 再生，无氧糖酵解维持 1–2 分钟并生成乳酸，此后主要依赖有氧氧化。这些时长是常见估值，实际随运动强度和训练状态变化。</p>
+<p class="rel">连着：<a href="all.html#bday">每日摄入</a>（每日能量消耗）、<a href="mol.html#hpcr">磷酸肌酸</a>（约 10 秒）、<a href="mol.html#hlac">乳酸</a>（1–2 分钟）、<a href="mol.html#hatp">ATP</a>（三条通路再生）、<a href="all.html#htrain">训练与恢复</a>（供能）</p></section>
+<section class="nd" id="hmot"><h2>运动系统</h2><p class="core">骨骼肌牵拉骨骼，运动神经支配肌肉。</p>
 
-<p class="rel">连着：<a href="tis.html#hmus">骨骼肌</a>（拉骨）、<a href="tis.html#hbone">骨</a>（支架）、<a href="tis.html#hnerv">神经组织</a>（下指令）、<a href="all.html#htrain">训练与恢复</a>（输出）</p></section>
-<section class="nd" id="hhpa"><h2>压力轴</h2><p class="core">快轴是交感神经和肾上腺素，秒级；慢轴是下丘脑—垂体—肾上腺，出皮质醇。</p>
+<p class="rel">连着：<a href="tis.html#hmus">骨骼肌</a>（牵拉骨骼）、<a href="tis.html#hbone">骨</a>（力学支架）、<a href="tis.html#hnerv">神经组织</a>（运动神经支配）、<a href="all.html#htrain">训练与恢复</a>（机械输出）</p></section>
+<section class="nd" id="hhpa"><h2>应激轴</h2><p class="core">快速通路是交感神经—肾上腺髓质，以秒计；慢速通路是下丘脑—垂体—肾上腺皮质轴，终产物为皮质醇。</p>
 <pre class="txt"><code>stress -&gt; SAM 轴 (秒级)          -&gt; 肾上腺素、去甲肾上腺素
-       -&gt; HPA 轴 (分钟到小时级)  -&gt; 皮质醇                     # 清晨最高，入睡前最低</code></pre>
+       -&gt; HPA 轴 (分钟到小时级)  -&gt; 皮质醇                     # 昼夜节律：清晨峰值，入睡前谷值</code></pre>
 <div class="tw"><table>
 <thead>
 <tr><th>轴</th><th>响应速度</th><th>产物</th><th>功能</th><th>特点</th></tr>
 </thead>
 <tbody>
-<tr><td>SAM 轴（交感—肾上腺髓质轴）</td><td>极快，秒级</td><td>肾上腺素（还有去甲肾上腺素）</td><td>处理急性威胁，“战斗或逃跑”：提高心率、扩张气管、迅速动员能量</td><td>神经电信号直接驱动，爆发力强但持续时间短</td></tr>
-<tr><td>HPA 轴（下丘脑—垂体—肾上腺轴）</td><td>较慢，分钟到小时级</td><td>皮质醇</td><td>处理持续压力：调节代谢、抑制炎症、维持长期能量供应</td><td>多级激素级联，有显著的昼夜节律</td></tr>
+<tr><td>SAM 轴（交感—肾上腺髓质轴）</td><td>极快，秒级</td><td>肾上腺素（及去甲肾上腺素）</td><td>应对急性应激（战斗或逃跑反应）：心率上升、支气管扩张、快速动员能量底物</td><td>由交感神经直接支配，起效快、持续时间短</td></tr>
+<tr><td>HPA 轴（下丘脑—垂体—肾上腺轴）</td><td>较慢，分钟到小时级</td><td>皮质醇</td><td>应对持续应激：调节代谢、抑制炎症、维持长期能量供应</td><td>多级激素级联，有显著的昼夜节律</td></tr>
 </tbody>
 </table></div>
-<p>HPA 轴的级联过程中还产生 β-内啡肽（天然止痛剂，提高痛阈）、DHEA（拮抗皮质醇的组织分解作用）、抗利尿激素 AVP（调节血压与体液平衡）、促黑素细胞激素 MSH（调节色素代谢）。</p>
-<p>呼吸和这两条轴的关系里，站得住的是过度通气这一段：快而浅的胸式呼吸往往是过度通气，血液中二氧化碳反而偏低（低碳酸血症），引起头晕、手麻、心慌，可能进一步触发杏仁核，形成焦虑和浅呼吸互相加重的循环。正常深呼吸需要横膈膜大幅下沉，横膈膜一带分布着大量迷走神经纤维，迷走神经是副交感（负责放松）的主干；久坐时腹部受压、呼吸变浅，这条放松通路用得少。</p>
-<p>再往前推一步，有一个推测的图景（待查）：长期久坐加胸式浅呼吸，迷走神经张力下降、HPA 轴持续低频激活，缺乏剧烈运动又让 SAM 轴没有爆发输出，结果是高皮质醇、低肾上腺素，表现为累而睡不着、腹部脂肪堆积、慢性疲劳。</p>
+<p>HPA 轴级联过程中同时产生 β-内啡肽（内源性阿片肽，提高痛阈）、DHEA（拮抗皮质醇的组织分解代谢作用）、抗利尿激素 AVP（调节血压与体液平衡）、促黑素细胞激素 MSH（调节色素代谢）。</p>
+<p>呼吸与两条轴的关系中，证据较充分的是过度通气：快而浅的胸式呼吸常伴过度通气，血中二氧化碳反而偏低（低碳酸血症），引起头晕、手麻、心悸，并可能进一步激活杏仁核，形成焦虑与浅快呼吸相互加强的循环。正常深呼吸依赖膈肌大幅下移，膈肌区域分布大量迷走神经纤维，迷走神经是副交感神经的主干；久坐时腹腔受压、呼吸变浅，这条副交感通路的激活减少。</p>
+<p>进一步的推测（待查）：长期久坐加胸式浅呼吸，迷走神经张力下降、HPA 轴持续低水平激活，缺乏高强度运动又使 SAM 轴缺少阵发性输出，结果是皮质醇偏高、肾上腺素偏低，表现为疲劳却难以入睡、腹部脂肪堆积、慢性疲劳。</p>
 <div class="tw"><table>
 <thead>
 <tr><th>状态</th><th>呼吸方式</th><th>神经系统</th><th>激素表现</th><th>长期结果</th></tr>
 </thead>
 <tbody>
-<tr><td>久坐应激</td><td>浅、促、胸式</td><td>交感神经持续微弱激活</td><td>皮质醇↑↑ 肾上腺素↓</td><td>腹部肥胖、失眠、慢性疲劳</td></tr>
-<tr><td>理想平衡</td><td>深、缓、腹式</td><td>交感 / 副交感灵活切换</td><td>节律性分泌</td><td>情绪稳定、免疫力强、精力充沛</td></tr>
+<tr><td>久坐应激</td><td>浅、快、胸式</td><td>交感神经持续低水平激活</td><td>皮质醇↑↑ 肾上腺素↓</td><td>腹部肥胖、失眠、慢性疲劳</td></tr>
+<tr><td>理想平衡</td><td>深、缓、腹式</td><td>交感 / 副交感灵活切换</td><td>节律性分泌</td><td>情绪稳定、免疫功能良好、精力充沛</td></tr>
 </tbody>
 </table></div>
-<p>这个图景不能拿来自我判断：单凭疲劳、睡不着、久坐或呼吸方式，判断不了皮质醇是高是低；皮质醇本身就随睡眠、疾病、药物和压力变化，真怀疑内分泌问题要靠检查。</p>
-<p>做法：</p>
+<p>这一推测不能用于自我判断：仅凭疲劳、失眠、久坐或呼吸方式无法判断皮质醇高低；皮质醇本身随睡眠、疾病、药物和应激变化，怀疑内分泌问题须依靠检查。</p>
+<p>实践上：</p>
 <ul>
-<li>呼吸：0.1 Hz 呼吸法（每分钟 6 次），延长呼气；4-7-8 呼吸法（吸气 4 秒，憋气 7 秒，呼气 8 秒）；横膈膜呼吸，坐着时保持脊柱中立，吸气时腹部鼓起而不是胸腔隆起。长呼气是降皮质醇最快的人为干预手段这一说法待查。</li>
-<li>打断久坐：每隔 45 分钟站起来活动 3 分钟，不需要产生大量肾上腺素，只是给大脑一个危机已解除的信号；冷水洗脸、洗手，寒冷刺激皮肤受体，触发迷走神经反射。</li>
-<li>光线：醒来后 1 小时内接触自然光，晨起接触 10,000 lux 以上的强光，给皮质醇定下早晨峰值，让它深夜能准时降下来；晚上减少蓝光。</li>
-<li>营养：镁可能抑制过度的 HPA 轴活动；Omega-3 可能帮助大脑减少促肾上腺皮质激素释放因子（CRF）的产生。两条的效果大小待查。</li>
-<li>运动：45–60 分钟中高强度阻力训练，用急性应激提高受体敏感度、降低基线皮质醇。</li>
+<li>呼吸：0.1 Hz 呼吸（每分钟 6 次），延长呼气相；4-7-8 呼吸（吸气 4 秒、屏气 7 秒、呼气 8 秒）；膈式呼吸，坐姿保持脊柱中立，吸气时腹部隆起而非胸廓上抬。“延长呼气是降低皮质醇最快的人为干预”这一说法待查。</li>
+<li>中断久坐：每 45 分钟起身活动 3 分钟，不需要引起大量肾上腺素分泌，作用是终止持续的低水平应激信号；冷水洗脸、洗手，以寒冷刺激皮肤感受器，引发迷走神经反射。</li>
+<li>光照：醒后 1 小时内接受自然光，晨间接受 10,000 lux 以上的强光，确立皮质醇的晨间峰值，使其夜间按时回落；夜间减少蓝光暴露。</li>
+<li>营养：镁可能抑制 HPA 轴的过度激活；Omega-3 可能减少脑内促肾上腺皮质激素释放因子（CRF）的生成。两条的效应大小待查。</li>
+<li>运动：45–60 分钟中高强度抗阻训练，以急性应激提高受体敏感度、降低基线皮质醇。</li>
 </ul>
-<p>这些做法代价都很低，但不能保证把某种激素调到特定水平。把它们当作让节律清楚一点的习惯来做，比当作降皮质醇的开关更准确。</p>
-<p class="rel">连着：<a href="mol.html#hcort">皮质醇</a>（慢轴终端）、<a href="tis.html#hnerv">神经组织</a>（上游）、<a href="all.html#hsleep">睡眠</a>（压力）</p></section>
-<section class="nd" id="hscn"><h2>节律中枢</h2><p class="core">视交叉上核是主时钟，白天的光给它对表；夜里它让松果体放褪黑素。</p>
-<p>早上尽早见自然光、晚上减少强光和蓝光，就是在给这个时钟对表。</p>
-<p class="rel">连着：<a href="all.html#bsun">日光</a>（对表）、<a href="mol.html#hmel">褪黑素</a>（松果体夜里放）、<a href="tis.html#hnerv">神经组织</a>（主时钟）、<a href="all.html#hsleep">睡眠</a>（节律）</p></section></article>
+<p>这些措施成本都很低，但不能保证把某种激素调到特定水平；它们的定位是稳定昼夜节律的习惯，而不是降低皮质醇的直接手段。</p>
+<p class="rel">连着：<a href="mol.html#hcort">皮质醇</a>（下丘脑—垂体—肾上腺轴终产物）、<a href="tis.html#hnerv">神经组织</a>（下丘脑上游）、<a href="all.html#hsleep">睡眠</a>（应激轴）</p></section>
+<section class="nd" id="hscn"><h2>节律中枢</h2><p class="core">视交叉上核是中枢节律起搏点，日间光信号经视网膜校准其相位；暗期它驱动松果体分泌褪黑素。</p>
+<p>早晨尽早接受自然光、夜间减少高照度光与蓝光暴露，即通过光信号经视网膜下丘脑束为这一中枢时钟校准相位（光同步）。</p>
+<p class="rel">连着：<a href="all.html#bsun">日光</a>（光同步相位）、<a href="mol.html#hmel">褪黑素</a>（松果体夜间分泌）、<a href="tis.html#hnerv">神经组织</a>（中枢节律起搏点）、<a href="all.html#hsleep">睡眠</a>（昼夜节律）</p></section></article>
 <nav class="pn"><a href="tis.html"><span>←</span>组织</a><a class="n" href="all.html"><span>→</span>整体与生活</a></nav>
 </main>
 </body>

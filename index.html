@@ -94,16 +94,16 @@ h2{margin:0 0 8px;font:700 clamp(22px,3vw,28px)/1.25 "Noto Sans SC",sans-serif}
 
 <section id="mirror">
 <h2>同一条式子，正着走是植物，倒着走是身体</h2>
-<p class="sub">整张图最中间那个圆是葡萄糖：叶绿体用光把碳装进去，线粒体用氧把它拆开、把能量存进 ATP。植物细胞自己也有线粒体，造出的糖一样要烧。</p>
+<p class="sub">整张图中心是葡萄糖：叶绿体经光反应与卡尔文循环把 CO₂ 固定为葡萄糖，线粒体经三羧酸循环与氧化磷酸化把它氧化为 CO₂，能量转入 ATP。植物细胞同样有线粒体，合成的糖也经线粒体氧化。</p>
 <div class="eq">
-<div style="--c:var(--cell)"><b>叶绿体 · 光合作用</b><p>6CO₂ + 6H₂O + 光 → C₆H₁₂O₆ + 6O₂</p><small>中心是镁的卟啉环（叶绿素）吸光</small></div>
-<div style="--c:var(--tis)"><b>线粒体 · 呼吸作用</b><p>C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + 约 30 ATP</p><small>中心是铁的卟啉环（血红素）运氧</small></div>
+<div style="--c:var(--cell)"><b>叶绿体 · 光合作用</b><p>6CO₂ + 6H₂O + 光 → C₆H₁₂O₆ + 6O₂</p><small>卟啉环中心配位 Mg²⁺（叶绿素），捕获光能</small></div>
+<div style="--c:var(--tis)"><b>线粒体 · 呼吸作用</b><p>C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + 约 30 ATP</p><small>卟啉环中心配位 Fe²⁺（血红素），结合 O₂</small></div>
 </div>
 </section>
 
 <section id="cellsec">
 <h2>两个细胞放在一起看</h2>
-<p class="sub">植物细胞比人体细胞多出细胞壁、大液泡和叶绿体，这三样正好是吃植物时营养从哪来、加工在改什么的答案。点细胞器，和上面大图里同一个圆联动。</p>
+<p class="sub">植物细胞比人体细胞多出细胞壁、中央液泡和叶绿体，膳食中的植物营养大多储存于这三处，加工改变的也正是它们的区室结构。点细胞器，与上面大图中同一节点联动。</p>
 <style>
 #cells{margin:0}
 #cells svg{display:block;width:100%;height:auto;font-family:"Noto Sans SC","PingFang SC",sans-serif}
@@ -122,18 +122,18 @@ h2{margin:0 0 8px;font:700 clamp(22px,3vw,28px)/1.25 "Noto Sans SC",sans-serif}
 <figure id="cells">
 <svg viewBox="0 0 1000 440" role="img" aria-label="植物细胞和人体细胞对照，细胞器可以点">
 <text class="ttl" x="40" y="34">植物细胞：有壁、有大液泡、有叶绿体</text>
-<text class="ttl" x="525" y="34">人体细胞：没有壁，靠膜上的门挑分子进出</text>
+<text class="ttl" x="525" y="34">人体细胞：无细胞壁，经膜转运蛋白选择性跨膜运输</text>
 
 <!-- 植物细胞 -->
 <g class="org" data-node="pwall" tabindex="0" role="button" aria-label="细胞壁">
 <rect class="sh" x="46" y="70" width="388" height="320" rx="22" fill="#7a9a4a" fill-opacity="0" stroke="#7a9a4a" stroke-width="12"/>
 <rect x="56" y="80" width="368" height="300" rx="14" fill="none" stroke="#4d6330" stroke-width="1.2"/>
-<path class="ld" d="M60 390 L60 418"/><text class="lb" x="66" y="424">细胞壁</text><text class="sm" x="120" y="424">纤维素砌的外框</text>
+<path class="ld" d="M60 390 L60 418"/><text class="lb" x="66" y="424">细胞壁</text><text class="sm" x="120" y="424">纤维素构成的细胞外基质</text>
 </g>
 <g class="org" data-node="pvac" tabindex="0" role="button" aria-label="液泡">
 <rect class="sh" x="132" y="128" width="208" height="196" rx="64" fill="#6a6fa8" fill-opacity=".28" stroke="#8a8fd0" stroke-width="1.4"/>
 <text class="lb" x="236" y="222" text-anchor="middle">液泡</text>
-<text class="sm" x="236" y="242" text-anchor="middle">糖、钾、维C、草酸</text>
+<text class="sm" x="236" y="242" text-anchor="middle">可溶性糖、K⁺、维C、草酸</text>
 </g>
 <g class="org" data-node="pchlo" tabindex="0" role="button" aria-label="叶绿体">
 <g class="sh" fill="#5e9a4c" fill-opacity=".55" stroke="#7fc06a" stroke-width="1.2">
@@ -215,10 +215,6 @@ h2{margin:0 0 8px;font:700 clamp(22px,3vw,28px)/1.25 "Noto Sans SC",sans-serif}
 
 </section>
 
-<section id="pages">
-<h2>按层读</h2>
-<ul class="pages" id="pl"></ul>
-</section>
 
 <section id="method">
 <h2>看东西的方法</h2>
@@ -226,9 +222,9 @@ h2{margin:0 0 8px;font:700 clamp(22px,3vw,28px)/1.25 "Noto Sans SC",sans-serif}
 <li>这是机制假说、检测结果，还是已经证实的临床获益？</li>
 <li>相关检测或诊断标准是否可靠，结果会不会改变处理？</li>
 <li>干预是否有可说明的获益、风险、成本与替代方案？</li>
-<li>是否用可观察的健康结局跟进，而不是只用”排毒””平衡”或通路变化来证明有效？</li>
+<li>是否以可观察的健康结局随访，而不是只以"排毒""平衡"或通路变化来证明有效？</li>
 </ol>
-<p>体态报告和体脂秤给的都是估算，误差内的小差不当真，留几项大的原始数值复测，两次一致才算真实特征。全文在<a href="notes/method.html#evidence">证据四问</a>和<a href="notes/method.html#measure">体测</a>。</p>
+<p>体态报告和体脂秤给出的都是估算值，测量误差内的小差异不作判读，保留几项较大的原始数值复测，两次一致才视为真实特征。全文在<a href="notes/method.html#evidence">证据四问</a>和<a href="notes/method.html#measure">体测</a>。</p>
 </section>
 
 
@@ -315,9 +311,7 @@ dc.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)open(
 document.getElementById('x').addEventListener('click',()=>{dw.hidden=true;sel=null;hl(null);document.querySelectorAll('#cells .org.on').forEach(o=>o.classList.remove('on'))});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!dw.hidden)document.getElementById('x').click()});
 document.querySelectorAll('#cells .org').forEach(o=>{const f=()=>open(o.dataset.node);o.addEventListener('click',f);o.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}})});
-// 按层读
-const order=['mol','org','cell','tis','sys','all'];
-document.getElementById('pl').innerHTML=order.map((b,i)=>`<li style="--c:${BANDC[b]}"><a href="notes/${b}.html">${i+1}　${BANDN[b]}</a><div class="nl">${N.filter(n=>n.band===b).map(n=>`<a href="notes/${b}.html#${n.id}">${esc(n.n)}</a>`).join('')}</div></li>`).join('');
+
 }
 </script>
 </body>

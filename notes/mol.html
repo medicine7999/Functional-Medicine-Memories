@@ -5,20 +5,22 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>分子 · 生活系统</title>
 <meta name="claude:search" content="生活系统大图的一层：按植物、加工与进入、人体三列，每个节点一段笔记，点大图里的圆直接跳到这里。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;
---paper:#0c0b12;--ink:#e9e8f1;--mute:#9a97ad;--faint:#625f75;
---rule:rgba(233,232,241,.18);--line:rgba(233,232,241,.08);--plane:rgba(255,255,255,.035);
---g1:rgba(255,255,255,.035);--acc:#b1a6ff;--accfill:#6f5ce8;--accink:#fff;
---hov:rgba(177,166,255,.10);--glow:rgba(177,166,255,.45);--link:#c3baff;--hin:#7fa8e6;--hbd:#e06d7b;--hfl:#86c9a0}
+--paper:#0a0a0a;--ink:#e6dfcc;--mute:#8f8b80;--faint:#55534d;
+--rule:rgba(230,223,204,.2);--line:rgba(230,223,204,.09);--plane:rgba(230,223,204,.045);
+--g1:rgba(230,223,204,.025);--acc:#e3b15f;--accfill:#b98a3e;--accink:#0a0a0a;
+--hov:rgba(227,177,95,.10);--glow:transparent;--link:#d9b26a;--hin:#6fc3d6;--hbd:#e08a72;--hfl:#93c47d}
 :root[data-gn=light]{color-scheme:light;
---paper:#f6f5f9;--ink:#17151f;--mute:#5f5c6f;--faint:#a19eb0;
---rule:rgba(23,21,31,.22);--line:rgba(23,21,31,.09);--plane:rgba(23,21,31,.035);
---g1:rgba(40,30,90,.06);--acc:#5a48d8;--accfill:#6a58e6;
---hov:rgba(106,88,230,.09);--glow:transparent;--link:#4a3ac9;--hin:#2f6fc0;--hbd:#c0303f;--hfl:#2f8a55}
+--paper:#efe6d2;--ink:#2b2418;--mute:#6b5f4c;--faint:#a3957c;
+--rule:rgba(43,36,24,.25);--line:rgba(43,36,24,.1);--plane:rgba(43,36,24,.045);
+--g1:rgba(43,36,24,.04);--acc:#9a6b1f;--accfill:#a8772a;--accink:#fbf5e6;
+--hov:rgba(154,107,31,.09);--glow:transparent;--link:#8a5a14;--hin:#2f7f92;--hbd:#b3563d;--hfl:#4f8a3a}
 *{box-sizing:border-box;min-width:0}
 html{background:var(--paper);scroll-padding-top:60px}
-html body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans","Noto Sans CJK SC","Source Han Sans SC","Microsoft YaHei","Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+html body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.85 "Noto Sans SC","PingFang SC","Hiragino Sans","Microsoft YaHei",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}
 a:hover{text-decoration-thickness:2px}
 a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
@@ -44,7 +46,7 @@ mark{background:none;color:var(--acc);font-weight:600;text-shadow:0 0 14px var(-
 linear-gradient(var(--c),var(--c)) top right/12px 1px,linear-gradient(var(--c),var(--c)) top right/1px 12px;background-repeat:no-repeat}
 .box::after{background:linear-gradient(var(--c),var(--c)) bottom left/12px 1px,linear-gradient(var(--c),var(--c)) bottom left/1px 12px,
 linear-gradient(var(--c),var(--c)) bottom right/12px 1px,linear-gradient(var(--c),var(--c)) bottom right/1px 12px;background-repeat:no-repeat}
-.tag{position:absolute;top:-9px;left:20px;background:var(--accfill);color:var(--accink);padding:0 6px;font:600 10.5px/18px ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;letter-spacing:.14em}
+.tag{position:absolute;top:-11px;left:16px;background:var(--paper);color:var(--acc);padding:0 8px;font:500 13px/22px "Noto Sans SC",sans-serif}
 
 .col{max-width:720px;margin:0 auto;padding:0 22px}
 .top{padding:64px 0 8px}
@@ -65,17 +67,17 @@ blockquote{margin:1.4em 0;padding:0 0 0 16px;border-left:1px solid var(--rule);c
 .pn a:hover{color:var(--acc)}
 .pn span{display:block;font:11px/1.8 ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;letter-spacing:.14em;color:var(--mute)}
 .pn .n{text-align:end}
-figure{margin:2.2em 0}figcaption{font-size:14px;line-height:1.7;color:var(--mute);margin-top:10px}figcaption a{color:var(--acc)}.src{font-size:13.5px;color:var(--mute);border-left:1px solid var(--acc)}figure.orig img{display:block;width:100%;height:auto;background:#fff;border-radius:4px}figure.orig iframe{display:block;width:100%;border:1px solid var(--line);border-radius:4px;background:#fff}.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory}.gal img{flex:0 0 88%;scroll-snap-align:start;border:1px solid var(--line)}
+figure{margin:2.2em 0}figcaption{font-size:14px;line-height:1.7;color:var(--mute);margin-top:10px}figcaption a{color:var(--acc)}.src{font-size:13.5px;color:var(--mute);border-left:1px solid var(--acc)}figure.orig img{display:block;width:100%;height:auto;background:#f3ecdc;border-radius:4px}figure.orig iframe{display:block;width:100%;border:1px solid var(--line);border-radius:4px;background:#f3ecdc}.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory}.gal img{flex:0 0 88%;scroll-snap-align:start;border:1px solid var(--line)}
 </style>
 <style>
 .lay{display:flex;flex-wrap:wrap;gap:6px 14px;margin:18px 0 0;font-size:14px}
 .lay a{color:var(--mute);text-decoration:none}.lay a:hover,.lay a.on{color:var(--acc)}
 .toc{margin:26px 0 0;font-size:14.5px;line-height:2}
 .toc div{display:flex;flex-wrap:wrap;gap:2px 12px}
-.toc b{font:500 11px/2.4 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.14em;color:var(--mute);margin-right:6px}
+.toc b{font:500 13px/2.2 "Noto Sans SC",sans-serif;color:var(--mute);margin-right:6px}
 .toc a{text-decoration:none;color:var(--ink)}.toc a:hover{color:var(--acc)}
 .toc a.thin{color:var(--faint)}
-.colh{margin:3.4em 0 0;font:500 11px/1.4 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.2em;color:var(--acc)}
+.colh{margin:3.4em 0 0;font:500 14px/1.4 "Noto Sans SC",sans-serif;color:var(--acc)}
 section.nd{padding-top:6px}
 section.nd h2{margin-top:2em}
 section.nd .fm{font:600 15px ui-monospace,"JetBrains Mono",Menlo,monospace;color:var(--acc);margin:-.4em 0 .4em}
@@ -91,76 +93,77 @@ article h3{font-size:16.5px;color:var(--mute);font-weight:600}
 <body>
 <nav class="bar"><div class="col in"><a href="../index.html">生活系统大图</a><span class="sp"></span><a href="method.html" aria-label="上一层">←</a><span class="dim">第 1 层 · 分子</span><a href="org.html" aria-label="下一层">→</a><button class="thm" type="button" onclick="const r=document.documentElement,n=r.dataset.gn==='light'?'dark':'light';r.dataset.gn=n;try{localStorage.setItem('gn-mode',n)}catch(e){}">亮 / 暗</button></div></nav>
 <main class="col">
-<div class="top"><h1>分子</h1><div class="lay"><a href="mol.html" class=on>分子</a><a href="org.html">细胞器与分子机器</a><a href="cell.html">细胞</a><a href="tis.html">组织</a><a href="sys.html">器官与系统</a><a href="all.html">整体与生活</a><a href="method.html">方法</a></div></div>
-<div class="toc"><div><b>植物</b><a href="#pce">纤维素</a><a href="#pst">淀粉</a><a href="#pchl">叶绿素 a</a><a href="#pk1">维生素K1</a><a href="#plyc">番茄红素</a><a href="#pcaf">咖啡因</a><a href="#pcga">绿原酸</a><a href="#psul">萝卜硫素</a><a href="#perg">麦角硫因</a><a href="#poxa">草酸</a><a href="#pphy">植酸</a></div><div><b>加工与进入</b><a href="#bglu">葡萄糖</a><a href="#baa">氨基酸</a><a href="#bfa">脂肪酸</a><a href="#bvc">维生素C</a><a href="#bfe">铁</a><a href="#bk2">维生素K2</a><a href="#bacr">丙烯酰胺</a><a href="#bbap">苯并[a]芘</a></div><div><b>人体</b><a href="#hatp">ATP</a><a href="#hacoa">乙酰CoA</a><a href="#hpcr">磷酸肌酸</a><a href="#hlac">乳酸</a><a href="#hfol">叶酸</a><a href="#hheme">血红素</a><a href="#hcol">胶原</a><a href="#hhap">羟基磷灰石</a><a href="#hcox">草酸钙</a><a href="#hura">尿酸</a><a href="#htrp">色氨酸</a><a href="#h5ht">血清素</a><a href="#hmel">褪黑素</a><a href="#htyr">酪氨酸</a><a href="#hcort">皮质醇</a><a href="#hvd">维生素D3</a><a href="#hion">离子</a><a href="#hseb" class=thin>皮脂</a></div></div><article><div class="colh">植物</div>
-<section class="nd" id="pce"><h2>纤维素</h2><div class="fm">(C₆H₁₀O₅)n</div><p class="core">葡萄糖用 β 键连成长链，砌出细胞壁。人没有拆 β 键的酶，所以它成了膳食纤维，到大肠里喂菌群。</p>
-<p>纤维素在小肠里不被消化吸收，它的作用落在两头：在同一餐里延缓糖的吸收；到了大肠被菌群发酵成短链脂肪酸（乙酸、丙酸、丁酸），其中丁酸是结肠细胞的重要能量来源。</p>
-<p class="rel">连着：<a href="org.html#pwall">细胞壁</a>（砌成）、<a href="tis.html#hgut">肠道</a>（喂菌群）</p></section>
-<section class="nd" id="pst"><h2>淀粉</h2><div class="fm">(C₆H₁₀O₅)n</div><p class="core">也是葡萄糖连成的，但用的是 α 键，人能拆。和纤维素分子式一样，差别只在键的朝向。主食的碳水几乎都是它。</p>
-<p>淀粉在口腔和小肠里被淀粉酶一路拆回葡萄糖再吸收，是主食供能的主要来源；进入人体以后的去向见葡萄糖。一部分不易消化的抗性淀粉会和纤维一样走到大肠，被菌群发酵成短链脂肪酸。</p>
-<p class="rel">连着：<a href="org.html#pamy">淀粉体</a>（存在）、<a href="mol.html#bglu">葡萄糖</a>（α 键拆开）</p></section>
-<section class="nd" id="pchl"><h2>叶绿素 a</h2><div class="fm">C₅₅H₇₂MgN₄O₅</div><p class="core">卟啉环中心抓着一个镁，负责吸收光。人的血红素是同一种环，中心换成了铁。</p>
-<p>叶绿素和血红素的相似只在环的骨架上：吃进去的叶绿素不会被改造成血红素，人用的血红素是自己合成卟啉环、再装上吸收来的铁（见铁、血红素）。</p>
-<p class="rel">连着：<a href="org.html#pchlo">叶绿体</a>（嵌在类囊体）、<a href="mol.html#hheme">血红素</a>（同一种环）</p></section>
-<section class="nd" id="pk1"><h2>维生素K1</h2><div class="fm">C₃₁H₄₆O₂</div><p class="core">长在叶绿体类囊体膜上，光反应里帮着传递能量，所以叶子越绿 K1 越多。到了人体里是几种蛋白羧化的辅因子。</p>
-<p>维生素K1长在叶绿体的类囊体膜上，在光系统 I 里充当电子传递链上的一环，所以叶绿体越发达的深绿色叶菜，K1 含量越高。到了人体里，它和 K2 一样是若干蛋白质羧化的辅因子，其中包括凝血因子。服用华法林等抗凝药时，深绿叶菜的量也要保持稳定，见维生素K2。</p>
-<p class="rel">连着：<a href="org.html#pchlo">叶绿体</a>（传光能）、<a href="tis.html#hbone">骨</a>（羧化）</p></section>
-<section class="nd" id="plyc"><h2>番茄红素</h2><div class="fm">C₄₀H₅₆</div><p class="core">有色体里的类胡萝卜素，和 β-胡萝卜素分子式相同、形状不同。脂溶，加热破壁并配油才容易放出来。</p>
-<p>番茄红素是脂溶性的。生番茄里多为全反式结构，分子呈线性、刚性，容易在水脂界面聚集结晶，人体不易吸收；顺式异构体分子链弯曲，结晶度低，在细胞膜里溶解度和扩散速率更高。蔬菜汁灌装前的高温瞬时灭菌提供了热动力学条件，让部分全反式番茄红素异构化为顺式。番茄酱比生番茄更容易利用，在分子层面就是三步：加热先破开细胞壁和有色体，再把分子掰弯，同一餐的油再把它带进来。</p>
-<p class="rel">连着：<a href="org.html#pchro">有色体</a>（存在）、<a href="org.html#bcut">切碎</a>（破壁放出）、<a href="cell.html#bheat">加热与水</a>（配油更易吸收）</p></section>
-<section class="nd" id="pcaf"><h2>咖啡因</h2><div class="fm">C₈H₁₀N₄O₂</div><p class="core">咖啡豆和茶叶里的生物碱，对植物是防虫的苦味。咖啡和抹茶真正的区别在它的剂量，不在&quot;抗氧化&quot;。</p>
-<p>咖啡和抹茶各有一套流行的功效说法，逐条过一遍以后，站得住的部分如下。</p>
-<p>维生素C 或柑橘汁能保护绿茶儿茶素。依据是 Purdue 的研究（Green 等，2007，Molecular Nutrition and Food Research），但那是体外模拟胃和小肠消化，测的是消化液里还剩多少儿茶素，不是人体吸收了多少：纯绿茶模拟消化后剩下不到 20%，加柑橘汁能保留得多得多（有说法 EGCG 可到 98%，待查），维C 让两种主要儿茶素的回收量分别提高约 6 倍和 13 倍。把这个倍数说成人体可跨膜吸收的量增加 6 到 13 倍是说过头了。能落地的做法是：喝抹茶或绿茶时挤点柠檬汁，减少儿茶素在偏碱性的肠道环境里被降解，代价几乎为零。</p>
-<p>咖啡的绿原酸随烘焙大量损耗，中浅烘保留较多，深烘极少。</p>
-<p>多酚的量级：15 g 咖啡粉的手冲约含 150 到 300 mg 多酚，这一侧大体合理。抹茶常说 2 g 高质量抹茶有 200 到 300 mg 儿茶素，这偏向上限：不同产品实测差异极大，有研究测了 27 个日本抹茶样品，EGCG 平均只有每克十几毫克（出处待查），也有资料给到每克上百毫克，等级和价格也不代表含量。结论是两者同一量级，但抹茶的波动远大于咖啡，具体看产品。</p>
-<p>常见的说法是咖啡只萃取 20% 到 25%、抹茶整个吃下 100%，所以抹茶利用率极高，但这里有两个错。第一，20% 左右是咖啡粉总质量的萃取率，绿原酸这类水溶性多酚的萃取率高得多，大部分都进了杯子；而且上面那 150 到 300 mg 本来就是杯中的量，不能再打一次折。第二，吃下 100% 不等于吸收 100%，儿茶素和绿原酸的口服生物利用度都很低，进血的只有很小一部分。整叶摄入的优势是原料总量更多，不是利用率更高。</p>
-<p>EGCG 被称为最强的天然抗氧化剂之一，这个最强来自试管里的化学抗氧化测定。口服后血浆浓度不足以直接清除自由基，真正发生的主要是 Nrf2 这类间接效应。人体随机对照试验里，绿茶或儿茶素对空腹血糖的改善很小，说不上在护 DNA、抗衰老、调血糖上证据比咖啡更集中。安全边界：高剂量 EGCG 浓缩补充剂（每天几百毫克以上）和肝损伤病例有关；日常喝抹茶一般达不到这个量，但不另外吃 EGCG 胶囊。</p>
-<p>咖啡这一侧的边界：咖啡含咖啡因和多种其他化合物，观察性研究里的健康关联不等于因果，短期随机试验也不能直接证明长期的疾病预防或危害。2023 年一项纳入 100 名成人的随机交叉试验（<a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2204737">NEJM 2023</a>）比较了喝含咖啡因咖啡的日子和不喝的日子，看的是室性早搏、步数和睡眠时间这些短期指标；它小而短，不能单独推断长期心血管风险，也不能代表所有人的反应。未过滤咖啡里的咖啡醇等成分可能影响血脂；咖啡因可能影响血压、睡眠和焦虑感，反应因人而异。咖啡和肝病、糖尿病等慢性结局的关联主要来自观察性研究，要和临床试验、潜在混杂分开看。直接清除自由基、护肝、预防帕金森这类说法，先问是什么研究类型、什么人群，不能从体外机制或观察性关联直接推到个人。</p>
-<p>所以抹茶和咖啡的多酚大致在同一量级，两者抗氧化的卖点都主要停留在体外和机制层面。真正能区分两者的是：咖啡因剂量（一份抹茶通常比一杯滴滤咖啡少）、抹茶里的 L-茶氨酸，以及自己的耐受和睡眠反应。</p>
-<p>咖啡豆的三种烘焙状态（生豆、浅／中烘、深烘）画在下面这张互动图里，指到或点豆子看成分变化；成分按整颗种仁说明，趋势定性、不报数。生豆里的代表成分是绿原酸类、咖啡因、葫芦巴碱，以及细胞壁多糖、脂质、蛋白质和蔗糖。绿原酸类随烘焙加深总体减少，烘焙程度对它的影响通常大于阿拉比卡和罗布斯塔的品种差异；葫芦巴碱持续下降；咖啡因相对耐热，但不是完全不变。来源：From Plantation to Cup: Changes in Bioactive Compounds during Coffee Processing（Foods，2021）；Acids in coffee: A review of sensory measurements and meta-analysis of chemical composition（2022）。</p>
+<div class="top"><h1>分子</h1></div>
+<article><section class="nd" id="pce"><h2>纤维素</h2><div class="fm">(C₆H₁₀O₅)n</div><p class="core">葡萄糖经 β-1,4-糖苷键聚合成直链，构成细胞壁。人体缺乏水解 β-糖苷键的酶，因此它作为膳食纤维进入结肠，成为菌群的发酵底物。</p>
+<p>纤维素在小肠中不被消化吸收，作用体现在两端：在同一餐中延缓糖的吸收；进入结肠后被菌群发酵生成短链脂肪酸（乙酸、丙酸、丁酸），其中丁酸是结肠上皮细胞的重要能量来源。</p>
+<p class="rel">连着：<a href="org.html#pwall">细胞壁</a>（构成）、<a href="tis.html#hgut">肠道</a>（菌群发酵底物）</p></section>
+<section class="nd" id="pst"><h2>淀粉</h2><div class="fm">(C₆H₁₀O₅)n</div><p class="core">同为葡萄糖聚合物，但以 α-1,4 与 α-1,6-糖苷键连接，可被淀粉酶水解。与纤维素的单体相同，差异只在糖苷键构型。膳食碳水化合物的主要来源。</p>
+<p>淀粉在口腔和小肠中经淀粉酶逐级水解为葡萄糖后吸收，是膳食供能的主要来源；吸收后的代谢去向见葡萄糖。部分难消化的抗性淀粉与膳食纤维一样抵达结肠，被肠道菌群发酵生成短链脂肪酸。</p>
+<p class="rel">连着：<a href="org.html#pamy">淀粉体</a>（储存于）、<a href="mol.html#bglu">葡萄糖</a>（α-糖苷键水解）</p></section>
+<section class="nd" id="pchl"><h2>叶绿素 a</h2><div class="fm">C₅₅H₇₂MgN₄O₅</div><p class="core">卟啉环中心配位 Mg²⁺，负责捕获光能。血红素是同一四吡咯骨架，中心金属为 Fe²⁺。</p>
+<p>叶绿素与血红素的相似仅限于四吡咯环骨架：经口摄入的叶绿素不会转化为血红素；人体血红素由自身合成卟啉环，再插入吸收的铁而成（见铁、血红素）。</p>
+<p class="rel">连着：<a href="org.html#pchlo">叶绿体</a>（嵌于类囊体膜）、<a href="mol.html#hheme">血红素</a>（同为卟啉环）</p></section>
+<section class="nd" id="pk1"><h2>维生素K1</h2><div class="fm">C₃₁H₄₆O₂</div><p class="core">位于类囊体膜光系统 I，作为电子受体参与光反应，因此叶绿体密度越高含量越高。在人体内是若干蛋白 γ-羧化的辅因子。</p>
+<p>维生素K1位于叶绿体类囊体膜上，在光系统 I 中作为电子传递链的组分，因此叶绿体越发达的深绿色叶菜，K1 含量越高。在人体内，它与 K2 同为若干蛋白质羧化的辅因子，其中包括凝血因子。服用华法林等抗凝药时，深绿色叶菜的摄入量应保持稳定，见维生素K2。</p>
+<p class="rel">连着：<a href="org.html#pchlo">叶绿体</a>（光系统 I 电子受体）、<a href="tis.html#hbone">骨</a>（γ-羧化）</p></section>
+<section class="nd" id="plyc"><h2>番茄红素</h2><div class="fm">C₄₀H₅₆</div><p class="core">有色体中的类胡萝卜素，与 β-胡萝卜素互为同分异构体。脂溶性：加热破坏细胞壁与有色体结构后释放，随膳食脂质进入混合胶束吸收。</p>
+<p>番茄红素为脂溶性类胡萝卜素。生番茄中多为全反式构型，分子呈线性、刚性，易在水-脂界面聚集结晶，人体吸收率低；顺式异构体分子链弯折，结晶度低，在细胞膜中的溶解度与扩散速率更高。蔬菜汁灌装前的高温瞬时灭菌提供了热力学条件，使部分全反式番茄红素异构化为顺式。番茄酱中番茄红素的生物利用度高于生番茄，在分子层面对应三步：加热破坏细胞壁与有色体膜结构使其释放，热致全反式向顺式异构化，同餐膳食脂质经胆汁酸乳化形成混合胶束，使其经肠上皮吸收后装入乳糜微粒。</p>
+<p class="rel">连着：<a href="org.html#pchro">有色体</a>（储存于）、<a href="org.html#bcut">组织破碎</a>（细胞壁破坏后释放）、<a href="cell.html#bheat">湿热加工</a>（脂溶，随膳食脂质入混合胶束）</p></section>
+<section class="nd" id="pcaf"><h2>咖啡因</h2><div class="fm">C₈H₁₀N₄O₂</div><p class="core">咖啡种子与茶叶中的嘌呤类生物碱，对植物是抗食草动物的化学防御。咖啡与抹茶的差别主要在咖啡因剂量，而不在抗氧化能力。</p>
+<p>咖啡和抹茶各有一组流行的功效声称，逐条核对后证据成立的部分如下。</p>
+<p>维生素C 或柑橘汁可提高绿茶儿茶素在消化过程中的稳定性。依据为 Purdue 的研究（Green 等，2007，Molecular Nutrition and Food Research），但该研究为体外模拟胃与小肠消化，测定的是消化液中儿茶素的残留量，而非人体吸收量：纯绿茶经模拟消化后残留不足 20%，加入柑橘汁后保留量显著提高（有说法 EGCG 可达 98%，待查），维C 使两种主要儿茶素的回收量分别提高约 6 倍与 13 倍。将该倍数解读为人体跨膜吸收量增加 6 到 13 倍属于过度外推。实践上：饮用抹茶或绿茶时加入少量柠檬汁，降低儿茶素在偏碱性肠道环境中的降解，几乎没有代价。</p>
+<p>咖啡中的绿原酸随烘焙热降解大量损失，中浅烘保留较多，深烘极少。</p>
+<p>多酚含量量级：15 g 咖啡粉的手冲萃取液约含 150 到 300 mg 多酚，此数据大体合理。抹茶常见声称为 2 g 高质量抹茶含 200 到 300 mg 儿茶素，偏向上限：不同产品实测差异极大，有研究测定 27 个日本抹茶样品，EGCG 平均仅每克十几毫克（出处待查），也有资料给出每克上百毫克，等级与价格不代表含量。结论：两者处于同一量级，但抹茶的产品间变异远大于咖啡，需按具体产品判断。</p>
+<p>常见论点是咖啡萃取率仅 20% 到 25%、抹茶为全叶摄入 100%，故抹茶利用率极高，此论点有两处错误。第一，约 20% 是咖啡粉总质量的萃取率，绿原酸这类水溶性多酚的萃取率高得多，大部分已溶出至萃取液；且上述 150 到 300 mg 本身即为杯中含量，不应再折算一次。第二，全量摄入不等于全量吸收，儿茶素与绿原酸的口服生物利用度都很低，进入体循环的只占很小比例。全叶摄入的优势在于原料总摄入量更大，而非生物利用度更高。</p>
+<p>EGCG 被称为最强的天然抗氧化剂之一，这一“最强”来自体外化学抗氧化测定。口服后血浆浓度不足以直接清除自由基，体内主要发生的是 Nrf2 通路等间接效应。人体随机对照试验中，绿茶或儿茶素对空腹血糖的改善很小，在 DNA 保护、抗衰老、血糖调节上的证据并不比咖啡更集中。安全边界：高剂量 EGCG 浓缩补充剂（每日数百毫克以上）与肝损伤病例相关；日常饮用抹茶一般达不到该剂量，但不额外服用 EGCG 胶囊。</p>
+<p>咖啡一侧的边界：咖啡含咖啡因及多种其他化合物，观察性研究中的健康关联不等于因果，短期随机试验也不能直接证明长期的疾病预防或危害。2023 年一项纳入 100 名成人的随机交叉试验（<a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2204737">NEJM 2023</a>）比较了摄入含咖啡因咖啡日与不摄入日的室性早搏、步数与睡眠时长等短期指标；该试验样本小、周期短，不能单独推断长期心血管风险，也不能代表所有人的反应。未过滤咖啡中的咖啡醇等二萜类成分可能影响血脂；咖啡因可能影响血压、睡眠与焦虑感，个体差异大。咖啡与肝病、糖尿病等慢性结局的关联主要来自观察性研究，需与临床试验及潜在混杂分开评估。直接清除自由基、保护肝脏、预防帕金森病这类声称，需先确认研究类型与研究人群，不能由体外机制或观察性关联直接外推到个体。</p>
+<p>因此抹茶与咖啡的多酚处于同一量级，两者的抗氧化声称主要停留在体外与机制层面。可真正区分两者的是：咖啡因剂量（一份抹茶通常低于一杯滴滤咖啡）、抹茶中的 L-茶氨酸，以及个体的耐受性与睡眠反应。</p>
+<p>咖啡豆的三种烘焙状态（生豆、浅／中烘、深烘）见下方交互图，悬停或点击咖啡豆查看成分变化；成分按整颗种仁说明，趋势为定性描述、不给数值。生豆中的代表成分为绿原酸类、咖啡因、葫芦巴碱，以及细胞壁多糖、脂质、蛋白质和蔗糖。绿原酸类随烘焙程度加深总体减少，烘焙程度对其影响通常大于阿拉比卡与罗布斯塔的品种差异；葫芦巴碱持续热降解；咖啡因热稳定性相对较高，但并非完全不变。来源：From Plantation to Cup: Changes in Bioactive Compounds during Coffee Processing（Foods，2021）；Acids in coffee: A review of sensory measurements and meta-analysis of chemical composition（2022）。</p>
 
 <figure class="orig"><iframe src="../orig/foods-coffee.html" title="咖啡豆三种烘焙状态" loading="lazy" style="height:700px"></iframe><figcaption>咖啡豆三种烘焙状态　·　<a href="../orig/foods-coffee.html">单独打开</a></figcaption></figure>
-<p class="rel">连着：<a href="sys.html#pseed">种子</a>（咖啡豆）、<a href="all.html#pdef">化学防御</a>（防御）</p></section>
-<section class="nd" id="pcga"><h2>绿原酸</h2><div class="fm">C₁₆H₁₈O₉</div><p class="core">茄子这类植物的酚类防御物质，合成后运进液泡存着。切开后碰上多酚氧化酶就褐变。</p>
-<p>多酚多的食材往往确实容易褐变，但变黑的快慢同时取决于多酚氧化酶的多少和活性、底物、氧气和酸碱度，不能把褐变速度直接当成总营养或多酚含量的读数。有一种说法称某种工业处理用无氧闭环冷压加瞬时灭菌，能几乎完整保留茄子肉和皮里的绿原酸，这更像产品宣传（待查）。</p>
-<p class="rel">连着：<a href="org.html#pvac">液泡</a>（运进来存）、<a href="org.html#penz">分隔存放的酶</a>（多酚氧化酶褐变）、<a href="all.html#pdef">化学防御</a>（防御）</p></section>
-<section class="nd" id="psul"><h2>萝卜硫素</h2><div class="fm">C₆H₁₁NOS₂</div><p class="core">平时不存在：前体萝卜硫苷和黑芥子酶分开放，切碎后两者相遇才生成。所以西兰花切碎静置约 40 分钟再加热。</p>
-<p>萝卜硫素是分隔存放的酶的典型例子：前体萝卜硫苷存在液泡里，黑芥子酶放在另一个隔间，切碎破坏细胞壁后两者相遇，酶把萝卜硫苷水解成萝卜硫素。在 25°C 下，切碎后这个酶促反应约 40 分钟接近饱和。黑芥子酶的热失活临界点在 60–70°C，开始加热后几十秒内蛋白质结构不可逆地改变，催化活性 Vmax 降到接近 0；所以如果先加热，酶被关掉，萝卜硫素就造不出来了。40 分钟和 60–70°C 的方向与常见研究一致，具体时间因品种和切碎程度而异（待查）。</p>
-<p>做法是先切碎西兰花，静置约 40 分钟再加热。按不产生油烟的规则，加热做成加水的蒸或焖，温度锁在约 100°C。萝卜硫素本身不算很耐热，长时间高温煮会减少，蒸几分钟损失较小（待查）。</p>
-<p>冷冻西兰花在工厂里已经焯过水，黑芥子酶已经失活，切碎静置也不会再生成萝卜硫素。吃冷冻西兰花时，出锅后撒一点芥末籽粉或和辛子（芥末粉），用里面的黑芥子酶补上这一步。</p>
-<p>萝卜硫素是异硫氰酸盐，不走可可、蓝莓那种血管多酚路线，是较强的膳食 Nrf2 激活物，强项是上调肝脏和细胞的 II 相解毒酶系，和可可多酚不重叠，有独立的保留价值。</p>
-<p class="rel">连着：<a href="org.html#penz">分隔存放的酶</a>（黑芥子酶切出）、<a href="org.html#bcut">切碎</a>（切碎静置）</p></section>
-<section class="nd" id="perg"><h2>麦角硫因</h2><div class="fm">C₉H₁₅N₃O₂S</div><p class="core">蘑菇里多的含硫分子。蘑菇是真菌不是植物，放在这边是因为它在食物这一侧。</p>
-<p>麦角硫因主要来自蘑菇。人体有一个高度专一的转运蛋白 OCTN1 专门运它，转运效率比其他底物高得多（有说法高上百倍，待查），在红细胞、骨髓、肾和免疫细胞里高表达。专用通道提示它可能有生理意义，但它至今没有必需营养素的正式身份，2023 年 EFSA 也只是批准了合成麦角硫因作为新食品原料。单靠一条专用转运通路，证明不了它是必需营养素、缺了会致病或补了有临床获益，这需要人体证据；它算不算维生素，目前仍是开放问题。</p>
-<p class="rel">连着：<a href="sys.html#pmush">蘑菇</a>（富含）</p></section>
-<section class="nd" id="poxa"><h2>草酸</h2><div class="fm">C₂H₂O₄</div><p class="core">存在菠菜等的液泡里，两个羧基像钳子一样夹住钙。在肠里夹住钙和铁，在尿里和钙析出结石。</p>
-<p>草酸是多齿配体，结构紧凑，两个氧原子像钳子一样同时夹住钙离子，形成五元环。这种螯合结构在热力学和动力学上都很稳定，难溶于水，人的消化酶也分解不了。</p>
-<p>同一把钳子在两个地方意义相反。在肠道里，草酸夹住食物里的钙一起随粪便排出，钙少吸收一些，草酸也没进血；在尿里，草酸夹住钙析出晶体，就是草酸钙结石（见草酸钙）。菠菜的草酸装在液泡里，焯水能带走一部分。草酸对铁吸收的影响常被认为很大，但实际不宜夸大（待查）。</p>
-<p class="rel">连着：<a href="org.html#pvac">液泡</a>（可溶性草酸）、<a href="all.html#pdef">化学防御</a>（防御）、<a href="mol.html#bfe">铁</a>（夹住铁）、<a href="mol.html#hcox">草酸钙</a>（和钙析出）、<a href="org.html#bsoak">焯水与浸泡</a>（焯水溶出）</p></section>
-<section class="nd" id="pphy"><h2>植酸</h2><div class="fm">C₆H₁₈O₂₄P₆</div><p class="core">种子里存磷的分子，六个磷酸基团带满负电，会螯合铁、锌、钙。浸泡、发酵能减少它。</p>
-<p>植酸在种子里首先是磷和矿物质的储存形式，发芽时由种子自己的植酸酶分解，把磷放出来给幼苗用。演化上它也常被解读为一种防御：昆虫、鸟类缺乏植酸酶，植酸进入消化道后螯合锌、铁、钙，抑制消化酶，过量摄入会让动物出现矿物质缺乏或消化不良（这层解读待查）。人的小肠同样基本没有足量的植酸酶，所以螯合矿物质这件事对人也成立。</p>
-<p>对人，全谷物、豆类、坚果里的植酸可能降低同一餐中铁、锌等矿物质的吸收，程度取决于食物组成、加工方式、整餐搭配和个人营养状况，既不能说成吸收归零，也不能给所有人套一个固定比例。浸泡、发芽、发酵和烹煮可能降低植酸，效果因食物和工艺而异；浸泡水也会带走部分水溶性成分。全麦意面和糙米的植酸见种子，红豆浸泡见焯水与浸泡。</p>
-<p class="rel">连着：<a href="org.html#poil">油体与蛋白体</a>（种子的磷仓库）、<a href="all.html#pdef">化学防御</a>（防御）、<a href="mol.html#bfe">铁</a>（夹住铁）、<a href="org.html#bsoak">焯水与浸泡</a>（浸泡减少）、<a href="cell.html#bfer">发酵</a>（被拆掉）</p></section>
-<div class="colh">加工与进入</div>
-<section class="nd" id="bglu"><h2>葡萄糖</h2><div class="fm">C₆H₁₂O₆</div><p class="core">两边共用的那个分子：叶绿体把它造出来，人把淀粉拆回它，再送进线粒体烧掉。</p>
-<p>控糖先要说清楚是为了什么。普通人群是稳定胰岛素水平、促进减重；胰岛素抵抗人群是缓解胰岛素抵抗；糖前期人群是减缓糖尿病发展；糖尿病人群是和药物配合稳定血糖。这四种情况的方式、标准和优先级都不同。</p>
-<p>很少有绝对健康的食物，对一方面有利，往往是另一方面在承担代价：对胰岛好，常常是把压力转移给胃肠、大脑和心理健康。所以各方面的优先级和取舍，要基于自己的基因、身体情况、工作学习需求、心理健康和情绪状态来设置和调整。学相关知识，科学搭配、品类轮换，按客观需求调整碳水的来源和比例，远比照着某一个控糖食谱机械地吃更健康、更可行。比如让一个只有轻度胰岛素抵抗、又需要高脑力输出和高情绪稳定的上班族每餐只吃一拳糙米饭，换来的不是健康，而是工作出错、脑子断线、情绪失控，甚至心理问题。</p>
-<p>慢升糖的主食（糙米、全谷物）往往纤维多、更难消化，对肠胃容易受刺激的人负担确实更大，这一层在个人身上成立。但升糖速度本身并不直接决定胃肠负担和情绪：血糖反应受份量、加工、纤维、脂肪、蛋白质和个人情况共同影响，同样的低升糖可以来自加了蛋白和脂肪的一餐，胃肠未必更累。所以结论是按自己的需求取舍，而不是把慢升糖等同于伤胃伤情绪。</p>
-<p>演化上，人优先获取高能量食物以维持生存，多巴胺系统是这种强化学习和动机驱动的生物学基础，相当于在提示吃什么更容易活下去。精制碳水能最快变成血糖给大脑和身体供能，所以人对碳水和糖格外难以抗拒。在物质过剩的今天，这套机制导致过量摄入。碳水成瘾是对现象的描述，不是可以套用的诊断；促成过量的主要是高度加工、易得、适口性强的食物，尤其是糖和脂肪一起出现的组合，单独的碳水或单独的多巴胺解释不了全部。超加工食品调配糖、脂肪和盐的比例，最大化刺激多巴胺分泌，同时避开饱腹感，讲的正是这个组合。</p>
-<p>蜂蜜里的维生素和矿物质含量非常低，糖以果糖和葡萄糖为主，常见值是果糖 38%、葡萄糖 31%，比例随花源变化。按甜味用途、份量和总糖来看待它，不因为天然就推断它有独特的代谢收益。</p>
-<p class="rel">连着：<a href="mol.html#pst">淀粉</a>（α 键拆开）、<a href="org.html#pchlo">叶绿体</a>（光合作用造出）、<a href="org.html#hmito">线粒体</a>（烧成 ATP）、<a href="mol.html#hacoa">乙酰CoA</a>（糖酵解后汇入）、<a href="mol.html#hlac">乳酸</a>（无氧时）</p></section>
-<section class="nd" id="baa"><h2>氨基酸</h2><div class="fm">如亮氨酸 C6H13NO2</div><p class="core">蛋白质拆成的零件（式子是亮氨酸）。九种必需氨基酸按固定比例要，完成得最差的那一种决定整份蛋白能用多少。</p>
-<p>九种必需氨基酸不是按 1:1 需要的，而是按固定比例，每种有自己的份额。判断短板不看谁的绝对量最少，而看谁相对自己那份要求完成得最差；最差的那一种决定整份蛋白质能用多少。配比之外，还要总量够、训练给信号。</p>
-<pre class="txt"><code>share[i]  = 参照份额（每 1 g 蛋白质需要多少 mg）              # 九个数，见下
-ratio[i]  = 食物里氨基酸 i 的 mg / 1 g 蛋白质 ÷ share[i]      # 达标率，100% 是够用线
-limit     = min(ratio[1..9])                                 # 完成得最差的那一种
-usable    = 蛋白质总量 × min(limit, 100%)                     # 某一种只到 80%，整份大致按八成用
-leftover  = 每种超过 limit 的部分 -&gt; 分解当能量用              # 单独多加一种不会多合成
-protein   = synthesize(usable, 训练信号)                      # 想合成更多：整套氨基酸更多 + 训练刺激</code></pre>
-<p>参照份额采用 WHO/FAO/UNU 2007 年的成人参考模式（每 1 g 蛋白质所需 mg）：组氨酸 15，异亮氨酸 30，亮氨酸 59，赖氨酸 45，蛋+胱氨酸 22，苯丙+酪氨酸 38，苏氨酸 23，色氨酸 6，缬氨酸 39。色氨酸的毫克数永远最小，但它只要 6，达到 6 就算够；所以比较时要把每种除以自己那份，看完成了百分之几。</p>
-<p>可以把合成蛋白质想成按固定配方装配零件。某一种只到 80%，整份蛋白质大致只能按八成有效利用；全部过了 100%，就没有谁卡住别人，这时单独加赖氨酸不会合成更多，多出来的会被分解当能量用。只有某种低于 100% 时，单独补它才有用。想合成更多，要增加的是整套氨基酸（蛋白质总量），外加训练给肌肉的刺激。被分解的氨基酸脱掉氨基以后，碳骨架汇进乙酰CoA 那条线。</p>
+<p class="rel">连着：<a href="sys.html#pseed">种子</a>（咖啡种子）、<a href="all.html#pdef">化学防御</a>（化学防御）</p></section>
+<section class="nd" id="pcga"><h2>绿原酸</h2><div class="fm">C₁₆H₁₈O₉</div><p class="core">茄科等植物的酚类化学防御物质，合成后转运入液泡储存。组织破碎后与多酚氧化酶接触，被氧化成醌并聚合褐变。</p>
+<p>多酚含量高的食材往往易发生酶促褐变，但褐变速率同时取决于多酚氧化酶的含量与活性、底物、氧和 pH，不能把褐变速率直接作为总营养或多酚含量的指标。有一种说法称某种工业处理采用无氧闭环冷压加瞬时灭菌，可几乎完整保留茄子果肉和果皮中的绿原酸，更像产品宣传（待查）。</p>
+<p class="rel">连着：<a href="org.html#pvac">液泡</a>（转运入液泡储存）、<a href="org.html#penz">区室化的酶</a>（多酚氧化酶氧化）、<a href="all.html#pdef">化学防御</a>（化学防御）</p></section>
+<section class="nd" id="psul"><h2>萝卜硫素</h2><div class="fm">C₆H₁₁NOS₂</div><p class="core">完整组织中不存在：前体萝卜硫苷与黑芥子酶分属不同区室，组织破碎后二者接触才酶促生成。因此先破碎、室温反应约 40 分钟，再加热使酶失活。</p>
+<p>萝卜硫素是酶与底物区室化分隔的典型例子：前体萝卜硫苷储存于液泡，黑芥子酶位于另一区室，组织破碎使细胞壁与区室结构破坏后两者接触，酶将萝卜硫苷水解生成萝卜硫素。25°C 下，组织破碎后该酶促反应约 40 分钟接近饱和。黑芥子酶的热失活临界温度为 60–70°C，开始加热后数十秒内蛋白质结构发生不可逆变性，催化活性 Vmax 降至接近 0；因此若先加热，酶已失活，萝卜硫素无法生成。40 分钟与 60–70°C 的方向与常见研究一致，具体时间因品种和破碎程度而异（待查）。</p>
+<p>实践上：西兰花先组织破碎，室温静置约 40 分钟后再加热。按不产生油烟的规则，采用有水相的湿热加工（蒸或焖），温度受水的沸点限制在约 100°C。萝卜硫素本身热稳定性有限，长时间高温水煮会使其含量下降，短时蒸制损失较小（待查）。</p>
+<p>冷冻西兰花在工厂已经过烫漂，黑芥子酶已热失活，组织破碎后静置也不再生成萝卜硫素。食用冷冻西兰花时，在加热结束后加入少量芥末籽粉或和辛子（芥末粉），以其中仍具活性的黑芥子酶补足这一步酶促反应。</p>
+<p>萝卜硫素属异硫氰酸酯，不经可可、蓝莓类多酚的血管作用途径，是较强的膳食来源 Nrf2 激活剂，主要作用是上调肝脏与细胞的 II 相解毒酶系，与可可多酚作用不重叠，具有独立的保留价值。</p>
+<p class="rel">连着：<a href="org.html#penz">区室化的酶</a>（黑芥子酶水解生成）、<a href="org.html#bcut">组织破碎</a>（酶促生成）</p></section>
+<section class="nd" id="perg"><h2>麦角硫因</h2><div class="fm">C₉H₁₅N₃O₂S</div><p class="core">真菌中富集的含硫氨基酸衍生物。蘑菇属真菌而非植物，置于此列是因为它属于膳食来源。</p>
+<p>麦角硫因主要来自蘑菇。人体有一个高度专一的转运体 OCTN1，对它的转运效率远高于其他底物（有说法高上百倍，待查），在红细胞、骨髓、肾和免疫细胞中高表达。存在专一转运体提示其可能有生理意义，但它至今不具备必需营养素的正式地位，2023 年 EFSA 也只是批准合成麦角硫因作为新食品原料。仅凭一条专一转运途径，不能证明它是必需营养素、缺乏会致病或补充有临床获益，这需要人体证据；它是否属于维生素仍是开放问题。</p>
+<p class="rel">连着：<a href="sys.html#pmush">蘑菇</a>（富集）</p></section>
+<section class="nd" id="poxa"><h2>草酸</h2><div class="fm">C₂H₂O₄</div><p class="core">储存于菠菜等的液泡中，两个羧基作为双齿配体螯合 Ca²⁺。在肠腔中螯合钙和铁、降低其吸收，在尿中与钙形成草酸钙结晶。</p>
+<p>草酸根是双齿配体，结构紧凑，两个氧原子同时与 Ca²⁺ 配位，形成五元螯合环。该螯合结构在热力学和动力学上都很稳定，难溶于水，人体消化酶不能降解。</p>
+<p>同一螯合作用在两处意义相反。在肠道中，草酸螯合膳食钙后随粪排出，钙吸收略减，草酸也未入血；在尿液中，草酸与钙结合析出晶体，即草酸钙结石（见草酸钙）。菠菜的草酸储存于液泡中，短时湿热处理（焯水）可使部分可溶性草酸溶出至水相。草酸对铁吸收的影响常被认为很大，但实际不宜夸大（待查）。</p>
+<p class="rel">连着：<a href="org.html#pvac">液泡</a>（可溶性草酸）、<a href="all.html#pdef">化学防御</a>（化学防御）、<a href="mol.html#bfe">铁</a>（螯合铁）、<a href="mol.html#hcox">草酸钙</a>（与 Ca²⁺ 结晶）、<a href="org.html#bsoak">浸泡与烫漂</a>（可溶性草酸溶出至水相）</p></section>
+<section class="nd" id="pphy"><h2>植酸</h2><div class="fm">C₆H₁₈O₂₄P₆</div><p class="core">种子中磷的储存形式，六个磷酸基团带高密度负电荷，螯合 Fe、Zn、Ca。浸泡激活内源植酸酶、发酵引入微生物植酸酶，均可使其水解。</p>
+<p>植酸在种子中首先是磷和矿质元素的储存形式，萌发时由种子自身的植酸酶水解，释放磷供幼苗利用。演化上它也常被解读为一种防御：昆虫、鸟类缺乏植酸酶，植酸进入消化道后螯合锌、铁、钙，抑制消化酶，过量摄入使动物出现矿物质缺乏或消化不良（这层解读待查）。人的小肠同样基本缺乏足量植酸酶，因此植酸对矿物质的螯合作用对人同样成立。</p>
+<p>对人而言，全谷物、豆类、坚果中的植酸可能降低同一餐中铁、锌等矿物质的吸收，程度取决于食物组成、加工方式、整餐搭配和个体营养状况，既不会使吸收归零，也不能对所有人套用固定比例。浸泡、发芽、发酵和湿热加工可能降低植酸含量，效果因食物和工艺而异；浸泡时部分水溶性成分也会溶出至水相。全麦意面和糙米的植酸见种子，红豆浸泡见浸泡与烫漂。</p>
+<p class="rel">连着：<a href="org.html#poil">油体与蛋白体</a>（储磷形式）、<a href="all.html#pdef">化学防御</a>（化学防御）、<a href="mol.html#bfe">铁</a>（螯合铁）、<a href="org.html#bsoak">浸泡与烫漂</a>（内源植酸酶水解）、<a href="cell.html#bfer">发酵</a>（微生物植酸酶水解）</p></section>
+<section class="nd" id="bglu"><h2>葡萄糖</h2><div class="fm">C₆H₁₂O₆</div><p class="core">植物与人体共用的分子：叶绿体经卡尔文循环合成它，人体把淀粉水解回它，再经糖酵解与线粒体氧化供能。</p>
+<p>控制血糖首先要明确目标。一般人群是稳定胰岛素水平、促进减重；胰岛素抵抗人群是改善胰岛素抵抗；糖尿病前期人群是延缓进展为糖尿病；糖尿病患者是配合药物稳定血糖。这四种情况的干预方式、标准和优先级各不相同。</p>
+<p>很少有绝对有益的食物，某一方面获益往往以另一方面为代价：减轻胰岛负担，常把负担转移给胃肠、脑功能和心理健康。因此各方面的优先级和权衡，应依据个人遗传背景、身体状况、工作学习需求、心理健康和情绪状态设定并调整。掌握相关知识，合理搭配、轮换品类，按实际需求调整碳水化合物的来源和比例，比机械执行某一控糖食谱更有利于健康，也更可行。例如让一位仅有轻度胰岛素抵抗、又需要高脑力输出和高情绪稳定的上班族每餐只摄入一拳量糙米饭，结果不是健康，而是工作失误、注意力中断、情绪失控，甚至心理问题。</p>
+<p>低升糖指数主食（糙米、全谷物）往往纤维含量高、消化较慢，对胃肠易受刺激者负担确实更大，这在个人层面成立。但血糖上升速度本身不直接决定胃肠负担和情绪：餐后血糖反应受份量、加工、纤维、脂质、蛋白质和个体差异共同影响，同样的低血糖应答可以来自含蛋白质和脂质的混合膳食，胃肠负担未必更大。因此结论是按个人需求权衡，而不是把低升糖等同于损伤胃肠和情绪。</p>
+<p>演化上，人优先获取高能量食物以维持生存，多巴胺系统是这种强化学习和动机驱动的生物学基础，对有利于生存的食物产生奖赏信号。精制碳水化合物最快转化为血糖为脑和机体供能，因此人对碳水化合物和糖尤其难以抵抗。在食物过剩的现代环境中，该机制导致过量摄入。“碳水成瘾”是对现象的描述，不是可套用的诊断；促成过量摄入的主要是高度加工、易获得、适口性强的食物，尤其是糖与脂质同时存在的组合，单独的碳水化合物或单独的多巴胺机制都不能完全解释。超加工食品调配糖、脂质和盐的比例，最大化多巴胺释放并规避饱腹信号，指的正是这种组合。</p>
+<p>蜂蜜的维生素和矿物质含量极低，糖以果糖和葡萄糖为主，常见值为果糖 38%、葡萄糖 31%，比例随蜜源植物变化。应按甜味用途、份量和总糖量评估，不因其天然来源推断特殊的代谢益处。</p>
+<p class="rel">连着：<a href="mol.html#pst">淀粉</a>（α-糖苷键水解）、<a href="org.html#pchlo">叶绿体</a>（卡尔文循环固碳）、<a href="org.html#hmito">线粒体</a>（氧化磷酸化产 ATP）、<a href="mol.html#hacoa">乙酰CoA</a>（糖酵解后丙酮酸脱羧）、<a href="mol.html#hlac">乳酸</a>（无氧糖酵解）</p></section>
+<section class="nd" id="baa"><h2>氨基酸</h2><div class="fm">如亮氨酸 C6H13NO2</div><p class="core">蛋白质水解产物（结构式为亮氨酸）。九种必需氨基酸按固定比例需要，满足率最低的限制性氨基酸决定整份蛋白的可利用程度。</p>
+<p>人体蛋白质由 20 种氨基酸构成，其中 11 种可自身合成，另外 9 种不能合成、只能来自膳食蛋白，即必需氨基酸。膳食来源的氨基酸全部来自食物蛋白经消化水解后的产物。</p>
+<p>九种必需氨基酸的需要量不是等量的，各有固定的参照需要量。限制性氨基酸不按绝对含量最低来判断，而按相对自身参照需要量的满足率最低来判断；满足率最低的一种决定整份蛋白质的可利用程度。比例之外，还需要蛋白质总量充足以及训练提供的合成信号。</p>
+<pre class="txt"><code>share[i]  = 参照需要量（mg / g 蛋白质）                      # 九个值，见下
+ratio[i]  = 食物中氨基酸 i 的 mg / g 蛋白质 ÷ share[i]        # 满足率，100% 为需要量线
+limit     = min(ratio[1..9])                                   # 第一限制性氨基酸的满足率
+usable    = 蛋白质总量 × min(limit, 100%)                       # 限制性氨基酸仅达 80% 时，整体约按八成利用
+excess    = 各氨基酸超出 limit 的部分 -&gt; 脱氨后氧化供能        # 单独增加一种不增加合成
+protein   = synthesize(usable, 训练信号)                        # 提高合成：增加全部必需氨基酸 + 抗阻训练刺激</code></pre>
+<p>参照需要量采用 WHO/FAO/UNU 2007 年成人参考模式（mg/g 蛋白质）：组氨酸 15，异亮氨酸 30，亮氨酸 59，赖氨酸 45，蛋+胱氨酸 22，苯丙+酪氨酸 38，苏氨酸 23，色氨酸 6，缬氨酸 39。色氨酸的绝对需要量最小，达到 6 即满足；因此比较时须将每种氨基酸除以各自的参照需要量，按满足率比较。</p>
+<p>蛋白质按 mRNA 编码顺序翻译，任一氨基酸供应不足都会限制整条肽链的合成。限制性氨基酸仅达 80% 时，整份蛋白质约只有八成可被利用；全部超过 100% 时不存在限制性氨基酸，此时单独补充赖氨酸不增加合成，过量部分经分解代谢供能。只有某种氨基酸低于 100% 时，单独补充它才有效。提高合成需要增加全部必需氨基酸（蛋白质总量），并配合训练对肌肉的刺激。被分解的氨基酸脱去氨基后，碳骨架进入乙酰CoA 代谢通路。</p>
 
-<figure class="f-protein box"><span class="tag">图 · 按配方装配</span>
+<figure class="f-barrel box"><span class="tag">图 · 限制性氨基酸</span><style>.f-barrel{margin:2.2em 0;padding:34px 20px 18px}.f-barrel svg{width:100%;height:auto;display:block}.f-barrel .sv{fill:var(--acc);fill-opacity:.22;stroke:var(--acc);stroke-opacity:.7;stroke-width:1}.f-barrel .lim{fill:var(--hbd);fill-opacity:.55;stroke:var(--hbd);stroke-opacity:1}.f-barrel .hp{stroke:var(--mute);stroke-width:2.5}.f-barrel .wt{fill:var(--hin);fill-opacity:.35}.f-barrel .wl{stroke:var(--hin);stroke-width:2}.f-barrel .lb{font-size:15px;fill:var(--ink)}.f-barrel .nt{font-size:13px;fill:var(--mute)}</style><svg viewBox="0 0 640 300" role="img" aria-label="三只木桶：谷物蛋白的赖氨酸那根木板最短，水位停在一半；奶蛋肉蛋白无限制性氨基酸；胶原缺色氨酸，那根木板几乎没有，水位接近零"><rect x="32" y="164" width="146" height="86" class="wt"/><rect x="32.0" y="60" width="14" height="190" class="sv"/><rect x="48.2" y="60" width="14" height="190" class="sv"/><rect x="64.4" y="60" width="14" height="190" class="sv"/><rect x="80.6" y="60" width="14" height="190" class="sv"/><rect x="96.8" y="164" width="14" height="86" class="sv lim"/><rect x="113.0" y="60" width="14" height="190" class="sv"/><rect x="129.2" y="60" width="14" height="190" class="sv"/><rect x="145.4" y="60" width="14" height="190" class="sv"/><rect x="161.6" y="60" width="14" height="190" class="sv"/><line x1="30" y1="105" x2="180" y2="105" class="hp"/><line x1="30" y1="205" x2="180" y2="205" class="hp"/><line x1="32" y1="164" x2="178" y2="164" class="wl"/><text x="105" y="278" class="lb" text-anchor="middle">谷物、坚果蛋白</text><text x="105" y="42" class="nt" text-anchor="middle">赖氨酸为限制性氨基酸</text><rect x="247" y="71" width="146" height="179" class="wt"/><rect x="247.0" y="60" width="14" height="190" class="sv"/><rect x="263.2" y="60" width="14" height="190" class="sv"/><rect x="279.4" y="60" width="14" height="190" class="sv"/><rect x="295.6" y="60" width="14" height="190" class="sv"/><rect x="311.8" y="60" width="14" height="190" class="sv"/><rect x="328.0" y="60" width="14" height="190" class="sv"/><rect x="344.2" y="60" width="14" height="190" class="sv"/><rect x="360.4" y="60" width="14" height="190" class="sv"/><rect x="376.6" y="60" width="14" height="190" class="sv"/><line x1="245" y1="105" x2="395" y2="105" class="hp"/><line x1="245" y1="205" x2="395" y2="205" class="hp"/><line x1="247" y1="71" x2="393" y2="71" class="wl"/><text x="320" y="278" class="lb" text-anchor="middle">奶、蛋、肉蛋白</text><text x="320" y="42" class="nt" text-anchor="middle">没有短板</text><rect x="462" y="244" width="146" height="6" class="wt"/><rect x="462.0" y="60" width="14" height="190" class="sv"/><rect x="478.2" y="60" width="14" height="190" class="sv"/><rect x="494.4" y="60" width="14" height="190" class="sv"/><rect x="510.6" y="60" width="14" height="190" class="sv"/><rect x="526.8" y="244" width="14" height="6" class="sv lim"/><rect x="543.0" y="60" width="14" height="190" class="sv"/><rect x="559.2" y="60" width="14" height="190" class="sv"/><rect x="575.4" y="60" width="14" height="190" class="sv"/><rect x="591.6" y="60" width="14" height="190" class="sv"/><line x1="460" y1="105" x2="610" y2="105" class="hp"/><line x1="460" y1="205" x2="610" y2="205" class="hp"/><line x1="462" y1="244" x2="608" y2="244" class="wl"/><text x="535" y="278" class="lb" text-anchor="middle">胶原</text><text x="535" y="42" class="nt" text-anchor="middle">缺乏色氨酸，满足率接近 0</text></svg><figcaption>每块桶板是一种必需氨基酸的满足率，水位是可用于蛋白质合成的上限，由满足率最低的限制性氨基酸决定。谷物和坚果蛋白以赖氨酸为限制性氨基酸；乳、蛋、肉蛋白九种都满足；胶原缺乏色氨酸，作为唯一蛋白来源时可用量接近 0。示意，不对应具体数值。</figcaption></figure>
+<p>常见食物的限制性氨基酸较固定：谷物和坚果的第一限制性氨基酸是赖氨酸，单独作为蛋白来源时利用效率低；奶、蛋、肉九种必需氨基酸均满足需要量，无限制性氨基酸；胶原蛋白完全缺乏色氨酸，见胶原。</p><p>蛋白质质量用可消化必需氨基酸评分评价：每种必需氨基酸先按回肠末端测得的消化率校正，再除以参照需要量，取最低值。消化率须在回肠末端而非粪便中测定，因为未消化的蛋白进入大肠后被菌群代谢，粪便中检测不到，会高估消化率；而进入大肠的蛋白对人体蛋白质合成没有贡献。评分 1.0 表示第一限制性氨基酸也满足需要量，超过 1 只代表盈余。大致评分（因研究、加工和测定方法不同会有差异）：</p><div class="tw"><table><thead><tr><th>蛋白来源</th><th>大致评分</th></tr></thead><tbody><tr><td>乳蛋白（酪蛋白、乳清蛋白均属此档）</td><td>约 1.0–1.2，最高</td></tr><tr><td>全蛋、鸡胸、牛肉</td><td>约 1.0–1.1</td></tr><tr><td>大豆分离蛋白</td><td>约 0.9</td></tr><tr><td>豌豆蛋白</td><td>约 0.8</td></tr><tr><td>小麦、大米等谷物</td><td>约 0.4–0.6，第一限制性氨基酸为赖氨酸</td></tr><tr><td>花生、杏仁</td><td>约 0.4–0.5；开心果较高，约 0.8</td></tr><tr><td>胶原</td><td>接近 0，缺乏色氨酸</td></tr></tbody></table></div><p>限制性氨基酸可互补。谷物缺赖氨酸而蛋氨酸较多，豆类相反，同餐或同日共同摄入时两者互补。燕麦或坚果与牛奶或豆乳共同摄入，整体评分可接近奶、蛋、肉；早餐奶昔即按此组合（见每日摄入）。</p>
+<figure class="f-protein box"><span class="tag">图 · 限制性氨基酸与可用蛋白</span>
 <style>
 .f-protein{margin:2.2em 0;padding:34px 20px 18px}
 .f-protein svg{width:100%;height:auto;display:block;background-image:linear-gradient(var(--g1) 1px,transparent 1px),linear-gradient(90deg,var(--g1) 1px,transparent 1px);background-size:20px 20px;user-select:none;-webkit-user-select:none;touch-action:none}
@@ -195,7 +198,7 @@ protein   = synthesize(usable, 训练信号)                      # 想合成更
 <label>选中 <b id="f-protein-sel-n"></b><input type="range" id="f-protein-sl" min="0" max="250" step="1" value="134"><b id="f-protein-sl-v"></b></label>
 </div>
 <p class="ro" id="f-protein-ro"></p>
-<figcaption>九根柱子是九种必需氨基酸各自完成了自己那份的百分之几（每种先除以 WHO 成人参照份额，柱子下面的小字就是份额 mg/g），默认是绿色蔬菜奶昔不加きな粉的达标率。紫色实线是可用线，取最短那根和 100% 里较低的一个：某一种只到 80%，整份就大致按八成用；全部过了 100%，就没有谁卡住别人。柱子超过可用线的部分画成淡色斜线，是会被分解当能量的那部分。拖动柱子顶端（或点选后用滑块）改达标率；按"只加赖氨酸"看单独加高一根什么时候有用、什么时候没用。富余比例按毫克加权估算，示意，数值不对应个人情况。</figcaption>
+<figcaption>九根柱子是九种必需氨基酸各自的满足率（每种除以世界卫生组织成人参照需要量，柱子下方小字为参照值 mg/g），默认是不加黄豆粉的绿色蔬菜奶昔。紫色实线是可用线，取最低满足率与 100% 中较低者：限制性氨基酸只到 80%，整份蛋白大致只有八成可用于合成；九种都超过 100% 时不存在限制性氨基酸。超过可用线的部分画成淡色斜线，即脱氨基后碳骨架氧化供能的部分。拖动柱顶（或点选后用滑块）改满足率；按"只加赖氨酸"看单独补充一种何时有效、何时无效。富余比例按毫克加权估算，示意，数值不对应个人情况。</figcaption>
 <script>
 {
   const F = document.querySelector('.f-protein');
@@ -212,7 +215,7 @@ protein   = synthesize(usable, 训练信号)                      # 想合成更
   const PROT = 27;                                                    // 这杯约 27 g 蛋白质
   const LYS = 3;
   let r = SMOOTHIE.slice(), sel = LYS, preset = 'milk', msg = '';
-  function assemble(r) {                                              // 按配方装配
+  function assemble(r) {                                              // 按限制性氨基酸计
     let k = 0; for (let i = 1; i < 9; i++) if (r[i] < r[k]) k = i;
     const line = Math.min(r[k], 100);                                 // 可用线：最短那根和 100% 取低
     let tot = 0, used = 0;
@@ -264,7 +267,7 @@ protein   = synthesize(usable, 训练信号)                      # 想合成更
     // 顶部图例
     s += tag(60, 54, '可用线 ' + a.line + '%');
     s += '<rect x="' + (172) + '" y="44" width="12" height="12" style="fill:url(#f-protein-hatch);stroke:var(--faint);stroke-dasharray:3 2"/>';
-    s += '<text class="zh" x="190" y="54">超过可用线 → 分解当能量</text>';
+    s += '<text class="zh" x="190" y="54">超过可用线 → 脱氨基、碳骨架氧化供能</text>';
     s += '<line x1="356" y1="50" x2="376" y2="50" style="stroke:var(--mute);stroke-dasharray:5 4"/><text class="zh" x="382" y="54">够用线 100%</text>';
     // 公式
     s += '<text class="sym" x="' + X0 + '" y="' + (PB + 78) + '">usable = 27 g × min(最短, 100%)</text>';
@@ -274,11 +277,11 @@ protein   = synthesize(usable, 训练信号)                      # 想合成更
   function readout(a) {
     const lim = a.line < 100
       ? '整份蛋白质大致只能按' + (a.line % 10 === 0 ? ['零', '一', '二', '三', '四', '五', '六', '七', '八', '九'][a.line / 10] + '成' : ' ' + a.line + '%') + '有效利用'
-      : '全部过了 100%，没有谁卡住别人';
+      : '九种均超过 100%，不存在限制性氨基酸';
     $('ro').innerHTML = '最短：' + NAME[a.k] + ' ' + r[a.k] + '% · 可用线 ' + a.line + '% · ' + lim +
-      '<span>按配方能用：27 g × ' + a.line + '% ≈ ' + a.usable.toFixed(1) + ' g；超过可用线、被分解当能量的约占九种必需氨基酸的 ' + Math.round(a.excess * 100) + '%（按毫克加权，示意）</span>' +
+      '<span>可用于蛋白质合成：27 g × ' + a.line + '% ≈ ' + a.usable.toFixed(1) + ' g；超过可用线、脱氨基氧化供能的约占九种必需氨基酸的 ' + Math.round(a.excess * 100) + '%（按毫克加权，示意）</span>' +
       (msg ? '<span>' + msg + '</span>' : '') +
-      '<span>配比达标不等于总量够：这杯约 27 g，一天约需 65–85 g，其余 40–55 g 靠别的餐</span>';
+      '<span>氨基酸组成达标不等于总量充足：这一份约 27 g，每日约需 65–85 g，其余 40–55 g 来自其他餐次</span>';
   }
   function ui() {
     $('milk').classList.toggle('on', preset === 'milk');
@@ -290,14 +293,14 @@ protein   = synthesize(usable, 训练信号)                      # 想合成更
 
   /* ---------- 操作 ---------- */
   $('milk').onclick = () => { r = SMOOTHIE.slice(); preset = 'milk'; sel = LYS; msg = ''; refresh(); };
-  $('low').onclick = () => { r = SMOOTHIE.slice(); r[LYS] = 80; preset = 'low'; sel = LYS; msg = '假设赖氨酸只到 80%：它成了最短那根，其余八种再多也只能按八成装配'; refresh(); };
+  $('low').onclick = () => { r = SMOOTHIE.slice(); r[LYS] = 80; preset = 'low'; sel = LYS; msg = '假设赖氨酸满足率只有 80%：它成为限制性氨基酸，其余八种再高，可用于合成的也只有八成'; refresh(); };
   $('lys').onclick = () => {
     const before = assemble(r).usable;
     r[LYS] = Math.min(250, r[LYS] + 20); sel = LYS; preset = '';
     const after = assemble(r).usable;
     msg = after > before + 1e-9
-      ? '只加赖氨酸：可用量从 ' + before.toFixed(1) + ' g 升到 ' + after.toFixed(1) + ' g（它原来低于 100%，单独补它有用）'
-      : '只加赖氨酸：可用量还是 ' + after.toFixed(1) + ' g，没变（全部已过 100%，多出来的会被分解当能量）';
+      ? '只加赖氨酸：可用量从 ' + before.toFixed(1) + ' g 升到 ' + after.toFixed(1) + ' g（它原本是限制性氨基酸，单独补充有效）'
+      : '只加赖氨酸：可用量还是 ' + after.toFixed(1) + ' g，没变（九种均已超过 100%，多余部分脱氨基后氧化供能）';
     refresh();
   };
   $('sl').oninput = e => { r[sel] = +e.target.value; preset = ''; msg = ''; refresh(); };
@@ -323,18 +326,18 @@ protein   = synthesize(usable, 训练信号)                      # 想合成更
 }
 </script>
 </figure>
-<p class="rel">连着：<a href="org.html#poil">油体与蛋白体</a>（豆类蛋白）、<a href="org.html#hribo">核糖体</a>（按配方装配）、<a href="mol.html#htrp">色氨酸</a>（其中一种）、<a href="mol.html#htyr">酪氨酸</a>（其中一种）、<a href="mol.html#hacoa">乙酰CoA</a>（碳骨架互转）</p></section>
-<section class="nd" id="bfa"><h2>脂肪酸</h2><div class="fm">如油酸 C18H34O2</div><p class="core">油的主体（式子是油酸，橄榄油以它为主）。在线粒体里每轮切下一个两碳的乙酰CoA。</p>
-<p>膳食脂肪包括饱和脂肪酸、单不饱和脂肪酸和多不饱和脂肪酸。人体可以合成部分脂肪酸；必需脂肪酸要从饮食获得，饱和脂肪酸不是必需营养素。脂质参与细胞膜结构、能量储存和信号分子代谢；同一餐的脂肪帮助脂溶性维生素和部分类胡萝卜素吸收，这一点不需要由饱和脂肪来提供。长链脂肪酸在线粒体里每轮切下一个乙酰CoA。</p>
-<p>按碳链里碳碳双键的数量分：饱和脂肪酸没有双键，单不饱和恰有 1 个，多不饱和有 2 个或更多。单不饱和与多不饱和是不饱和脂肪酸下面并列的两类，不是包含关系。</p>
+<p class="rel">连着：<a href="org.html#poil">油体与蛋白体</a>（储藏蛋白水解）、<a href="org.html#hribo">核糖体</a>（按 mRNA 翻译）、<a href="mol.html#htrp">色氨酸</a>（必需氨基酸之一）、<a href="mol.html#htyr">酪氨酸</a>（酪氨酸来源）、<a href="mol.html#hacoa">乙酰CoA</a>（碳骨架分解代谢）</p></section>
+<section class="nd" id="bfa"><h2>脂肪酸</h2><div class="fm">如油酸 C18H34O2</div><p class="core">甘油三酯的组成单元（结构式为油酸，橄榄油脂质中以它为主）。在线粒体中经 β-氧化，每轮切下一个乙酰CoA。</p>
+<p>膳食脂质中的脂肪酸包括饱和脂肪酸、单不饱和脂肪酸与多不饱和脂肪酸。人体可合成部分脂肪酸；必需脂肪酸须由膳食获得，饱和脂肪酸不是必需营养素。脂质参与构成细胞膜、能量储存与信号分子代谢；同餐膳食脂质经胆汁酸乳化形成混合胶束，促进脂溶性维生素与部分类胡萝卜素的吸收，这一作用不需要由饱和脂肪酸提供。长链脂肪酸在线粒体基质中经 β 氧化，每轮循环生成一分子乙酰CoA。</p>
+<p>按碳链中碳碳双键的数目分类：饱和脂肪酸无双键，单不饱和脂肪酸恰有 1 个，多不饱和脂肪酸有 2 个或以上。单不饱和与多不饱和是不饱和脂肪酸下并列的两类，不是包含关系。</p>
 <pre class="txt"><code>饱和     : 双键 0
 单不饱和 : 双键 1   油酸（橄榄油的主要脂肪酸）
-多不饱和 : 双键 ≥2  亚油酸 2 个（omega-6 必需脂肪酸）、α-亚麻酸 3 个（植物性 omega-3 必需脂肪酸）</code></pre>
-<p>常见油品的近似脂肪酸组成（每 100 g 油）：</p>
+多不饱和 : 双键 ≥2  亚油酸 2 个（omega-6 必需脂肪酸）、α-亚麻酸 3 个（植物来源 omega-3 必需脂肪酸）</code></pre>
+<p>常见植物油的近似脂肪酸组成（每 100 g 油脂）：</p>
 <div class="tw"><table>
 <thead>
 <tr class="header">
-<th>油品</th>
+<th>油脂</th>
 <th>单不饱和</th>
 <th>多不饱和</th>
 <th>饱和</th>
@@ -358,22 +361,22 @@ protein   = synthesize(usable, 训练信号)                      # 想合成更
 </tr>
 </tbody>
 </table></div>
-<p>这些近似值会因品种、产地和加工方式而变。按总不饱和脂肪酸比，橄榄油略高；按多不饱和脂肪酸比，大豆油明显更高。所以不饱和脂肪酸越多不必然越健康，更有依据的做法是用不饱和脂肪来源替代饱和脂肪来源，并结合总摄入量和整体饮食看；化学上的抗氧化机制也推不出某种油能保护血管。双键越多的油越容易氧化，油加热到冒烟、反复使用就会生成醛类和氧化油脂，这正是高温干热烹调的问题所在。在不产生油烟的规则下，油都是出锅后生淋或拌，比如鱼罐头出锅淋柠檬汁和生橄榄油。</p>
-<p>橄榄油主要由甘油三酯构成，脂肪酸以油酸为主。初榨橄榄油用机械等物理方式取得、未经精炼，通常保留较多天然多酚；精炼后风味较淡，部分多酚减少。市面上常见的橄榄油通常是精炼橄榄油和适合食用的初榨橄榄油调配的。橄榄多酚有抗氧化作用，较明确的健康声称是：在符合特定含量条件时，有助于保护血脂免受氧化应激（欧盟健康声称登记）。</p>
-<p>奶油是从全脂牛奶中分离出来的脂肪层，市面上的淡奶油脂肪含量通常在 35% 左右，含较多水分，打发后变得蓬松。黄油是把奶油进一步剧烈搅打、分离掉大部分水分后得到的固态油脂，脂肪通常约 80% 以上，其余主要是水，并不是纯油脂。冰激凌是把含奶油的混合料快速搅拌引入空气再低温冷冻，配料里除了奶油还有其他乳成分、糖等，具体以产品标签为准。</p>
-<p>按碳链长度还有一种分法。短链脂肪酸通常指乙酸、丙酸、丁酸，一部分由肠道菌发酵可利用的膳食纤维和抗性淀粉产生，丁酸是结肠细胞的重要能量来源，也参与局部信号和代谢，效果受饮食、菌群和个人差异影响。长链脂肪酸来自膳食脂肪，参与膜脂组成、能量储存和信号分子合成；不同脂肪酸的作用不同，不能把所有 omega-3 概括成同等的抗炎或抑制血小板效果，也不应只凭链长推断临床效果。</p>
-<p class="rel">连着：<a href="mol.html#hacoa">乙酰CoA</a>（β 氧化切成）、<a href="org.html#poil">油体与蛋白体</a>（植物油）</p></section>
-<section class="nd" id="bvc"><h2>维生素C</h2><div class="fm">C₆H₈O₆</div><p class="core">液泡和细胞质里的水溶性维生素，怕热、易进水。人体靠会饱和的转运蛋白吸收，剂量越大吸收率越低，超量部分有一部分变成草酸。</p>
-<p>任何物质的摄入都有一条效益曲线：有效区间里，它满足酶促反应的辅因子需求；越过系统的处理能力（代谢负载）就进入毒性区间，代谢产物的浓度越过物理化学平衡的阈值，发生不可逆的相变。维生素C是这条曲线的算例：剂量越大吸收率越低，多吃的部分越来越不划算，而吸收进去又超量的那部分，有一部分会变成草酸，草酸和钙在尿里过饱和就析出结石。所以要估测每日摄入，看有没有过载。</p>
-<pre class="txt"><code>absorbed  = dose × 吸收率(dose)          # 小肠的钠依赖性维生素C转运体（SVCT1）主动吸收，会饱和
+<p>上述近似值随品种、产地与加工方式而变。按总不饱和脂肪酸比较，橄榄油略高；按多不饱和脂肪酸比较，大豆油明显更高。因此不饱和脂肪酸比例越高并不必然越有利健康，证据更充分的做法是以不饱和脂肪酸来源替代饱和脂肪酸来源，并结合总摄入量与整体膳食评估；化学上的抗氧化机制也不能推出某种油脂具有血管保护作用。双键数越多的脂肪酸越易发生脂质氧化；油脂加热至发烟点、反复使用时生成醛类与脂质氧化产物，这正是高温干热烹调的问题所在。在不产生油烟的规则下，油脂只在加热结束后以未加热状态加入，例如鱼罐头加热后再加柠檬汁与未加热的橄榄油。</p>
+<p>橄榄油主要由甘油三酯构成，脂肪酸以油酸为主。初榨橄榄油以机械等物理方式制取、未经精炼，通常保留较多天然多酚；精炼后风味变淡，部分多酚减少。市售常见橄榄油通常是精炼橄榄油与可食用初榨橄榄油的调配产品。橄榄多酚具有抗氧化作用，较明确的健康声称是：在符合特定含量条件时，有助于保护血脂免受氧化应激（欧盟健康声称登记）。</p>
+<p>奶油（稀奶油）是从全脂乳中分离出的乳脂富集相，市售淡奶油脂肪含量通常约 35%，含较多水相，搅打后引入气泡形成泡沫结构。黄油是将稀奶油进一步剧烈搅打、分离出大部分水相后得到的固态乳脂，脂肪通常约 80% 以上，其余主要为水，并非纯脂质。冰淇淋是将含稀奶油的混合料在快速搅拌中引入空气后低温冷冻，配料除稀奶油外还有其他乳成分与糖等，具体以产品标签为准。</p>
+<p>按碳链长度另有一种分类。短链脂肪酸通常指乙酸、丙酸、丁酸，部分由结肠菌群发酵可发酵膳食纤维与抗性淀粉产生，丁酸是结肠上皮细胞的重要能量底物，也参与局部信号与代谢，效应受膳食、菌群与个体差异影响。长链脂肪酸来自膳食甘油三酯，参与膜脂组成、能量储存与信号分子合成；不同脂肪酸作用不同，不能将所有 omega-3 概括为同等的抗炎或抑制血小板效应，也不应仅凭链长推断临床效应。</p>
+<p class="rel">连着：<a href="mol.html#hacoa">乙酰CoA</a>（β-氧化）、<a href="org.html#poil">油体与蛋白体</a>（甘油三酯水解）</p></section>
+<section class="nd" id="bvc"><h2>维生素C</h2><div class="fm">C₆H₈O₆</div><p class="core">存在于液泡与细胞质中的水溶性维生素，热不稳定，湿热加工时溶出至水相。人体经可饱和的钠依赖转运体吸收，剂量越大吸收率越低，过量部分有一部分代谢为草酸。</p>
+<p>任何物质的摄入都有一条剂量–效应曲线：有效区间内，它满足酶促反应的辅因子需求；超过机体代谢处理能力（代谢负荷）即进入毒性区间，代谢产物浓度越过物理化学平衡阈值，发生不可逆的相变。维生素C是这条曲线的算例：剂量越大吸收率越低，边际吸收递减；吸收后超量的部分有一部分代谢为草酸，草酸与钙在尿中过饱和即析出结石。因此需要估算每日摄入量，判断是否超过代谢负荷。</p>
+<pre class="txt"><code>absorbed  = dose × 吸收率(dose)          # 小肠钠依赖性维生素C转运体 1 主动转运，可饱和
             dose &lt; 200 mg    -&gt; 吸收率 90% 以上
-            dose &gt; 1000 mg   -&gt; 转运体饱和，降到 50% 以下
-            dose 数克以上     -&gt; 可降到 20% 以下
-gut_left  = dose − absorbed              # 留在肠道 -&gt; 改变渗透压 -&gt; 进入大肠
-renal     = absorbed 中超过肾阈值的部分   # 必须经肾排泄
+            dose &gt; 1000 mg   -&gt; 转运体饱和，降至 50% 以下
+            dose 数克以上     -&gt; 可降至 20% 以下
+gut_left  = dose − absorbed              # 未吸收部分留于肠腔 -&gt; 提高肠腔渗透压 -&gt; 进入结肠
+renal     = absorbed 中超过肾阈值的部分   # 经肾排泄
 oxalate   = 维生素C -&gt; 脱氢抗坏血酸 -&gt; … -&gt; 草酸     # 内源性代谢
 stone     = 尿草酸 + 钙 -&gt; 过饱和 -&gt; 草酸钙晶体析出   # 不可逆的相变</code></pre>
-<p>吸收靠小肠的钠依赖性维生素C转运体 SVCT1，它会饱和：一次剂量低于 200 mg 时吸收率 90% 以上，超过 1000 mg 时降到 50% 以下，数克以上的超大剂量可降到 20% 以下（这三个数出处待查）。美国国立卫生研究院膳食补充剂办公室给的数更保守：中等摄入每天 30–180 mg 时吸收约 70%–90%，每天超过 1 g 时降到 50% 以下，曲线形状一样。把吸收率乘回剂量看得更清楚：100 mg 吸收约 90 mg；1000 mg 吸收约 500 mg，多吃的 900 mg 只多换来约 400 mg；再往上吃到几克，吸收量几乎不再涨，多出来的基本留在肠道里，改变渗透压后进入大肠。曲线的意思不只是多吃有害，而是每多吃一份换回来的越来越少，代价（肠道渗透压、肾的排泄、草酸）却在往上走。</p>
+<p>吸收依赖小肠钠依赖性维生素C转运体 1，该转运可饱和：单次剂量低于 200 mg 时吸收率 90% 以上，超过 1000 mg 时降至 50% 以下，数克以上的超大剂量可降至 20% 以下（这三个数出处待查）。美国国立卫生研究院膳食补充剂办公室的数据更保守：每日摄入 30–180 mg 时吸收约 70%–90%，每日超过 1 g 时降至 50% 以下，曲线形状一致。换算为吸收量：100 mg 吸收约 90 mg；1000 mg 吸收约 500 mg，剂量增加 900 mg 仅多吸收约 400 mg；剂量增至数克，吸收量几乎不再增加，未吸收部分留于肠腔，提高渗透压后进入结肠。曲线的含义不仅是过量有害，而是边际吸收递减，而代价（肠腔渗透负荷、肾排泄负荷、草酸生成）持续上升。</p>
 
 <figure class="f-curve box"><span class="tag">图 · 剂量与吸收</span>
 <style>
@@ -414,7 +417,7 @@ stone     = 尿草酸 + 钙 -&gt; 过饱和 -&gt; 草酸钙晶体析出   # 不�
 <button id="f-curve-p5000">5000 mg</button>
 </div>
 <p class="ro" id="f-curve-ro"></p>
-<figcaption>横轴是维生素C一次的剂量（对数刻度，10 到 5000 mg）。紫色曲线是吸收率，左轴，按三个锚点平滑连起来：200 mg 以下 90% 以上，1000 mg 以上转运体饱和、50% 以下，数克以上 20% 以下（这几个数出处待查）。青色曲线是吸收量 = 剂量 × 吸收率，右轴：越往右，多吃的部分换回来的越少。右边的条是这一剂的去向，实心是吸收的，斜线是留在肠道、进入大肠的。红色虚线是"长期每天超过 2000 mg，尿草酸显著升高"，背景按它分成有效区间和毒性区间两段。拖动剂量（滑块，或在图上左右拖）看读数；曲线是示意，数值不对应个人情况。</figcaption>
+<figcaption>横轴是维生素C单次剂量（对数刻度，10 到 5000 mg）。紫色曲线是吸收率（左轴），按三个锚点平滑连接：200 mg 以下 90% 以上，1000 mg 以上转运体饱和、低于 50%，数克以上低于 20%（这几个数出处待查）。青色曲线是吸收量 = 剂量 × 吸收率（右轴）：剂量越高，边际吸收量越小。右侧条形是这一剂的去向，实心为吸收部分，斜线为留在肠腔、进入结肠的部分。红色虚线是"长期每日超过 2000 mg，尿草酸显著升高"，背景据此分为有效区间与毒性区间。拖动剂量（滑块或在图上左右拖）看读数；曲线是示意，数值不对应个人情况。</figcaption>
 <script>
 {
   const F = document.querySelector('.f-curve');
@@ -530,13 +533,13 @@ stone     = 尿草酸 + 钙 -&gt; 过饱和 -&gt; 草酸钙晶体析出   # 不�
   function readout(f, a) {
     const d = dose, marg = absorbed(Math.min(d + 100, 5100)) - a;
     let zone;
-    if (d < 200) zone = '剂量 <200 mg：吸收率 90% 以上，几乎全收';
-    else if (d < 1000) zone = '200–1000 mg：转运体开始吃紧，吸收率往下走';
-    else zone = '>1000 mg：钠依赖性维生素C转运体（SVCT1）饱和，吸收率降到 50% 以下' + (d >= 2900 ? '；数克以上可降到 20% 以下' : '');
+    if (d < 200) zone = '剂量 <200 mg：吸收率 90% 以上，接近完全吸收';
+    else if (d < 1000) zone = '200–1000 mg：转运体趋于饱和，吸收率下降';
+    else zone = '>1000 mg：钠依赖性维生素C转运体1饱和，吸收率降到 50% 以下' + (d >= 2900 ? '；数克以上可降到 20% 以下' : '');
     $('ro').innerHTML = '剂量 ' + Math.round(d) + ' mg · 吸收率 ' + (f * 100).toFixed(0) + '% · 吸收 ' + Math.round(a) + ' mg · 留在肠道 ' + Math.round(d - a) + ' mg' +
-      '<span>此处每多吃 100 mg，只多吸收约 ' + Math.max(0, marg).toFixed(0) + ' mg</span>' +
+      '<span>此处剂量每增加 100 mg，吸收量只增加约 ' + Math.max(0, marg).toFixed(0) + ' mg</span>' +
       '<span>' + zone + '</span>' +
-      '<span>' + (d >= 2000 ? '毒性区间：长期每天超过 2000 mg，尿液草酸浓度会显著升高（出处待查）' : '有效区间：满足酶促反应的辅因子需求；没吸收的留在肠道改变渗透压，超过肾阈值的经肾排泄') + '</span>';
+      '<span>' + (d >= 2000 ? '毒性区间：长期每天超过 2000 mg，尿液草酸浓度会显著升高（出处待查）' : '有效区间：满足酶促反应的辅因子需求；未吸收部分留在肠腔、升高渗透压，超过肾阈值的经肾排泄') + '</span>';
   }
   function ui() {
     $('d').value = d2sl(dose); $('d-v').textContent = Math.round(dose) + ' mg';
@@ -580,77 +583,76 @@ stone     = 尿草酸 + 钙 -&gt; 过饱和 -&gt; 草酸钙晶体析出   # 不�
 </script>
 </figure>
 
-<p>维生素C是水溶性的，多余的部分通常认为会随尿排出，但它并不完全以原形排出：吸收进血、超过肾阈值的部分要经肾排泄，同时一部分经脱氢抗坏血酸等一系列反应降解，最终产生草酸。摄入过量会提高血液和尿液中草酸根的浓度，而肾结石本质上就是尿液里溶质的过饱和沉淀。长期每天超过 2000 mg 的超大剂量，尿草酸会显著升高（出处待查）。2000 mg 也是美国给成人定的维生素C可耐受最高摄入量，这个上限主要依据渗透性腹泻这类肠道反应；观察性研究里补充剂和结石的关系并非对所有性别和人群都相同，个人结石史等因素也要算进去。</p>
-<p>水果里有大量膳食纤维和果胶，吃猕猴桃或刺梨时，维生素C包裹在纤维里，进入肠道后吸收缓慢；高浓度补充剂如泡腾片会让血液维生素C瞬间冲到峰值，迫使肾脏在短时间内高压排泄。同样的量分散吃，比一次冲到峰值，肾的压力小。常见的说法是天然食物里的生物类黄酮能提高维生素C利用率，从而减少尿里等着变草酸的量，但实际上人体研究大多发现食物来源和合成维生素C的生物利用度相近，类黄酮提高利用率的证据不足（待查）；而且这条推理方向反了，变成草酸的是吸收进体内的那部分，吸收得多不会让草酸变少。</p>
-<p class="rel">连着：<a href="org.html#pvac">液泡</a>（细胞液里）、<a href="org.html#htr">转运蛋白</a>（会饱和）、<a href="mol.html#hcox">草酸钙</a>（超量变草酸）、<a href="mol.html#hcol">胶原</a>（羟化的辅因子）、<a href="mol.html#bfe">铁</a>（帮铁吸收）、<a href="org.html#bsoak">焯水与浸泡</a>（也流进水）、<a href="cell.html#bheat">加热与水</a>（流失进汤）</p></section>
-<section class="nd" id="bfe"><h2>铁</h2><div class="fm">Fe²⁺ / Fe³⁺</div><p class="core">没有生物能造铁，只能采。植物里是非血红素铁，容易被植酸、草酸夹住；肉里的血红素铁吸收得好。维C 帮非血红素铁吸收。</p>
-<p>膳食铁有两种形态。血红素铁主要在肉类和动物内脏里，以血红素结合的形式存在，走自己的吸收途径；非血红素铁在植物性食物里，动物性食物里也有，吸收前通常要在肠腔里还原、再由肠上皮细胞摄取，吸收率很受同餐搭配影响。吸收以后两种铁进同一个铁代谢池，用于血红蛋白、肌红蛋白和其他含铁蛋白质；进池以前，两者的生物利用度不同。</p>
-<p>两种铁共用一个总闸门：肝脏分泌的铁调素。铁充足或有炎症时铁调素升高，抑制膜铁转运蛋白把铁从肠细胞送进血；缺铁时铁调素降低。血红素铁同样受这个闸门和铁状态的调节，并没有完全绕过。</p>
-<p>非血红素铁最可调。往下拉的是植酸（全谷物、豆类、坚果）和茶、咖啡、可可里的多酚；往上推的是维生素C，这是维生素C有效区间里的一项具体用途。草酸的影响见草酸。所以搭配上：豆类、谷物或深绿色蔬菜同餐配甜椒、柑橘、猕猴桃或西兰花，冷冻西兰花也可以；茶、咖啡、高可可巧克力和富含非血红素铁的那一餐错开，尤其在需要提高铁吸收的时候。牛奶和钙对单餐铁吸收可能有影响，但长期饮食里的意义不确定，不必一概避开。蓝莓的维生素C含量低，不算在提高铁吸收的搭配里。</p>
-<p>红肉这一侧：较高的红肉摄入和结直肠癌风险升高有关，加工肉和红肉的证据强度不同，血红素铁是被提出的机制之一。机制有两条：血红素可能促进肠道里亚硝基化合物的形成；血红素促进氧化，可能增加丙二醛、4-羟基壬烯醛这类脂质过氧化产物，细胞和动物研究提示它们会影响肠上皮。这些是观察性关联加机制假说，不是确定的人体因果（出处待查）。有缺铁、贫血、铁过载风险或正在补铁时，依据化验结果并咨询医疗专业人员，不要只凭饮食机制自行补铁或停用处方补充剂。</p>
-<p class="rel">连着：<a href="mol.html#bvc">维生素C</a>（帮铁吸收）、<a href="mol.html#hheme">血红素</a>（两种形态）、<a href="mol.html#pphy">植酸</a>（夹住铁）、<a href="mol.html#poxa">草酸</a>（夹住铁）、<a href="tis.html#pvasc">维管束</a>（菠菜根系采铁）、<a href="org.html#hmito">线粒体</a>（铁硫簇传电子）、<a href="org.html#hnuc">细胞核</a>（造 DNA 原料）</p></section>
-<section class="nd" id="bk2"><h2>维生素K2</h2><div class="fm">C₄₆H₆₄O₂</div><p class="core">纳豆菌发酵时合成（式子是 MK-7），大豆本身几乎没有。作为辅因子羧化骨钙素，帮钙沉到骨里。</p>
-<p>纯大豆里几乎没有维生素K，纳豆芽孢杆菌在发酵中合成了长链的 K2，主要是 MK-7。它作为辅因子羧化骨钙素和基质 Gla 蛋白，前者帮助钙沉积到骨骼，后者抑制血管钙化。它是骨钙代谢的重要一环，但不是唯一的开关，维生素D、钙和力学负荷同样关键；补 K2 不能简单说成把血钙导入骨骼、必然防止血管钙化。纳豆激酶和 K2 是两种不同成分，证据不能互相替代。服用华法林等抗凝药的人要保持维生素K摄入稳定，不自行大幅改变纳豆摄入，用药时向医护人员确认。</p>
-<p class="rel">连着：<a href="cell.html#bfer">发酵</a>（纳豆菌合成）、<a href="tis.html#hbone">骨</a>（羧化骨钙素）</p></section>
-<section class="nd" id="bacr"><h2>丙烯酰胺</h2><div class="fm">C₃H₅NO</div><p class="core">淀粉类食物里的天冬酰胺遇上还原糖，在约 120°C 以上干热时生成，焦黄越深越多。</p>
-<p>丙烯酰胺是糖-氨基酸褐变（美拉德反应）的副产物：天冬酰胺这种氨基酸和还原糖在干热的表面上反应，所以焦黄越深越多。两种褐变要分清。中餐的炒糖色是焦糖化，只有糖本身受热分解、聚合变色；糖-氨基酸褐变需要还原糖和氨基酸（蛋白质）一起参与，典型例子是煎肉、烤面包表皮、酱油的颜色和香气。常见的说法是糖醋、红烧菜加大量蔗糖是为了美拉德反应，但实际上红烧菜里两种反应往往同时发生：糖色来自焦糖化，肉表面的褐变和香味来自糖-氨基酸褐变。</p>
-<p>两种褐变都要表面先变干、温度越过沸点，有水在场时很难发生，这就是炖菜颜色浅、烤和煎颜色深的原因，也是用蒸、焖、炖代替高温干热就能少产生丙烯酰胺的道理。</p>
-<p class="rel">连着：<a href="tis.html#bdry">高温干热</a>（淀粉加天冬酰胺）、<a href="sys.html#hdig">消化吸收</a>（吃进去）</p></section>
-<section class="nd" id="bbap"><h2>苯并[a]芘</h2><div class="fm">C₂₀H₁₂</div><p class="core">脂肪滴到明火或高温面上燃烧生成的多环芳烃，附在食物表面，也随油烟被吸进去。</p>
-<p>苯并[a]芘有两条入口：吃进去和吸进去。油烟的特殊之处在第二条：就算不吃那盘菜，站在灶边就已经吸入醛类、多环芳烃和细颗粒物。所以规则是不产生油烟，也不把食物烤焦。</p>
-<p class="rel">连着：<a href="tis.html#bdry">高温干热</a>（脂肪燃烧）、<a href="sys.html#hdig">消化吸收</a>（吃进去，也吸进去）</p></section>
-<div class="colh">人体</div>
-<section class="nd" id="hatp"><h2>ATP</h2><div class="fm">C₁₀H₁₆N₅O₁₃P₃</div><p class="core">细胞里的能量货币。肌肉收缩时 ATP 的作用是让肌球蛋白头&quot;松手&quot;，用力的那一下靠的是上一轮水解预存的能量。</p>
-<p>糖、脂肪和部分氨基酸经乙酰CoA 进入三羧酸循环和呼吸链，最终产出的就是 ATP。剧烈运动开始时，先由磷酸肌酸、再由糖酵解（见乳酸）在短时间内补充 ATP。</p>
-<p class="rel">连着：<a href="org.html#hmito">线粒体</a>（产出）、<a href="org.html#hsarc">肌节</a>（松手靠它）、<a href="sys.html#hene">供能三通道</a>（三条都为它）</p></section>
-<section class="nd" id="hacoa"><h2>乙酰CoA</h2><div class="fm">C₂₃H₃₈N₇O₁₇P₃S</div><p class="core">糖、脂肪、部分氨基酸最后都被切成两碳的乙酰基，挂在辅酶A 上送进三羧酸循环。</p>
-<p>碳骨架不是随便互换的，记三句。偶数碳脂肪酸在人体里通常不能净生成葡萄糖，因为它们只切出乙酰CoA；甘油和奇数碳脂肪酸（经丙酰CoA）可以给糖异生提供碳。氨基酸脱氨后的碳骨架可以进糖异生、酮体生成或别的途径，看是哪种氨基酸、身体处在什么状态，多余氨基酸被分解当能量走的就是这条路。丙二酰CoA 这类信号调节脂肪酸进线粒体，进食、运动和能量状态会让燃料比例动态变化，但没有碳水一多、脂肪燃烧就在分子层面被锁死那么绝对。</p>
-<p class="rel">连着：<a href="mol.html#bglu">葡萄糖</a>（糖酵解后汇入）、<a href="mol.html#bfa">脂肪酸</a>（β 氧化切成）、<a href="mol.html#baa">氨基酸</a>（碳骨架互转）、<a href="org.html#hmito">线粒体</a>（三羧酸循环）</p></section>
-<section class="nd" id="hpcr"><h2>磷酸肌酸</h2><div class="fm">C₄H₁₀N₃O₅P</div><p class="core">肌肉里的速效电池，把磷酸交给 ADP，约撑 10 秒。</p>
-<p>它是高强度运动最初约 10 秒的供能方式，用完以后接上糖酵解（见乳酸）。</p>
-<p class="rel">连着：<a href="sys.html#hene">供能三通道</a>（约 10 秒）</p></section>
-<section class="nd" id="hlac"><h2>乳酸</h2><div class="fm">C₃H₆O₃</div><p class="core">无氧糖酵解的产物，这条通道约撑 1–2 分钟。</p>
-<p>糖酵解在细胞质里进行，丙酮酸进线粒体再氧化；脂肪酸和部分氨基酸也从不同入口汇进这条线。高强度活动时糖酵解很快，乳酸就在糖酵解通量高的时候形成。常见的说法是乳酸是缺氧产生的废物，但实际上它可以被别的组织拿去用或再转化。</p>
-<p class="rel">连着：<a href="mol.html#bglu">葡萄糖</a>（无氧时）、<a href="sys.html#hene">供能三通道</a>（1–2 分钟）</p></section>
-<section class="nd" id="hfol"><h2>叶酸</h2><div class="fm">C₁₉H₁₉N₇O₆</div><p class="core">名字来自&quot;叶&quot;，绿叶菜里多。给 DNA 复制提供一碳单位，缺了分裂最快的细胞先出问题。</p>
-<p>叶酸和 B12 参与一碳代谢和同型半胱氨酸代谢，缺乏时补上能改善相关生化指标，但营养充足的人额外补，不等于临床疾病风险一定降低。它们在细胞分裂中的位置见细胞核。</p>
-<p class="rel">连着：<a href="sys.html#pleaf">绿叶菜</a>（叶里多）、<a href="org.html#hnuc">细胞核</a>（一碳单位）</p></section>
-<section class="nd" id="hheme"><h2>血红素</h2><div class="fm">C₃₄H₃₂FeN₄O₄</div><p class="core">卟啉环中心抓一个铁，红细胞靠它运氧。和叶绿素是同一种环，中心一个是铁一个是镁。</p>
-<p>肉里的血红素铁就是以这种形式吸收的，吸收得比植物里的非血红素铁好（见铁）。</p>
-<p class="rel">连着：<a href="mol.html#bfe">铁</a>（两种形态）、<a href="mol.html#pchl">叶绿素 a</a>（同一种环）、<a href="cell.html#hrbc">红细胞</a>（运氧）</p></section>
-<section class="nd" id="hcol"><h2>胶原</h2><div class="fm">(甘-脯-羟脯)n</div><p class="core">骨、皮肤、肌腱里的主要结构蛋白，三肽&quot;甘氨酸-脯氨酸-羟脯氨酸&quot;一再重复，给骨韧性。把脯氨酸羟化那一步要维C 当辅因子。</p>
-<p>缺维生素C时，脯氨酸羟化这一步做不成，胶原合成受阻，伤口不愈合、血管变脆，就是坏血病（见维生素C、尿酸）。</p>
-<p class="rel">连着：<a href="mol.html#bvc">维生素C</a>（羟化的辅因子）、<a href="tis.html#hbone">骨</a>（韧）</p></section>
-<section class="nd" id="hhap"><h2>羟基磷灰石</h2><div class="fm">Ca₁₀(PO₄)₆(OH)₂</div><p class="core">骨和牙釉质里的矿物晶体，给硬度。骨像钢筋混凝土：胶原是钢筋，它是混凝土。</p>
-<p>它的钙和磷来自饮食；钙能不能沉到骨里，还要看维生素D、维生素K2和力学负荷（见维生素K2）。</p>
-<p class="rel">连着：<a href="tis.html#hbone">骨</a>（硬）、<a href="tis.html#htee">牙与牙菌斑</a>（釉质）</p></section>
-<section class="nd" id="hcox"><h2>草酸钙</h2><div class="fm">CaC₂O₄</div><p class="core">草酸和钙在尿里过饱和时析出的晶体，最常见的结石成分，是一种不可逆的相变。</p>
-<p>草酸钙是肾结石里最常见的类型：尿液中的草酸和钙结合，浓度达到过饱和就析出晶体，逐渐累积成石。草酸有两个来源，一是维生素C在体内的代谢转化（见维生素C），二是饮食中直接摄入的高草酸食物，如菠菜、甜菜、欧芹、浓茶。</p>
-<p class="rel">连着：<a href="mol.html#bvc">维生素C</a>（超量变草酸）、<a href="mol.html#poxa">草酸</a>（和钙析出）、<a href="sys.html#hkid">肾</a>（结石）</p></section>
-<section class="nd" id="hura"><h2>尿酸</h2><div class="fm">C₅H₄N₄O₃</div><p class="core">嘌呤（C₅H₄N₄）的终产物，人缺尿酸氧化酶，就停在这一步。它是血里抗氧化的主力，浓度太高又会析出结晶。</p>
-<pre class="txt"><code>purine    = 食物嘌呤(约 20%) + 自己合成(约 80%)
-urate     = 黄嘌呤氧化酶(purine) -&gt; 尿酸 -&gt; 肾(约 70%) + 肠(约 30%)
-crystal   = 血尿酸 &gt; 溶解度上限 -&gt; 单钠尿酸盐结晶</code></pre>
-<p>尿酸是血浆里的抗氧化主力，不是脑里的。常见的说法是维生素C很难穿过血脑屏障、脑脊液里靠尿酸抗氧化，但实际正相反：脉络丛用 SVCT2 主动把维生素C泵进脑脊液，脑脊液维生素C浓度约为血浆的数倍，神经元内部更高；尿酸在脑脊液中只有血浆的十分之一左右。</p>
-<p>人类祖先丢失制造维生素C的基因 GULO（约六千万年前，通常说是简鼻亚目，类人猿加上眼镜猴，待查）和丢失尿酸酶基因（约一两千万年前，人猿超科）是两次独立的事件，相隔几千万年。尿酸酶失活使人的尿酸水平是其他哺乳动物的 5–10 倍，一种流行假说认为它部分补位了血浆的抗氧化能力。</p>
-<p>维生素C的合成很耗葡萄糖，牛羊每天要用约 4% 的葡萄糖来合成它，这是不小的演化压力；尿酸却只是代谢副产物的再利用。尿酸约占血清抗氧化能力的 60%，但维生素C依旧占 15%～20%，并不因此不重要。维生素C的还原性约为尿酸的 8 倍，天然适合去自由基大量产生的地方，比如被紫外线照射的皮肤，能显著减少紫外线损伤；它还是胶原合成中脯氨酸羟化酶的辅因子，没有它胶原合成不了。所以身体会把维生素C泵进皮肤，皮肤的维生素C水平是血液的 4–6 倍。缺乏维生素C时，皮肤失去保护，胶原消耗更多又补充不上，很快就伤口不愈合、血管脆弱，得坏血病。这一段的数字（4%、60%、15%～20%、8 倍、4–6 倍）出处待查。</p>
-<p>人虽然不能自己合成维生素C，植物却大量制造它，对生活在热带雨林、以水果为食的祖先来说唾手可得。把抗氧化主力交给尿酸，省下了合成维生素C的能量，代价只是要吃点水果蔬菜；直到人类坐上远洋帆船、几个月吃不到新鲜蔬果，坏血病才找上门。至于丢掉或拥有这个基因让人变聪明或变傻，都只能当玩笑，没有证据。尿酸在血浆里有化学抗氧化作用，但这不等于高尿酸有益，越过阈值的那一头就是下面的嘌呤和结晶。</p>
-<p>嘌呤不是能量单位，而是构成能量货币（ATP、ADP）和遗传物质（DNA、RNA）的含氮杂环碱基。ATP 由腺嘌呤、核糖和三个磷酸基团组成，高能磷酸键储存和释放能量，腺嘌呤是分子的碱基骨架。</p>
-<p>临床营养学按每 100 g 食物的嘌呤含量分三档：低嘌呤小于 50 mg；中嘌呤 50–150 mg（三文鱼约 120–150 mg、金枪鱼约 120–150 mg、鸡胸肉约 130 mg）；高嘌呤大于 150 mg（沙丁鱼约 210–300 mg、动物内脏约 250–400 mg）。食物嘌呤主要按核酸（DNA、RNA）和肌苷酸、次黄嘌呤这类游离嘌呤来算。动物内脏高，是因为肝脏、胰脏这些器官细胞排列紧密、细胞核多，单位重量里的 DNA 和 RNA 多。沙丁鱼这类小鱼高，主要因为常连鱼皮、鱼籽和小内脏一起吃，核酸多（待查）；它和 ATP 只有间接关系，鱼死后肌肉里的 ATP 降解成肌苷酸（鲜味的来源），说肌纤维能量代谢活跃所以 ATP 多并不是主因。</p>
-<p>摄入以后的路径都一样：人体的嘌呤约 80% 自己合成，约 20% 来自食物；不管是中嘌呤的三文鱼还是高嘌呤的沙丁鱼、内脏，嘌呤最终都被黄嘌呤氧化酶氧化成尿酸，约 70% 经肾随尿、约 30% 经肠随粪排出。正常浓度下尿酸有抗氧化作用；短期或长期大量吃高嘌呤食物，尿酸生成超过肾的排泄上限，血尿酸越过溶解度上限（约 420 μmol/L）时，会析出针状的单钠尿酸盐结晶，沉积在关节或肾脏，可能引发痛风、尿酸性肾结石或痛风性肾病。这几个比例、420 μmol/L 和各食物的毫克数出处待查，可对照日本的食品嘌呤含量表。</p>
-<p>这和维生素C是同一个模型：有效区间里尿酸是血浆的抗氧化主力，越过溶解度阈值就从溶液里析出结晶，发生不可逆的相变。草酸钙结石和尿酸盐结晶，是同一种失衡落在两种物质上。</p>
-<p>日常参考：尿酸正常、无痛风史的人，正常吃中嘌呤食物（如三文鱼、鸡胸肉）并保持充足饮水，通常可以正常代谢；高尿酸或有痛风的人要控制高嘌呤食物的频率和单次分量，避免集中大量吃沙丁鱼、动物内脏。</p>
-<p class="rel">连着：<a href="sys.html#hkid">肾</a>（析出）</p></section>
-<section class="nd" id="htrp"><h2>色氨酸</h2><div class="fm">C₁₁H₁₂N₂O₂</div><p class="core">必需氨基酸，血清素唯一的原料。但吃进去九成以上在肝里走犬尿氨酸途径，进脑的只有约 1–2%。</p>
-<pre class="txt"><code>trp = 食物蛋白里的色氨酸                                       # 必需氨基酸，只能吃进来
-trp -&gt; 肝脏 犬尿氨酸途径                         (&gt; 90%)       [色氨酸2,3-双加氧酶 TDO；皮质醇可诱导它]
-trp -&gt; 血脑屏障(大分子中性氨基酸载体, 与别的氨基酸竞争)
+<p>维生素C为水溶性，通常认为过量部分随尿排出，但并非全部以原形排出：吸收入血且超过肾阈值的部分经肾排泄，同时一部分经脱氢抗坏血酸等一系列反应降解，终产物为草酸。过量摄入会升高血液和尿液中的草酸根浓度，而肾结石本质上是尿液溶质过饱和后的沉淀。长期每日超过 2000 mg 的超大剂量，尿草酸显著升高（出处待查）。2000 mg 也是美国成人维生素C的可耐受最高摄入量，该上限主要依据渗透性腹泻等胃肠道反应；观察性研究中补充剂与结石的关联在不同性别和人群间并不一致，个人结石史等因素也需纳入考虑。</p>
+<p>水果含大量膳食纤维和果胶，猕猴桃或刺梨中的维生素C处于纤维与果胶构成的食物基质中，进入肠道后释放和吸收较慢；泡腾片等高浓度补充剂使血浆维生素C迅速达峰，肾脏需在短时间内排泄大量维生素C。相同总量分次摄入，较单次达峰的肾排泄负荷更小。常见的说法是天然食物中的生物类黄酮可提高维生素C生物利用度，从而减少尿中待转化为草酸的量，但实际上人体研究大多发现食物来源与合成维生素C的生物利用度相近，类黄酮提高利用度的证据不足（待查）；且该推理方向有误：生成草酸的是吸收入体内的部分，吸收增加不会减少草酸生成。</p>
+<p class="rel">连着：<a href="org.html#pvac">液泡</a>（液泡与胞质）、<a href="org.html#htr">转运蛋白</a>（转运体可饱和）、<a href="mol.html#hcox">草酸钙</a>（代谢生成草酸）、<a href="mol.html#hcol">胶原</a>（羟化酶辅因子）、<a href="mol.html#bfe">铁</a>（Fe³⁺ 还原为 Fe²⁺）、<a href="org.html#bsoak">浸泡与烫漂</a>（水溶性溶出）、<a href="cell.html#bheat">湿热加工</a>（热降解并溶出至水相）</p></section>
+<section class="nd" id="bfe"><h2>铁</h2><div class="fm">Fe²⁺ / Fe³⁺</div><p class="core">铁不能被任何生物合成，只能从环境获取。植物中为非血红素铁，易被植酸、草酸螯合；动物组织中的血红素铁吸收率高。维C 把 Fe³⁺ 还原为 Fe²⁺，促进非血红素铁吸收。</p>
+<p>膳食铁有两种形态。血红素铁主要存在于肉类和动物内脏中，以血红素结合形式存在，经独立的转运途径吸收；非血红素铁存在于植物性食物中，动物性食物中也有，吸收前通常需在肠腔内还原，再由肠上皮细胞摄取，吸收率受同餐成分影响大。吸收后两种铁进入同一铁代谢池，用于血红蛋白、肌红蛋白和其他含铁蛋白；进入代谢池之前，两者生物利用度不同。</p>
+<p>两种铁受同一调控节点控制：肝脏分泌的铁调素。铁充足或炎症时铁调素升高，抑制膜铁转运蛋白将铁从肠上皮细胞输出入血；缺铁时铁调素降低。血红素铁同样受铁调素和机体铁状态调节，并未完全绕过。</p>
+<p>非血红素铁吸收的可调范围最大。抑制因素是植酸（全谷物、豆类、坚果）和茶、咖啡、可可中的多酚；促进因素是维生素C，这是维生素C有效区间内的一项具体作用。草酸的影响见草酸。实践上：豆类、谷物或深绿色蔬菜同餐搭配甜椒、柑橘、猕猴桃或西兰花（冷冻西兰花亦可）；茶、咖啡、高可可巧克力与富含非血红素铁的一餐错开摄入，尤其在需要提高铁吸收时。牛奶和钙可能影响单餐铁吸收，但对长期膳食的意义不确定，不必一概避免。蓝莓维生素C含量低，不计入促进铁吸收的搭配。</p>
+<p>红肉方面：较高的红肉摄入与结直肠癌风险升高相关，加工肉与红肉的证据强度不同，血红素铁是被提出的机制之一。机制有两条：血红素可能促进肠道内亚硝基化合物生成；血红素具有促氧化作用，可能增加丙二醛、4-羟基壬烯醛等脂质过氧化产物，细胞和动物研究提示它们会影响肠上皮。这些是观察性关联加机制假说，不是确定的人体因果关系（出处待查）。存在缺铁、贫血、铁过载风险或正在补铁时，应依据化验结果并咨询医疗专业人员，不要仅凭膳食机制自行补铁或停用处方补充剂。</p>
+<p class="rel">连着：<a href="mol.html#bvc">维生素C</a>（Fe³⁺ 还原为 Fe²⁺）、<a href="mol.html#hheme">血红素</a>（血红素铁与非血红素铁）、<a href="mol.html#pphy">植酸</a>（螯合铁）、<a href="mol.html#poxa">草酸</a>（螯合铁）、<a href="tis.html#pvasc">维管束</a>（根系吸收铁）、<a href="org.html#hmito">线粒体</a>（铁硫簇电子传递）、<a href="org.html#hnuc">细胞核</a>（核糖核苷酸还原酶）</p></section>
+<section class="nd" id="bk2"><h2>维生素K2</h2><div class="fm">C₄₆H₆₄O₂</div><p class="core">枯草芽孢杆菌（纳豆菌）发酵时合成（结构式为 MK-7），大豆本身几乎不含。作为 γ-谷氨酰羧化酶的辅因子使骨钙素羧化，促进钙在骨基质沉积。</p>
+<p>未发酵大豆几乎不含维生素K，纳豆芽孢杆菌在发酵过程中合成长侧链的维生素K2，主要为 MK-7。它作为辅因子参与骨钙素与基质 Gla 蛋白的羧化，前者促进钙沉积于骨，后者抑制血管钙化。它是骨钙代谢的重要环节，但不是唯一调控因素，维生素D、钙与力学负荷同样关键；补充 K2 不能简化为“把血钙导入骨骼”、必然预防血管钙化。纳豆激酶与 K2 是两种不同成分，证据不能互相替代。服用华法林等抗凝药者需保持维生素K 摄入稳定，不自行大幅改变纳豆摄入量，用药时向医护人员确认。</p>
+<p class="rel">连着：<a href="cell.html#bfer">发酵</a>（枯草芽孢杆菌合成）、<a href="tis.html#hbone">骨</a>（骨钙素 γ-羧化）</p></section>
+<section class="nd" id="bacr"><h2>丙烯酰胺</h2><div class="fm">C₃H₅NO</div><p class="core">天冬酰胺与还原糖在约 120°C 以上、表面失水条件下经美拉德反应生成，褐变程度越深含量越高。</p>
+<p>丙烯酰胺是美拉德反应（还原糖-氨基酸非酶褐变）的副产物：天冬酰胺与还原糖在干热的食物表面反应生成，褐变程度越深含量越高。需区分两种非酶褐变。中餐炒糖色属于焦糖化，仅由糖本身受热分解、聚合变色；美拉德反应需还原糖与氨基酸（蛋白质）共同参与，典型例子是煎肉、面包表皮、酱油的色泽与风味。常见说法认为糖醋、红烧菜加大量蔗糖是为了美拉德反应，实际上红烧菜中两种反应往往同时发生：糖色来自焦糖化，肉表面的褐变与风味来自美拉德反应。</p>
+<p>两种褐变都需要表面先脱水、温度超过水的沸点，有水相存在时很难发生。这解释了炖煮菜色浅、烤和煎色深，也说明以蒸、焖、炖等湿热加工替代高温干热加工可减少丙烯酰胺生成。</p>
+<p class="rel">连着：<a href="tis.html#bdry">干热反应</a>（天冬酰胺与还原糖的美拉德反应）、<a href="sys.html#hdig">消化吸收</a>（经口摄入）</p></section>
+<section class="nd" id="bbap"><h2>苯并[a]芘</h2><div class="fm">C₂₀H₁₂</div><p class="core">甘油三酯在明火或高温表面热解生成的多环芳烃，沉积于食物表面，也随气溶胶经呼吸道吸入。</p>
+<p>苯并[a]芘有两条暴露途径：经口摄入与经呼吸道吸入。烹调油烟的特殊性在于后者：即使不摄入该食物，处于烹调油烟环境中即已经呼吸道吸入醛类、多环芳烃和细颗粒物。实践规则：加工过程中不产生油烟，也不使食物烤焦（表面碳化）。</p>
+<p class="rel">连着：<a href="tis.html#bdry">干热反应</a>（脂质热解）、<a href="sys.html#hdig">消化吸收</a>（经口与经呼吸道摄入）</p></section>
+<section class="nd" id="hatp"><h2>ATP</h2><div class="fm">C₁₀H₁₆N₅O₁₃P₃</div><p class="core">细胞的通用能量载体。肌肉收缩中 ATP 结合使肌球蛋白头与肌动蛋白解离；动力冲程的能量来自上一轮 ATP 水解后储存在头部构象中的能量。</p>
+<p>葡萄糖、脂肪酸和部分氨基酸经乙酰CoA 进入三羧酸循环，再经呼吸链氧化磷酸化生成 ATP。剧烈运动起始阶段，先由磷酸肌酸、再由糖酵解（见乳酸）在短时间内再生 ATP。</p>
+<p class="rel">连着：<a href="org.html#hmito">线粒体</a>（产出）、<a href="org.html#hsarc">肌节</a>（横桥解离）、<a href="sys.html#hene">三条供能途径</a>（三条通路再生）</p></section>
+<section class="nd" id="hacoa"><h2>乙酰CoA</h2><div class="fm">C₂₃H₃₈N₇O₁₇P₃S</div><p class="core">糖、脂肪酸和部分氨基酸的碳骨架最终降解为乙酰基，连接在辅酶A 上进入三羧酸循环。</p>
+<p>碳骨架之间的转化有方向限制，要点三条。偶数碳脂肪酸在人体内通常不能净生成葡萄糖，因为其 β 氧化只产生乙酰CoA；甘油与奇数碳脂肪酸（经丙酰CoA）可为糖异生提供碳。氨基酸脱氨后的碳骨架可进入糖异生、酮体生成或其他途径，取决于氨基酸种类与机体代谢状态，过量氨基酸经分解供能即经此途径。丙二酰CoA 等信号分子调节脂肪酸进入线粒体，进食、运动与能量状态使底物氧化比例动态变化，但不存在碳水化合物摄入增加即在分子层面完全阻断脂肪酸氧化这样的绝对关系。</p>
+<p class="rel">连着：<a href="mol.html#bglu">葡萄糖</a>（糖酵解后丙酮酸脱羧）、<a href="mol.html#bfa">脂肪酸</a>（β-氧化）、<a href="mol.html#baa">氨基酸</a>（碳骨架分解代谢）、<a href="org.html#hmito">线粒体</a>（三羧酸循环）</p></section>
+<section class="nd" id="hpcr"><h2>磷酸肌酸</h2><div class="fm">C₄H₁₀N₃O₅P</div><p class="core">肌肉中的高能磷酸储备，经肌酸激酶把磷酸基转给 ADP，约维持 10 秒。</p>
+<p>它是高强度运动最初约 10 秒的供能途径，耗竭后由糖酵解接续（见乳酸）。</p>
+<p class="rel">连着：<a href="sys.html#hene">三条供能途径</a>（约 10 秒）</p></section>
+<section class="nd" id="hlac"><h2>乳酸</h2><div class="fm">C₃H₆O₃</div><p class="core">无氧糖酵解的终产物，该供能途径约维持 1–2 分钟。</p>
+<p>糖酵解在细胞质中进行，丙酮酸进入线粒体继续氧化；脂肪酸和部分氨基酸也经不同入口汇入这一氧化通路。高强度活动时糖酵解通量很高，乳酸即在糖酵解通量高时生成。常见说法认为乳酸是缺氧产生的代谢废物，但实际上它可被其他组织摄取利用或再转化。</p>
+<p class="rel">连着：<a href="mol.html#bglu">葡萄糖</a>（无氧糖酵解）、<a href="sys.html#hene">三条供能途径</a>（1–2 分钟）</p></section>
+<section class="nd" id="hfol"><h2>叶酸</h2><div class="fm">C₁₉H₁₉N₇O₆</div><p class="core">名称源于&quot;叶&quot;，绿叶蔬菜中含量高。为核苷酸合成提供一碳单位，缺乏时增殖最快的细胞最先受影响。</p>
+<p>叶酸和 B12 参与一碳代谢和同型半胱氨酸代谢，缺乏时补充可改善相关生化指标，但营养状况充足者额外补充，不等于临床疾病风险必然降低。它们在细胞分裂中的作用见细胞核。</p>
+<p class="rel">连着：<a href="sys.html#pleaf">叶片</a>（叶片富集）、<a href="org.html#hnuc">细胞核</a>（一碳单位）</p></section>
+<section class="nd" id="hheme"><h2>血红素</h2><div class="fm">C₃₄H₃₂FeN₄O₄</div><p class="core">卟啉环中心配位 Fe²⁺，红细胞借此结合并运输 O₂。与叶绿素同为四吡咯骨架，中心金属分别为铁和镁。</p>
+<p>肉类中的血红素铁即以这种形式吸收，生物利用度高于植物性食物中的非血红素铁（见铁）。</p>
+<p class="rel">连着：<a href="mol.html#bfe">铁</a>（血红素铁与非血红素铁）、<a href="mol.html#pchl">叶绿素 a</a>（同为卟啉环）、<a href="cell.html#hrbc">红细胞</a>（结合 O₂）</p></section>
+<section class="nd" id="hcol"><h2>胶原</h2><div class="fm">(甘-脯-羟脯)n</div><p class="core">骨、皮肤、肌腱的主要结构蛋白，以甘氨酸-脯氨酸-羟脯氨酸三肽重复为特征，赋予骨抗拉性。脯氨酰羟化需要维C 作辅因子。缺乏色氨酸，作为唯一蛋白来源时评分接近 0。</p>
+<p>维生素C缺乏时，脯氨酸羟化反应无法进行，胶原合成受阻，表现为伤口愈合障碍、血管脆性增加，即坏血病（见维生素C、尿酸）。</p><p>胶原含 19 种氨基酸，唯独缺少色氨酸，因此作为单一蛋白质来源时，限制性氨基酸含量为零，氨基酸评分接近 0。但在混合膳食中，色氨酸由其他蛋白质补足，胶原提供的甘氨酸、脯氨酸照常进入氨基酸池被利用，称摄入胶原“基本全浪费”并不准确。它只是质量很低的蛋白质来源，经口摄入后同样先被水解为氨基酸和短肽，不会以原形转运至皮肤或关节，不值得为此额外支出。</p>
+<p class="rel">连着：<a href="mol.html#bvc">维生素C</a>（羟化酶辅因子）、<a href="tis.html#hbone">骨</a>（抗拉）</p></section>
+<section class="nd" id="hhap"><h2>羟基磷灰石</h2><div class="fm">Ca₁₀(PO₄)₆(OH)₂</div><p class="core">骨与牙釉质中的磷酸钙矿物晶体，提供抗压硬度；胶原提供抗拉性，二者构成复合材料。</p>
+<p>其钙和磷来自膳食；钙能否沉积于骨基质，还取决于维生素D、维生素K2和力学负荷（见维生素K2）。</p>
+<p class="rel">连着：<a href="tis.html#hbone">骨</a>（抗压）、<a href="tis.html#htee">牙与牙菌斑</a>（釉质矿物相）</p></section>
+<section class="nd" id="hcox"><h2>草酸钙</h2><div class="fm">CaC₂O₄</div><p class="core">尿液中草酸与钙过饱和时析出的晶体，是最常见的尿路结石成分。</p>
+<p>草酸钙是肾结石中最常见的类型：尿液中草酸与钙结合，浓度达到过饱和即析出晶体，逐渐聚集成石。草酸有两个来源：一是维生素C的内源性代谢转化（见维生素C），二是膳食中直接摄入的高草酸食物，如菠菜、甜菜、欧芹、浓茶。</p>
+<p class="rel">连着：<a href="mol.html#bvc">维生素C</a>（代谢生成草酸）、<a href="mol.html#poxa">草酸</a>（与 Ca²⁺ 结晶）、<a href="sys.html#hkid">肾</a>（尿路结石）</p></section>
+<section class="nd" id="hura"><h2>尿酸</h2><div class="fm">C₅H₄N₄O₃</div><p class="core">嘌呤（C₅H₄N₄）分解的终产物，人类缺乏尿酸氧化酶，代谢止于此。它是血浆中主要的抗氧化物，浓度过高则析出尿酸盐结晶。</p>
+<pre class="txt"><code>purine    = 膳食嘌呤(约 20%) + 从头合成(约 80%)
+urate     = 黄嘌呤氧化酶(次黄嘌呤/黄嘌呤) -&gt; 尿酸 -&gt; 肾排泄(约 70%) + 肠道排泄(约 30%)
+crystal   = 血尿酸 &gt; 溶解度上限 -&gt; 单钠尿酸盐结晶析出</code></pre>
+<p>尿酸是血浆中的主要抗氧化物质，而非脑脊液中的。常见的说法是维生素C难以通过血脑屏障、脑脊液依赖尿酸抗氧化，但实际正相反：脉络丛经钠依赖维生素C转运体 2 主动转运维生素C进入脑脊液，脑脊液维生素C浓度约为血浆的数倍，神经元胞内更高；脑脊液尿酸浓度仅约为血浆的十分之一。</p>
+<p>人类祖先的 GULO 基因失活（约六千万年前，通常归于简鼻亚目，即类人猿加眼镜猴，待查）与尿酸酶基因失活（约一两千万年前，人猿超科）是两次独立事件，相隔数千万年。尿酸酶失活使人的尿酸水平为其他哺乳动物的 5–10 倍；一种流行假说认为它部分代偿了血浆抗氧化能力。</p>
+<p>维生素C的生物合成消耗大量葡萄糖，牛羊每日约 4% 的葡萄糖用于合成维生素C，构成可观的选择压力；尿酸则是嘌呤分解代谢终产物的再利用。尿酸约占血清总抗氧化能力的 60%，维生素C仍占 15%～20%，并不因此次要。维生素C的还原能力约为尿酸的 8 倍，适于在自由基大量生成的部位发挥作用，例如受紫外线照射的皮肤，可显著减轻紫外线损伤；它也是胶原合成中脯氨酰羟化酶的辅因子，缺乏时胶原无法正常合成。因此维生素C被主动转运至皮肤，皮肤维生素C水平为血液的 4–6 倍。维生素C缺乏时，皮肤抗氧化保护下降，胶原消耗增加而合成受阻，迅速出现伤口愈合障碍、血管脆性增加，即坏血病。本段数字（4%、60%、15%～20%、8 倍、4–6 倍）出处待查。</p>
+<p>人不能合成维生素C，但植物大量合成，对生活在热带雨林、以果实为食的祖先而言膳食来源充足。由尿酸承担主要的血浆抗氧化功能，节省了合成维生素C的能量，代价是需要从水果蔬菜中摄取；直到远洋航行中数月缺乏新鲜蔬果，坏血病才出现。认为该基因的丢失或保留影响智力的说法没有证据。尿酸在血浆中具有化学抗氧化作用，但这不意味着高尿酸有益，超过阈值的一端即下文的嘌呤代谢与结晶。</p>
+<p>嘌呤不是能量单位，而是构成核苷酸（ATP、ADP）和核酸（DNA、RNA）的含氮杂环碱基。ATP 由腺嘌呤、核糖和三个磷酸基团组成，能量储存于磷酸酐键，水解时释放；腺嘌呤是其碱基部分。</p>
+<p>临床营养学按每 100 g 食物的嘌呤含量分三档：低嘌呤小于 50 mg；中嘌呤 50–150 mg（三文鱼约 120–150 mg、金枪鱼约 120–150 mg、鸡胸肉约 130 mg）；高嘌呤大于 150 mg（沙丁鱼约 210–300 mg、动物内脏约 250–400 mg）。膳食嘌呤主要以核酸（DNA、RNA）及肌苷酸、次黄嘌呤等游离嘌呤计。动物内脏含量高，是因为肝、胰等实质器官细胞密度高、细胞核多，单位质量的核酸含量高。沙丁鱼等小型鱼类含量高，主要因常连同鱼皮、鱼卵和小内脏整体食用，核酸量大（待查）；这与 ATP 只有间接关系：鱼死后肌肉 ATP 降解为肌苷酸（鲜味来源），以肌纤维能量代谢活跃、ATP 含量高来解释并非主因。</p>
+<p>摄入后的代谢路径相同：人体嘌呤约 80% 来自从头合成，约 20% 来自膳食；无论来自中嘌呤的三文鱼还是高嘌呤的沙丁鱼、内脏，嘌呤最终经黄嘌呤氧化酶氧化为尿酸，约 70% 经肾随尿、约 30% 经肠道随粪排出。生理浓度下尿酸具有抗氧化作用；短期或长期大量摄入高嘌呤食物，尿酸生成超过肾排泄能力，血尿酸超过溶解度上限（约 420 μmol/L）时析出针状单钠尿酸盐结晶，沉积于关节或肾脏，可引发痛风、尿酸性肾结石或痛风性肾病。上述比例、420 μmol/L 和各食物毫克数出处待查，可对照日本的食品嘌呤含量表。</p>
+<p>这与维生素C是同一模型：有效区间内尿酸是血浆的主要抗氧化物质，超过溶解度阈值即从溶液中析出结晶，发生不可逆的相变。草酸钙结石与尿酸盐结晶，是同一种溶质过饱和机制作用于两种物质。</p>
+<p>实践上：血尿酸正常、无痛风史者，常规摄入中嘌呤食物（如三文鱼、鸡胸肉）并保证充足饮水，通常可正常代谢；高尿酸血症或痛风患者应控制高嘌呤食物的摄入频率和单次份量，避免集中大量摄入沙丁鱼、动物内脏。</p>
+<p class="rel">连着：<a href="sys.html#hkid">肾</a>（过饱和结晶）</p></section>
+<section class="nd" id="htrp"><h2>色氨酸</h2><div class="fm">C₁₁H₁₂N₂O₂</div><p class="core">必需氨基酸，5-羟色胺唯一的合成前体。摄入量九成以上在肝中经犬尿氨酸途径分解，进入脑内的约 1–2%。</p>
+<pre class="txt"><code>trp = 膳食蛋白中的色氨酸                                       # 必需氨基酸，仅经膳食摄入
+trp -&gt; 肝脏 犬尿氨酸途径                         (&gt; 90%)       [色氨酸2,3-双加氧酶 TDO；可被皮质醇诱导]
+trp -&gt; 血脑屏障(大分子中性氨基酸转运体, 与其他大分子中性氨基酸竞争)
     -&gt; 脑内 血清素                               (约 1%–2%)    [需 B6]
-5-HT(肠道嗜铬细胞) -&gt; 血液 -&gt; 血小板储存                       # 全身 90% 以上的血清素，不进脑
-松果体(夜里, SCN 放行): 血清素 -&gt; 褪黑素                       # 夜里见强光会被压下去</code></pre>
-<p>色氨酸是合成血清素的唯一原料。它是必需氨基酸，人体不能自己合成，只能从膳食蛋白质摄入；饮食长期缺色氨酸，脑内血清素的合成会直接受限。它在九种必需氨基酸里份额最小（参照份额 6 mg/g）。</p>
-<p>多吃色氨酸能在一定程度上提高血清素，但最终的合成效率还受三样东西调控：光照刺激（激活色氨酸羟化酶，待查）、维生素 B6（把 5-羟色氨酸变成血清素那一步的辅酶），以及跨血脑屏障的转运效率。最后这一条是竞争问题：色氨酸要靠大分子中性氨基酸载体进脑，血液里其他氨基酸浓度过高时，会竞争性地压低色氨酸的入脑效率。</p>
-<p>吃进去的色氨酸只有约 1%–2% 用于脑内血清素合成，超过 90% 经肝脏的犬尿氨酸途径代谢掉（常见估值）。另一方面，全身约 90% 以上的血清素由肠道嗜铬细胞制造，除了在局部调节肠道蠕动，很大一部分释放进血液，立刻被血小板吸收储存，随血液循环到全身，在身体受损时帮助血管收缩和止血。下面这张图里分流比例和节律曲线都是示意。</p>
+5-HT(肠嗜铬细胞) -&gt; 血液 -&gt; 血小板摄取储存                     # 全身 90% 以上的血清素，不入脑
+松果体(夜间, SCN 经交感通路启动): 血清素 -&gt; 褪黑素            # 夜间强光抑制合成</code></pre>
+<p>色氨酸是血清素合成的唯一前体。它是必需氨基酸，人体不能合成，只能由膳食蛋白质提供；长期膳食色氨酸不足会直接限制脑内血清素合成。它在九种必需氨基酸中参照需要量最小（6 mg/g 蛋白质）。</p>
+<p>增加色氨酸摄入可在一定程度上提高血清素合成，但最终合成效率还受三项因素调控：光照（激活色氨酸羟化酶，待查）、维生素 B6（5-羟色氨酸脱羧生成血清素这一步的辅酶），以及跨血脑屏障的转运效率。最后一项是竞争性转运：色氨酸经大分子中性氨基酸转运体入脑，血浆中其他氨基酸浓度过高时，会竞争性降低色氨酸的入脑效率。</p>
+<p>摄入的色氨酸仅约 1%–2% 用于脑内血清素合成，90% 以上经肝脏犬尿氨酸途径代谢（常见估值）。另一方面，全身约 90% 以上的血清素由肠嗜铬细胞合成，除在局部调节肠蠕动外，很大一部分释放入血后迅速被血小板摄取储存，随循环分布全身，在组织损伤时参与血管收缩和止血。下图中的分流比例和节律曲线均为示意。</p>
 
 <figure class="f-rhythm box"><span class="tag">图 · 色氨酸的分流与 24 小时节律</span>
 <style>
@@ -692,7 +694,7 @@ trp -&gt; 血脑屏障(大分子中性氨基酸载体, 与别的氨基酸竞争)
 <label>白天光照 <input type="range" id="f-rhythm-l" min="0" max="1" step="0.01" value="0.62"><b id="f-rhythm-l-v"></b></label>
 </div>
 <p class="ro" id="f-rhythm-ro"></p>
-<figcaption>上半是吃进去的色氨酸怎么分：绝大部分在肝脏走犬尿氨酸途径，进脑做血清素的只有约 1%–2%（这一路放大 20 倍画），皮质醇作用在肝脏那个分流阀上。拖压力滑块看阀门开大，拖光照滑块看光照接到哪里；两个按钮切换常见说法和实际通路：常见说法里光照是"白天攒血清素"，实际上光照接到视交叉上核去对表。下半是皮质醇早高、褪黑素夜高的 24 小时节律，可以打开"夜里开强光"，或点曲线区域把时刻游标移过去。分流比例和曲线形状都是示意，数值不对应个人情况。</figcaption>
+<figcaption>上半是膳食色氨酸的去向：绝大部分在肝经犬尿氨酸途径分解，入脑合成 5-羟色胺的约 1%–2%（这一支放大 20 倍绘制），皮质醇诱导的是肝内那个分流点的酶。拖应激滑块看分流增大，拖光照滑块看光信号投射到哪里；两个按钮切换常见说法与实际通路：常见说法认为光照"让白天储备 5-羟色胺"，实际上光信号投射到视交叉上核、校准节律相位。下半是皮质醇清晨高、褪黑素暗期高的 24 小时节律，可打开"夜里开强光"，或点曲线区域移动时刻游标。分流比例与曲线形状均为示意，数值不对应个人情况。</figcaption>
 <script>
 {
   const F = document.querySelector('.f-rhythm');
@@ -726,7 +728,7 @@ trp -&gt; 血脑屏障(大分子中性氨基酸载体, 与别的氨基酸竞争)
   function melatonin(t, m, s, l, nl) {                                       // 入夜开始升、后半夜高峰、天亮消失
     const on = 21 + (nl ? 1.5 : 0), u = hrs(t - on);
     let amp;
-    if (m === 'o') amp = clamp(0.25 + 0.75 * store('o', s, l), 0, 1) * (1 - 0.45 * s / 100);   // 常见说法：储备越多越顺；皮质醇不降则升不上来
+    if (m === 'o') amp = clamp(0.25 + 0.75 * store('o', s, l), 0, 1) * (1 - 0.45 * s / 100);   // 常见说法：储备越多越好；皮质醇不降则升不上来
     else amp = 0.55 + 0.45 * lightF(l);                                      // 实际：白天光照把表对准，夜间信号更分明
     let v = u < 10 ? amp * Math.pow(Math.sin(Math.PI * u / 10), 1.4) : 0;
     const tt = hrs(t);
@@ -784,12 +786,12 @@ trp -&gt; 血脑屏障(大分子中性氨基酸载体, 与别的氨基酸竞争)
     s += '<text class="sym" x="' + (vx + 15) + '" y="' + (yk + 22) + '">TDO</text><text class="zh" x="' + (vx + 48) + '" y="' + (yk + 22) + '">分流阀 · 开度 ×' + sp.valve.toFixed(2) + '</text>';
     // 皮质醇节点 → 阀门
     s += node(196, 58, 74, 22, '皮质醇', '', st.s > 50, false);
-    s += '<text class="zh" x="196" y="51">压力 →</text>';
+    s += '<text class="zh" x="196" y="51">应激 →</text>';
     s += '<line x1="' + vx + '" y1="80" x2="' + vx + '" y2="' + (yk - 13) + '" style="stroke:var(--acc);stroke-width:' + (0.8 + 1.6 * st.s / 100).toFixed(2) + ';stroke-dasharray:3 2" marker-end="url(#f-rhythm-ara)"/>';
     // 终点节点
     s += node(xE, yk - 16, 144, 34, '肝脏 · 犬尿氨酸途径', pct(sp.kyn), false, false);
     s += node(272, yb - 17, 86, 34, '脑内血清素', pct(sp.brain), o, false);
-    s += node(xE + 22, yb - 17, 122, 34, '松果体 · 褪黑素', '夜里才开工', !o, false);
+    s += node(xE + 22, yb - 17, 122, 34, '松果体 · 褪黑素', '暗期合成', !o, false);
     s += '<line x1="358" y1="' + yb + '" x2="' + (xE + 20) + '" y2="' + yb + '" style="stroke:var(--mute);stroke-width:1" marker-end="url(#f-rhythm-ar)"/>';
     s += node(xE, yo - 16, 144, 30, '其他（蛋白质合成等）', '', false, false);
     s += '<text class="mono" x="' + (xE + 112) + '" y="' + (yo + 3) + '">' + pct(sp.other) + '</text>';
@@ -799,10 +801,10 @@ trp -&gt; 血脑屏障(大分子中性氨基酸载体, 与别的氨基酸竞争)
     for (let k = 0; k < 8; k++) { const a = k * Math.PI / 4, r0 = 15 + 4 * lf, r1 = r0 + 4 + 5 * lf; s += '<line x1="' + (sx + r0 * Math.cos(a)).toFixed(1) + '" y1="' + (sy + r0 * Math.sin(a)).toFixed(1) + '" x2="' + (sx + r1 * Math.cos(a)).toFixed(1) + '" y2="' + (sy + r1 * Math.sin(a)).toFixed(1) + '" style="stroke:var(--acc);stroke-width:1"/>'; }
     s += '<text class="zh" x="' + (sx - 18) + '" y="' + (sy - 24) + '" text-anchor="end">白天光照</text>';
     s += '<text class="mono" x="' + (sx + 30) + '" y="' + (sy - 24) + '">' + Math.round(lux(st.l)).toLocaleString('en-US') + ' lux</text>';
-    s += node(404, 54, 116, 32, '视交叉上核', '对表', !o, o);
+    s += node(404, 54, 116, 32, '视交叉上核', '光同步', !o, o);
     if (o) {
       s += '<line x1="' + (sx - 4) + '" y1="' + (sy + 20) + '" x2="' + 308 + '" y2="' + (yb - 19) + '" style="stroke:var(--acc);stroke-width:1.4" marker-end="url(#f-rhythm-ara)"/>';
-      s += '<text class="zh" x="300" y="' + (yb - 52) + '" text-anchor="end" style="fill:var(--acc)">攒血清素</text>';
+      s += '<text class="zh" x="300" y="' + (yb - 52) + '" text-anchor="end" style="fill:var(--acc)">储备 5-羟色胺</text>';
       s += '<path d="M230,70 C270,70 284,140 296,' + (yb - 19) + '" style="fill:none;stroke:var(--hbd);stroke-width:1;stroke-dasharray:3 3" marker-end="url(#f-rhythm-ar)"/>';
       s += '<text class="zh" x="262" y="146" style="fill:var(--hbd)">受体↓</text>';
       s += '<line x1="358" y1="' + (yb + 8) + '" x2="' + (xE + 20) + '" y2="' + (yb + 8) + '" style="stroke:var(--acc);stroke-width:' + (0.6 + 1.6 * clamp(store('o', st.s, st.l), 0, 1.2)).toFixed(2) + '"/>';
@@ -813,7 +815,7 @@ trp -&gt; 血脑屏障(大分子中性氨基酸载体, 与别的氨基酸竞争)
       s += '<text class="zh" x="468" y="' + (yb - 52) + '" style="fill:var(--acc)">夜里放行</text>';
       s += '<rect x="244" y="' + (yb - 12) + '" width="24" height="24" style="fill:url(#f-rhythm-hatch);opacity:' + (0.25 + 0.6 * st.s / 100).toFixed(2) + '"/>';
       s += '<text class="sym" x="256" y="' + (yb + 36) + '" text-anchor="middle" style="fill:var(--acc)">?</text>';
-      s += '<text class="zh" x="266" y="' + (yb + 36) + '">降多少，人体里没有数</text>';
+      s += '<text class="zh" x="266" y="' + (yb + 36) + '">下降幅度，人体无可用数据</text>';
     }
     // ---------- 24 小时 ----------
     s += tag(20, 290, '24 小时节律 · 示意');
@@ -853,13 +855,13 @@ trp -&gt; 血脑屏障(大分子中性氨基酸载体, 与别的氨基酸竞争)
   function readout(sp, cc, mm) {
     const o = st.mode === 'o', L = lux(st.l);
     const where = L < 600 ? '相当于室内照明（300–500 lux）' : L < 8000 ? '介于室内和室外之间' : L < 50000 ? '相当于室外（10,000 lux 以上）' : '接近晴天（约 100,000 lux）';
-    const so = '常见说法：皮质醇把分流阀开到 ×' + sp.valve.toFixed(2) + '，进脑的份额 ' + pct(sp.brain) + '；光照在攒白天的血清素，储备约为平时的 ' + store('o', st.s, st.l).toFixed(2) + ' 倍，夜里兑成褪黑素';
-    const sr = '实际：阀门受皮质醇诱导这个方向是真的，但脑内血清素降多少没有可套用的数；光照不攒血清素，而是经视交叉上核对表，松果体夜里现做血清素再转褪黑素' + (st.nl ? '，夜里见强光会把它压下去' : '');
+    const so = '常见说法：皮质醇把分流阀开到 ×' + sp.valve.toFixed(2) + '，进脑的份额 ' + pct(sp.brain) + '；光照让白天储备 5-羟色胺，储备约为平时的 ' + store('o', st.s, st.l).toFixed(2) + ' 倍，夜里转化为褪黑素';
+    const sr = '实际：阀门受皮质醇诱导这个方向是真的，但脑内血清素降多少没有可套用的数；光照并不储备 5-羟色胺，而是经视交叉上核校准节律相位，松果体在暗期以胞内 5-羟色胺合成褪黑素' + (st.nl ? '，暗期强光会抑制其分泌' : '');
     $('ro').innerHTML = '色氨酸去向（示意）：犬尿氨酸 ' + pct(sp.kyn) + ' · 脑内血清素 ' + pct(sp.brain) + ' · 其他 ' + pct(sp.other) +
       '<span>白天光照 ' + Math.round(L).toLocaleString('en-US') + ' lux，' + where + '</span>' +
       '<span class="' + (o ? 'cur' : '') + '">' + so + '</span>' +
       '<span class="' + (o ? '' : 'cur') + '">' + sr + '</span>' +
-      '<span>' + hhmm(st.t) + ' · 皮质醇（相对）' + cc.toFixed(2) + ' · 褪黑素（相对）' + mm.toFixed(2) + (st.s > 60 ? ' · 压力大时晚上的皮质醇降不下去' : '') + '</span>';
+      '<span>' + hhmm(st.t) + ' · 皮质醇（相对）' + cc.toFixed(2) + ' · 褪黑素（相对）' + mm.toFixed(2) + (st.s > 60 ? ' · 应激时夜间皮质醇不能回落' : '') + '</span>';
   }
   function ui() {
     $('m-o').classList.toggle('on', st.mode === 'o'); $('m-r').classList.toggle('on', st.mode === 'r');
@@ -896,33 +898,33 @@ trp -&gt; 血脑屏障(大分子中性氨基酸载体, 与别的氨基酸竞争)
 }
 </script>
 </figure>
-<p class="rel">连着：<a href="mol.html#baa">氨基酸</a>（其中一种）、<a href="mol.html#h5ht">血清素</a>（羟化脱羧）、<a href="sys.html#hliv">肝</a>（九成走犬尿氨酸）</p></section>
-<section class="nd" id="h5ht"><h2>血清素</h2><div class="fm">C₁₀H₁₂N₂O</div><p class="core">色氨酸羟化、脱羧后得到。&quot;血清素升高就情绪变好&quot;这种单链要打问号。</p>
-<p>大脑里的血清素不是从肠道来的：外周血液中的血清素过不了血脑屏障。中枢神经系统用能穿过血脑屏障的原料色氨酸，在脑内自己合成血清素（用掉的就是色氨酸里那约 1%–2%），用来调节情绪、睡眠和认知。</p>
-<p class="rel">连着：<a href="mol.html#htrp">色氨酸</a>（羟化脱羧）、<a href="mol.html#hmel">褪黑素</a>（再加两步）、<a href="org.html#hsyn">突触</a>（递质）</p></section>
-<section class="nd" id="hmel"><h2>褪黑素</h2><div class="fm">C₁₃H₁₆N₂O₂</div><p class="core">松果体夜里用血清素再加两步做成，天黑才放，光照压住它。</p>
-<p>光进入视网膜，尤其是蓝光波段，信号经视网膜下丘脑束传到视交叉上核。视交叉上核拿光信号对表，再经交感通路决定松果体夜里什么时候开工；松果体当晚用色氨酸现做血清素，再转成褪黑素。常见的说法是白天攒下的血清素越多，夜里转成褪黑素就越顺畅，但实际上靠的不是白天的储备。光照保证夜间褪黑素，靠的是把时间对准，而不是增加库存；夜里见强光反而会直接压低褪黑素。错过白天强光会让节律错位、精神和睡眠一起变差，这个现象用对表来解释同样成立。</p>
-<p class="rel">连着：<a href="mol.html#h5ht">血清素</a>（再加两步）、<a href="sys.html#hscn">节律中枢</a>（松果体夜里放）</p></section>
-<section class="nd" id="htyr"><h2>酪氨酸</h2><div class="fm">C₉H₁₁NO₃</div><p class="core">另一条递质原料线，往下是多巴胺（C₈H₁₁NO₂）和去甲肾上腺素。</p>
-<p>前体关系是：苯丙氨酸 → 酪氨酸 → 多巴胺 → 去甲肾上腺素 → 肾上腺素，这正是 SAM 轴那几种儿茶酚胺的来路。酪氨酸可以由苯丙氨酸生成，所以算非必需氨基酸；在必需氨基酸配比里，两者合成一根柱子“苯丙+酪氨酸”。但前体多了不等于产物多，补充酪氨酸并不能直接补充去甲肾上腺素、减轻压力，实际效果取决于生理状态和研究情境，一般情境下不会直接提高脑内递质或改善情绪。</p>
-<p class="rel">连着：<a href="mol.html#baa">氨基酸</a>（其中一种）、<a href="org.html#hsyn">突触</a>（多巴胺原料）</p></section>
-<section class="nd" id="hcort"><h2>皮质醇</h2><div class="fm">C₂₁H₃₀O₅</div><p class="core">压力慢轴的终端激素，自己也有昼夜节律。它能诱导肝里的色氨酸分解酶，把色氨酸往犬尿氨酸那边截走。</p>
-<p>皮质醇不是越低越好，而要遵循昼夜节律：清晨最高，唤醒身体；入睡前最低。这条节律和褪黑素连在一起，晚上皮质醇降不下来，褪黑素就升不上去。</p>
-<p>压力和色氨酸分流是这样接上的：肝脏的色氨酸2,3-双加氧酶受糖皮质激素诱导，像一个分流阀，皮质醇升高时把更多色氨酸转去犬尿氨酸途径，进脑合成血清素的就更少；炎症还会通过另一个酶把色氨酸往犬尿氨酸那边拉。这个生化基础是真的，但色氨酸的去向受多种酶、组织、炎症和激素信号调节，日常压力下这个阀门开大多少、脑内血清素因此降多少，人体里没有可以直接套用的数，不能据此推断一个人的情绪或血清素水平（见色氨酸，那里的分流比例是示意）。</p>
-<p>另一种说法是慢性高皮质醇会从下游压制血清素：降低脑内血清素受体的敏感性和数量，损害海马体，抑制脑源性神经营养因子，从而导致焦虑、抑郁。这部分主要来自动物实验和重度、长期的高皮质醇状态，说日常压力会因此导致情绪崩溃是说满了。</p>
-<p class="rel">连着：<a href="sys.html#hliv">肝</a>（诱导截流）、<a href="sys.html#hhpa">压力轴</a>（慢轴终端）</p></section>
-<section class="nd" id="hvd"><h2>维生素D3</h2><div class="fm">C₂₇H₄₄O</div><p class="core">皮肤里的 7-脱氢胆固醇被 UVB 打开一个环就成了它，分子式不变。之后在肝、肾各加一个羟基才有活性，管钙吸收。</p>
-<p>维生素D是开环的类固醇，活性代谢物结合维生素D受体、调控基因表达，不在供能线上。缺乏日照会让维生素D合成不足；维生素D受体在大脑中广泛分布，缺乏维生素D和抑郁情绪、免疫力下降目前只是相关，不能说成直接因果。镁参与维生素D代谢，但这不等于每个人补镁都会激活维生素D。</p>
-<p class="rel">连着：<a href="all.html#bsun">日光</a>（UVB 开环）、<a href="tis.html#hbone">骨</a>（管钙吸收）、<a href="tis.html#hskin">皮肤与头皮</a>（在皮肤里合成）、<a href="sys.html#hliv">肝</a>（加羟基）、<a href="sys.html#hkid">肾</a>（再加羟基）</p></section>
-<section class="nd" id="hion"><h2>离子</h2><div class="fm">Na⁺ K⁺ Ca²⁺ Mg²⁺</div><p class="core">游离时是电解质，管渗透压和电信号；Ca²⁺ 一涨肌肉就收缩。被蛋白或卟啉环抓住后，就成了分子机器的零件。</p>
-<p>无机离子（Na⁺、K⁺、Ca²⁺、Mg²⁺、Cl⁻）在水里完全解离，本质上是电解质；但在细胞里，同一个离子游离着和被配体抓住，是两种不同的东西。</p>
-<p>游离时它是水合离子，管的是物理化学环境：决定细胞内外的渗透压和酸碱缓冲（HCO₃⁻/H₂CO₃）；通过离子通道跨膜流动，形成静息电位和动作电位（动作电位靠离子通道的开关，钠钾泵负责平时维持浓度梯度）；游离 Ca²⁺ 的浓度波动本身就是信号，是第二信使，肌肉收缩的第 1 步就是它。</p>
-<p>被抓住时它是配位中心，和蛋白质或卟啉环这类有机配体以配位键结合，不再自由解离：铁硫簇在呼吸链复合物里转移电子；锌指蛋白里 Zn²⁺ 和半胱氨酸、组氨酸配位，撑住蛋白的三维形状；血红素里的 Fe²⁺ 运氧也是配合物，但运氧是结合和运输，不是催化。一句话：离子游离时是电解质，维持细胞的物理化学环境和电生理基础；和配体结合后，就成了有催化或结构功能的分子机器零件。</p>
-<p>可可补的主要就是这一类：镁、铜、锰、铁、锌，维生素几乎没有，具体数字见每日摄入里的可可。</p>
+<p class="rel">连着：<a href="mol.html#baa">氨基酸</a>（必需氨基酸之一）、<a href="mol.html#h5ht">血清素</a>（羟化、脱羧）、<a href="sys.html#hliv">肝</a>（九成经犬尿氨酸途径）</p></section>
+<section class="nd" id="h5ht"><h2>血清素</h2><div class="fm">C₁₀H₁₂N₂O</div><p class="core">色氨酸经羟化、脱羧生成。&quot;5-羟色胺升高即情绪改善&quot;这种单一通路的解释证据不足。</p>
+<p>脑内血清素并非来自肠道：外周血中的血清素不能通过血脑屏障。中枢神经系统以可经血脑屏障转运的前体色氨酸在脑内自行合成血清素（色氨酸中约 1%–2% 用于此途径），参与调节情绪、睡眠与认知。</p>
+<p class="rel">连着：<a href="mol.html#htrp">色氨酸</a>（羟化、脱羧）、<a href="mol.html#hmel">褪黑素</a>（N-乙酰化、O-甲基化）、<a href="org.html#hsyn">突触</a>（神经递质）</p></section>
+<section class="nd" id="hmel"><h2>褪黑素</h2><div class="fm">C₁₃H₁₆N₂O₂</div><p class="core">松果体在暗期由 5-羟色胺经 N-乙酰化、O-甲基化合成，光照抑制其分泌。</p>
+<p>光信号（尤其蓝光波段）经视网膜接收后，由视网膜下丘脑束传至视交叉上核。视交叉上核依据光信号校准昼夜节律相位（光同步），再经交感通路控制松果体夜间开始分泌的时间；松果体当夜以色氨酸为前体合成血清素，再转化为褪黑素。常见说法是白天积累的血清素越多，夜间转化为褪黑素越充分，但实际上不依赖白天的储备。光照保障夜间褪黑素分泌，机制是校准节律相位而非增加前体储备；夜间强光则直接抑制褪黑素分泌。缺少日间强光会导致节律相位偏移、警觉性和睡眠同时变差，这一现象同样可由光同步机制解释。</p>
+<p class="rel">连着：<a href="mol.html#h5ht">血清素</a>（N-乙酰化、O-甲基化）、<a href="sys.html#hscn">节律中枢</a>（松果体夜间分泌）</p></section>
+<section class="nd" id="htyr"><h2>酪氨酸</h2><div class="fm">C₉H₁₁NO₃</div><p class="core">另一条神经递质合成通路的前体，下游为多巴胺（C₈H₁₁NO₂）和去甲肾上腺素。</p>
+<p>前体关系：苯丙氨酸 → 酪氨酸 → 多巴胺 → 去甲肾上腺素 → 肾上腺素，即 SAM 轴几种儿茶酚胺的合成途径。酪氨酸可由苯丙氨酸生成，因此属非必需氨基酸；在必需氨基酸需要量模式中，两者合并为一项“苯丙氨酸+酪氨酸”。但前体增加不等于产物增加，补充酪氨酸不能直接提高去甲肾上腺素、缓解应激，实际效应取决于生理状态和研究情境，一般情境下不会直接提高脑内递质水平或改善情绪。</p>
+<p class="rel">连着：<a href="mol.html#baa">氨基酸</a>（酪氨酸来源）、<a href="org.html#hsyn">突触</a>（多巴胺前体）</p></section>
+<section class="nd" id="hcort"><h2>皮质醇</h2><div class="fm">C₂₁H₃₀O₅</div><p class="core">下丘脑—垂体—肾上腺轴的终末激素，本身具昼夜节律。可诱导肝脏色氨酸 2,3-双加氧酶，使色氨酸更多流向犬尿氨酸途径。</p>
+<p>皮质醇并非越低越好，而应遵循昼夜节律：清晨达峰，促进觉醒；入睡前降至谷值。该节律与褪黑素分泌耦联，夜间皮质醇不下降，褪黑素分泌便难以上升。</p>
+<p>应激与色氨酸代谢分流的联系：肝脏色氨酸2,3-双加氧酶受糖皮质激素诱导，皮质醇升高时更多色氨酸进入犬尿氨酸途径，进入脑内用于血清素合成的色氨酸随之减少；炎症还经另一种酶将色氨酸导向犬尿氨酸途径。这一生化基础成立，但色氨酸的去向受多种酶、组织、炎症和激素信号调节，日常应激下该分流增加多少、脑内血清素因此下降多少，人体中没有可直接套用的数值，不能据此推断个体的情绪或血清素水平（见色氨酸，那里的分流比例是示意）。</p>
+<p>另一种观点认为慢性高皮质醇从下游抑制血清素系统：降低脑内血清素受体的敏感性和数量，损伤海马，抑制脑源性神经营养因子，从而导致焦虑、抑郁。这部分证据主要来自动物实验和重度、长期的高皮质醇状态，据此推断日常应激会导致情绪崩溃属于过度外推。</p>
+<p class="rel">连着：<a href="sys.html#hliv">肝</a>（诱导色氨酸 2,3-双加氧酶）、<a href="sys.html#hhpa">应激轴</a>（下丘脑—垂体—肾上腺轴终产物）</p></section>
+<section class="nd" id="hvd"><h2>维生素D3</h2><div class="fm">C₂₇H₄₄O</div><p class="core">皮肤中的 7-脱氢胆固醇经 UVB 光解开环生成，分子式不变。随后依次在肝 25-羟化、在肾 1α-羟化后才具活性，调控肠钙吸收。</p>
+<p>维生素D是开环类固醇，其活性代谢物结合维生素D受体、调控基因表达，不参与能量代谢供能。日照（紫外线照射）不足导致皮肤维生素D合成不足；维生素D受体在脑内广泛分布，维生素D缺乏与抑郁情绪、免疫功能下降目前仅有相关性证据，不能视为直接因果。镁参与维生素D代谢，但这不意味着补镁必然使每个人的维生素D活化增加。</p>
+<p class="rel">连着：<a href="all.html#bsun">日光</a>（UVB 光解开环）、<a href="tis.html#hbone">骨</a>（促进肠钙吸收）、<a href="tis.html#hskin">皮肤与头皮</a>（皮肤内光合成）、<a href="sys.html#hliv">肝</a>（25-羟化）、<a href="sys.html#hkid">肾</a>（1α-羟化）</p></section>
+<section class="nd" id="hion"><h2>离子</h2><div class="fm">Na⁺ K⁺ Ca²⁺ Mg²⁺</div><p class="core">游离状态下是电解质，维持渗透压和膜电位；胞质 Ca²⁺ 升高触发肌肉收缩。被蛋白或卟啉环配位后成为酶与载体的辅助因子。</p>
+<p>无机离子（Na⁺、K⁺、Ca²⁺、Mg²⁺、Cl⁻）在水中完全解离，属于电解质；但在细胞内，同一种离子处于游离状态与配位状态时功能不同。</p>
+<p>游离状态下为水合离子，决定理化环境：维持细胞内外渗透压和酸碱缓冲（HCO₃⁻/H₂CO₃）；经离子通道跨膜流动，形成静息电位和动作电位（动作电位依赖离子通道的门控，钠钾泵维持静息时的浓度梯度）；胞质游离 Ca²⁺ 的浓度变化本身即信号，作为第二信使，也是肌肉收缩的第 1 步。</p>
+<p>配位状态下为配位中心，与蛋白质或卟啉环等有机配体以配位键结合，不再自由解离：铁硫簇在呼吸链复合物中传递电子；锌指蛋白中 Zn²⁺ 与半胱氨酸、组氨酸配位，稳定蛋白质三维结构；血红素中的 Fe²⁺ 运输氧也以配合物形式进行，但其作用是可逆结合与运输，不是催化。概括：游离离子作为电解质维持细胞理化环境和电生理基础；与配体结合后成为具有催化或结构功能的辅因子。</p>
+<p>可可提供的主要是这一类：镁、铜、锰、铁、锌，维生素含量极低，具体数值见每日摄入中的可可。</p>
 <p class="rel">连着：<a href="org.html#hsarc">肌节</a>（Ca²⁺ 触发收缩）、<a href="cell.html#hneu">神经元</a>（动作电位）</p></section>
-<section class="nd" id="hseb"><h2>皮脂</h2><div class="fm">C₃₀H₅₀</div><p class="core">皮脂腺分泌的甘油三酯、蜡酯、角鲨烯（式子是角鲨烯）混合物，护住皮肤屏障；氧化后发黄发酸。</p>
+<section class="nd" id="hseb"><h2>皮脂</h2><div class="fm">C₃₀H₅₀</div><p class="core">皮脂腺分泌的甘油三酯、蜡酯、角鲨烯（结构式为角鲨烯）混合物，构成皮肤表面脂质屏障；氧化后变黄并产生短链酸性气味物质。</p>
 
-<p class="rel">连着：<a href="tis.html#hskin">皮肤与头皮</a>（护屏障）</p></section></article>
+<p class="rel">连着：<a href="tis.html#hskin">皮肤与头皮</a>（表面脂质屏障）</p></section></article>
 <nav class="pn"><a href="method.html"><span>←</span>方法：证据与体测</a><a class="n" href="org.html"><span>→</span>细胞器与分子机器</a></nav>
 </main>
 </body>

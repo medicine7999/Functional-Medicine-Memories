@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>生活系统尺度大图</title>
-<meta name="claude:search" content="纯黑底的生活系统大图：左边植物、右边人体，中间是加工和贴着身体的那一层，从上到下按分子、细胞器、细胞、组织、器官、整体排成六层。每个圆是一个分子或结构，分子下面写着化学式；点开看它的作用、原子组成和连着谁，拖动会带着相连的圆一起动。下面有光合作用与呼吸作用的镜像式、植物细胞与人体细胞的对照图和全部讲解页。">
+<meta name="claude:search" content="纯黑底的生活系统大图：左边植物、右边人体，中间是加工和进入身体的那一层，从上到下按分子、细胞器、细胞、组织、器官、整体排成六层。每个圆是一个分子或结构，分子下面写着化学式；点开看它的作用、原子组成和连着谁，拖动会带着相连的圆一起动。下面有光合作用与呼吸作用的镜像式、植物细胞与人体细胞的对照图、按层整理的笔记和看东西的方法。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Silkscreen&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -52,6 +52,12 @@ h2{margin:0 0 8px;font:700 clamp(22px,3vw,28px)/1.25 "Noto Sans SC",sans-serif}
 .pages a{text-decoration:none;font-size:16px}
 .pages a:hover{color:var(--acc)}
 .dots{display:flex;gap:5px;margin-top:6px;flex-wrap:wrap}
+.pages li>a{color:var(--c);font-weight:600}
+.nl{display:flex;flex-wrap:wrap;gap:2px 10px;margin-top:6px;font-size:13.5px}
+.nl a{color:var(--mute);text-decoration:none;font-size:13.5px}
+.nl a:hover{color:var(--ink)}
+#method p{max-width:52em}
+#method a{color:var(--acc)}
 .dots i{font:normal 12px "Noto Sans SC",sans-serif;color:#0a0a0a;background:var(--c);padding:1px 7px;border-radius:9px}
 .qs{margin:0;padding-left:1.4em;line-height:1.9}
 .qs+p{color:var(--mute);font-size:14.5px}
@@ -82,9 +88,9 @@ h2{margin:0 0 8px;font:700 clamp(22px,3vw,28px)/1.25 "Noto Sans SC",sans-serif}
 <div class="wrap">
 <header>
 <h1>生活系统<small>SCALE MAP</small></h1>
-<p class="lead">你在"不同观测尺度下的材料理解"里写过：<q>生活用品与人体内的生物化学，看似对象不同，其实是从不同尺度理解物质</q>，两者共享"组成、结构、性质、功能"这条理解路径。这张图就照这句话排：左边植物，右边人体，中间是加工和贴着身体的那一层；从上到下是分子、细胞器、细胞、组织、器官、整体。</p>
+<p class="lead">你在"不同观测尺度下的材料理解"里写过：<q>生活用品与人体内的生物化学，看似对象不同，其实是从不同尺度理解物质</q>，两者共享"组成、结构、性质、功能"这条理解路径。这张图就照这句话排：左边植物，右边人体，中间是加工和进入身体的那一层；从上到下是分子、细胞器、细胞、组织、器官、整体。</p>
 <div class="map" id="map"><svg id="g" viewBox="0 0 1400 810" role="img" aria-label="植物与人体按六个尺度排开的关系图，可以点开、拖动"></svg></div>
-<p class="hint">点一个圆看它是什么、由哪些原子组成、连着谁；拖动时连着的圆会被拉着走，松手回到原位。虚线圈是笔记里还没有专门写、这里补的通识。窄屏可以左右滑动图。</p>
+<p class="hint">点一个圆看它是什么、由哪些原子组成、连着谁，再点「读这一段」到它在笔记里的位置；拖动时连着的圆会被拉着走，松手回到原位。虚线圈是笔记里还没有专门写、这里补的通识。窄屏可以左右滑动图。</p>
 </header>
 
 <section id="mirror">
@@ -211,9 +217,21 @@ h2{margin:0 0 8px;font:700 clamp(22px,3vw,28px)/1.25 "Noto Sans SC",sans-serif}
 </section>
 
 <section id="pages">
-<h2>讲解页</h2>
-<p class="sub">原来的 14 篇讲解页都在这里，内容没动；后面的色块是它在大图里落到了哪几层。</p>
+<h2>按层读</h2>
+<p class="sub">笔记按大图的六层排，每层一页，页里再按植物、加工与进入、人体三列，一个圆一段。</p>
 <ul class="pages" id="pl"></ul>
+</section>
+
+<section id="method">
+<h2>看东西的方法</h2>
+<p class="sub">这两样不是身体的一层，是读上面每一段时用的尺子。</p>
+<ol class="qs">
+<li>这是机制假说、检测结果，还是已经证实的临床获益？</li>
+<li>相关检测或诊断标准是否可靠，结果会不会改变处理？</li>
+<li>干预是否有可说明的获益、风险、成本与替代方案？</li>
+<li>是否用可观察的健康结局跟进，而不是只用”排毒””平衡”或通路变化来证明有效？</li>
+</ol>
+<p>体态报告和体脂秤给的都是估算，误差内的小差不当真，留几项大的原始数值复测，两次一致才算真实特征。全文在<a href="notes/method.html#evidence">证据四问</a>和<a href="notes/method.html#measure">体测</a>。</p>
 </section>
 
 
@@ -294,16 +312,15 @@ function open(id){const n=by[id];if(!n)return;sel=n;hl(n);
  dw.style.setProperty('--c',BANDC[n.band]);
  dc.innerHTML=`<div class="tg">${SIDE[n.s]} · ${BANDN[n.band]}</div><h3>${esc(n.n)}</h3>${show?`<p class="f">${esc(show)}</p>`:''}${n.f?dots(n.f):''}
  <p class="core">${esc(n.c)}</p>${n.g?'<p class="gx">笔记里还没有专门写这一格，这里补的是通识。</p>':''}
- ${rel?`<div class="rel">${rel}</div>`:''}${n.pg.length?`<p class="pg">讲解页：${n.pg.map(p=>`<a href="notes/${p}.html">${esc(D.PAGES[p])}</a>`).join('')}</p>`:''}`;
+ ${rel?`<div class="rel">${rel}</div>`:''}<p class="pg"><a href="notes/${n.band}.html#${n.id}">读这一段 →</a></p>`;
  dw.hidden=false;document.querySelectorAll('#cells .org').forEach(o=>o.classList.toggle('on',o.dataset.node===id))}
 dc.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)open(b.dataset.go)});
 document.getElementById('x').addEventListener('click',()=>{dw.hidden=true;sel=null;hl(null);document.querySelectorAll('#cells .org.on').forEach(o=>o.classList.remove('on'))});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!dw.hidden)document.getElementById('x').click()});
 document.querySelectorAll('#cells .org').forEach(o=>{const f=()=>open(o.dataset.node);o.addEventListener('click',f);o.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}})});
-// 讲解页列表
+// 按层读
 const order=['mol','org','cell','tis','sys','all'];
-document.getElementById('pl').innerHTML=Object.keys(D.PAGES).map(p=>{const bs=order.filter(b=>N.some(n=>n.band===b&&n.pg.includes(p)));
- return`<li><a href="notes/${p}.html">${esc(D.PAGES[p])}</a><div class="dots">${bs.map(b=>`<i style="--c:${BANDC[b]}">${BANDN[b]}</i>`).join('')}</div></li>`}).join('');
+document.getElementById('pl').innerHTML=order.map((b,i)=>`<li style="--c:${BANDC[b]}"><a href="notes/${b}.html">${i+1}　${BANDN[b]}</a><div class="nl">${N.filter(n=>n.band===b).map(n=>`<a href="notes/${b}.html#${n.id}">${esc(n.n)}</a>`).join('')}</div></li>`).join('');
 }
 </script>
 </body>

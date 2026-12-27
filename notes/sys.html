@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>器官与系统 · 生活系统</title>
+<meta name="claude:search" content="生活系统大图的一层：按植物、加工与进入、人体三列，每个节点一段笔记，点大图里的圆直接跳到这里。">
+<style>
+:root{color-scheme:dark;
+--paper:#0c0b12;--ink:#e9e8f1;--mute:#9a97ad;--faint:#625f75;
+--rule:rgba(233,232,241,.18);--line:rgba(233,232,241,.08);--plane:rgba(255,255,255,.035);
+--g1:rgba(255,255,255,.035);--acc:#b1a6ff;--accfill:#6f5ce8;--accink:#fff;
+--hov:rgba(177,166,255,.10);--glow:rgba(177,166,255,.45);--link:#c3baff;--hin:#7fa8e6;--hbd:#e06d7b;--hfl:#86c9a0}
+:root[data-gn=light]{color-scheme:light;
+--paper:#f6f5f9;--ink:#17151f;--mute:#5f5c6f;--faint:#a19eb0;
+--rule:rgba(23,21,31,.22);--line:rgba(23,21,31,.09);--plane:rgba(23,21,31,.035);
+--g1:rgba(40,30,90,.06);--acc:#5a48d8;--accfill:#6a58e6;
+--hov:rgba(106,88,230,.09);--glow:transparent;--link:#4a3ac9;--hin:#2f6fc0;--hbd:#c0303f;--hfl:#2f8a55}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--paper);scroll-padding-top:60px}
+html body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans","Noto Sans CJK SC","Source Han Sans SC","Microsoft YaHei","Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+code{font-family:ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;font-size:.86em;background:var(--plane);padding:.1em .3em;overflow-wrap:anywhere}
+pre{overflow-x:auto;background:var(--plane);padding:14px 16px;line-height:1.55;border-left:1px solid var(--rule)}
+pre code{background:none;padding:0;font-size:13.5px;overflow-wrap:normal}
+mark{background:none;color:var(--acc);font-weight:600;text-shadow:0 0 14px var(--glow)}
+.mono{font-family:ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace}
+.lbl{font:500 11px/1.4 ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{display:flex;align-items:center;gap:18px;padding:12px 0;font-size:14px}
+.bar a{color:var(--ink);text-decoration:none}
+.bar a:hover{color:var(--acc)}
+.bar .sp{flex:1}
+.bar .dim{color:var(--mute)}
+.thm{font:11px ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;letter-spacing:.12em;padding:4px 9px;border:1px solid var(--line);background:none;color:var(--mute);cursor:pointer}
+.thm:hover{color:var(--acc);border-color:var(--acc)}
+/* 四角折线 */
+.box{position:relative;padding:20px 22px}
+.box::before,.box::after{content:"";position:absolute;inset:0;pointer-events:none;background-repeat:no-repeat;
+--c:var(--rule)}
+.box::before{background:linear-gradient(var(--c),var(--c)) top left/12px 1px,linear-gradient(var(--c),var(--c)) top left/1px 12px,
+linear-gradient(var(--c),var(--c)) top right/12px 1px,linear-gradient(var(--c),var(--c)) top right/1px 12px;background-repeat:no-repeat}
+.box::after{background:linear-gradient(var(--c),var(--c)) bottom left/12px 1px,linear-gradient(var(--c),var(--c)) bottom left/1px 12px,
+linear-gradient(var(--c),var(--c)) bottom right/12px 1px,linear-gradient(var(--c),var(--c)) bottom right/1px 12px;background-repeat:no-repeat}
+.tag{position:absolute;top:-9px;left:20px;background:var(--accfill);color:var(--accink);padding:0 6px;font:600 10.5px/18px ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;letter-spacing:.14em}
+
+.col{max-width:720px;margin:0 auto;padding:0 22px}
+.top{padding:64px 0 8px}
+.top .lbl b{color:var(--acc);font-weight:600;text-shadow:0 0 12px var(--glow)}
+h1{font-size:clamp(28px,4.6vw,40px);line-height:1.2;margin:14px 0 0;font-weight:700;letter-spacing:-.005em}
+article{padding:4px 0 32px}
+article>p:first-child{font-size:18.5px;line-height:1.75;margin:30px 0 12px;padding:2px 0 2px 18px;border-left:1px solid var(--acc)}
+h2{font-size:21px;line-height:1.35;margin:2.6em 0 .7em;padding-top:18px;border-top:1px solid var(--line);position:relative}
+h2::before{content:"";position:absolute;top:-1px;left:0;width:28px;height:1px;background:var(--acc);box-shadow:0 0 8px var(--glow)}
+h3{font-size:17.5px;margin:1.8em 0 .5em}
+table{border-collapse:collapse;font-size:14.5px;line-height:1.55;width:100%}
+.tw{overflow-x:auto;margin:1.4em 0}
+th,td{border-bottom:1px solid var(--line);padding:8px 12px 8px 0;text-align:start;vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px;border-bottom:1px solid var(--rule)}
+blockquote{margin:1.4em 0;padding:0 0 0 16px;border-left:1px solid var(--rule);color:var(--mute)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:28px 0 72px;border-top:1px solid var(--line);font-size:15px}
+.pn a{color:var(--ink);text-decoration:none;display:block}
+.pn a:hover{color:var(--acc)}
+.pn span{display:block;font:11px/1.8 ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;letter-spacing:.14em;color:var(--mute)}
+.pn .n{text-align:end}
+figure{margin:2.2em 0}figcaption{font-size:14px;line-height:1.7;color:var(--mute);margin-top:10px}figcaption a{color:var(--acc)}.src{font-size:13.5px;color:var(--mute);border-left:1px solid var(--acc)}figure.orig img{display:block;width:100%;height:auto;background:#fff;border-radius:4px}figure.orig iframe{display:block;width:100%;border:1px solid var(--line);border-radius:4px;background:#fff}.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory}.gal img{flex:0 0 88%;scroll-snap-align:start;border:1px solid var(--line)}
+</style>
+<style>
+.lay{display:flex;flex-wrap:wrap;gap:6px 14px;margin:18px 0 0;font-size:14px}
+.lay a{color:var(--mute);text-decoration:none}.lay a:hover,.lay a.on{color:var(--acc)}
+.toc{margin:26px 0 0;font-size:14.5px;line-height:2}
+.toc div{display:flex;flex-wrap:wrap;gap:2px 12px}
+.toc b{font:500 11px/2.4 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.14em;color:var(--mute);margin-right:6px}
+.toc a{text-decoration:none;color:var(--ink)}.toc a:hover{color:var(--acc)}
+.toc a.thin{color:var(--faint)}
+.colh{margin:3.4em 0 0;font:500 11px/1.4 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.2em;color:var(--acc)}
+section.nd{padding-top:6px}
+section.nd h2{margin-top:2em}
+section.nd .fm{font:600 15px ui-monospace,"JetBrains Mono",Menlo,monospace;color:var(--acc);margin:-.4em 0 .4em}
+section.nd .core{color:var(--ink)}
+section.nd .gx{font-size:13.5px;color:var(--faint);margin-top:-.6em}
+section.nd .rel{font-size:13.5px;color:var(--mute);line-height:1.9;margin-top:1.2em}
+section.nd .rel a{color:var(--mute);text-decoration:none;border-bottom:1px solid var(--line)}
+section.nd .rel a:hover{color:var(--acc)}
+article h3{font-size:16.5px;color:var(--mute);font-weight:600}
+</style>
+<script>try{const s=localStorage.getItem("gn-mode");if(s)document.documentElement.dataset.gn=s}catch(e){}</script>
+</head>
+<body>
+<nav class="bar"><div class="col in"><a href="../index.html">生活系统大图</a><span class="sp"></span><a href="tis.html" aria-label="上一层">←</a><span class="dim">第 5 层 · 器官与系统</span><a href="all.html" aria-label="下一层">→</a><button class="thm" type="button" onclick="const r=document.documentElement,n=r.dataset.gn==='light'?'dark':'light';r.dataset.gn=n;try{localStorage.setItem('gn-mode',n)}catch(e){}">亮 / 暗</button></div></nav>
+<main class="col">
+<div class="top"><div class="lbl">第 5 层 · 器官与系统</div><h1>器官与系统</h1><div class="lay"><a href="mol.html">分子</a><a href="org.html">细胞器与分子机器</a><a href="cell.html">细胞</a><a href="tis.html">组织</a><a href="sys.html" class=on>器官与系统</a><a href="all.html">整体与生活</a><a href="method.html">方法</a></div></div>
+<div class="toc"><div><b>植物</b><a href="#pleaf" class=thin>绿叶菜</a><a href="#pfruit" class=thin>果实</a><a href="#proot" class=thin>根与茎</a><a href="#pseed">种子</a><a href="#pmush" class=thin>蘑菇</a></div><div><b>人体</b><a href="#hdig" class=thin>消化吸收</a><a href="#hliv" class=thin>肝</a><a href="#hkid" class=thin>肾</a><a href="#hene">供能三通道</a><a href="#hmot" class=thin>运动系统</a><a href="#hhpa">压力轴</a><a href="#hscn" class=thin>节律中枢</a></div></div><article><div class="colh">植物</div>
+<section class="nd" id="pleaf"><h2>绿叶菜</h2><p class="core">直接晒太阳、自由基多，所以密集合成维C、维K、叶酸、类胡萝卜素；草酸也多。</p>
+<p class="rel">连着：<a href="tis.html#pmeso">叶肉</a>（叶片）、<a href="tis.html#pvasc">维管束</a>（铁运到叶）、<a href="mol.html#hfol">叶酸</a>（叶里多）、<a href="cell.html#pdiff">分化</a>（为了生存）</p></section>
+<section class="nd" id="pfruit"><h2>果实</h2><p class="core">包种子的诱饵：大量水分和糖，矿物质和纤维被稀释。番茄、南瓜这类果实又是有色体营养的主力。</p>
+<p class="rel">连着：<a href="org.html#pchro">有色体</a>（番茄胡萝卜）、<a href="org.html#pvac">液泡</a>（糖水）、<a href="cell.html#pdiff">分化</a>（为了好吃）</p></section>
+<section class="nd" id="proot"><h2>根与茎</h2><p class="core">离土壤近，先拿到水和矿物质，是植物的骨架。</p>
+<p class="rel">连着：<a href="tis.html#pvasc">维管束</a>（根往上送）、<a href="tis.html#psup">支撑组织</a>（纤维骨架）</p></section>
+<section class="nd" id="pseed"><h2>种子</h2><p class="core">米、豆、坚果、咖啡豆都是种子：淀粉体、油体、蛋白体，加上保护自己的植酸。红豆要浸泡，糙米植酸多。</p>
+<p>主食现在是杜兰小麦意面，按每天 200 g 干面算。全麦意面值不值得换，按”小肠最终吸收了多少”来算，差距比标签上小得多，有几项几乎归零（吸收率取文献中的常见范围，个体差异和产品差异都很大，只看量级）：</p>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>营养素</th>
+<th>普通意面 摄入→吸收</th>
+<th>全麦意面 摄入→吸收</th>
+<th>吸收差</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>镁</td>
+<td>110 mg × ~35% ≈ 38 mg</td>
+<td>280 mg × ~25% ≈ 70 mg</td>
+<td>+约 30 mg</td>
+</tr>
+<tr class="even">
+<td>锌</td>
+<td>3 mg × ~30% ≈ 0.9 mg</td>
+<td>6 mg × ~15% ≈ 0.9 mg</td>
+<td>≈ 0</td>
+</tr>
+<tr class="odd">
+<td>铁</td>
+<td>2.8 mg × ~7% ≈ 0.2 mg</td>
+<td>7 mg × ~3% ≈ 0.2 mg</td>
+<td>≈ 0</td>
+</tr>
+<tr class="even">
+<td>维生素B1</td>
+<td>0.4 mg，吸收良好</td>
+<td>0.9 mg，吸收良好</td>
+<td>+约 0.4 mg</td>
+</tr>
+<tr class="odd">
+<td>B6、烟酸、叶酸</td>
+<td>—</td>
+<td>全麦高约 1.5–3 倍</td>
+<td>有实际差距</td>
+</tr>
+<tr class="even">
+<td>淀粉、蛋白质</td>
+<td>基本相同</td>
+<td>略少，蛋白消化率略低</td>
+<td>可忽略</td>
+</tr>
+</tbody>
+</table></div>
+<p>锌和铁基本被植酸抵消：植酸和锌的摩尔比超过 15 时，锌吸收率会落到约 15% 这一档，全麦正好在这个区间；精制面植酸少，吸收率能到 30% 左右。含量翻倍、吸收率减半，结果差不多（之前估的”全麦能多吸收 0.5–1 mg 锌”说多了，实际接近零）。更麻烦的是，植酸还会拖累同一餐里其它食物的锌和铁，比如沙丁鱼。镁有真实收益，但没那么大，吸收后大约多 30 mg（之前估的是 50 mg）。B 族维生素是最可靠的差距：B1、B6、烟酸不受植酸影响，全麦多出来的基本都能吸收，B1 多出来约 0.4 mg，相当于成年男性推荐量的三成左右；不过日本的猪肉、纳豆、糙米都是 B1 的好来源，也不难补。纤维本来就不在小肠吸收，按”小肠吸收”的口径这一项是零，它的作用在于延缓糖的吸收，以及到大肠后被菌群发酵成短链脂肪酸，要另外算。</p>
+<p>结论原话：“以小肠吸收衡量，200 g 全麦意面每天真正多给你的是约 30 mg 镁 + 一些 B 族维生素，锌和铁几乎没有。花三倍价钱买这些不划算，用一盒纳豆（镁、B 族、蛋白质都有）或者偶尔吃点猪肉就能覆盖。”</p>
+<p>糙米要看发芽没有。催芽时胚芽长出 0.5 到 1 毫米，糙米中的游离氨基酸会大幅增加，其中 GABA（γ-氨基丁酸）是一种抑制性神经递质，有助于调节副交感神经，辅助放松神经、改善睡眠质量与稳定血压（吃进去的 GABA 能起多大作用，待查）。普通糙米中的植酸会与矿物质结合、阻碍吸收；发芽激活了内源性植酸酶，植酸被降解，原本结合的钙、镁、铁、锌转化为易吸收的游离态。糙米内部的酶在发芽时会部分分解粗纤维和顽固淀粉，使米糠层破裂软化，降低对胃肠道的刺激，减少胀气并提升消化吸收率。发芽糙米保留了完整膳食纤维，部分淀粉转化为抗性淀粉，生糖速度更平稳，饱腹感更长。和控糖那段连起来看：同样是糙米，发芽这一步正好把胃肠负担那一头减轻了。</p>
+<p class="rel">连着：<a href="org.html#pamy">淀粉体</a>（主食）、<a href="org.html#poil">油体与蛋白体</a>（豆和坚果）、<a href="mol.html#pcaf">咖啡因</a>（咖啡豆）、<a href="cell.html#bfer">发酵</a>（纳豆）</p></section>
+<section class="nd" id="pmush"><h2>蘑菇</h2><p class="core">真菌的子实体，麦角硫因的主要来源。</p>
+<p class="rel">连着：<a href="mol.html#perg">麦角硫因</a>（富含）</p></section>
+<div class="colh">人体</div>
+<section class="nd" id="hdig"><h2>消化吸收</h2><p class="core">把食物拆成葡萄糖、氨基酸、脂肪酸、离子和维生素，再一个个过转运蛋白。</p>
+<p class="rel">连着：<a href="mol.html#bacr">丙烯酰胺</a>（吃进去）、<a href="mol.html#bbap">苯并[a]芘</a>（吃进去，也吸进去）、<a href="all.html#bday">每日摄入</a>（吃多少）、<a href="tis.html#hgut">肠道</a>（小肠吸收）、<a href="sys.html#hliv">肝</a>（加工）</p></section>
+<section class="nd" id="hliv"><h2>肝</h2><p class="core">色氨酸九成以上在这里走犬尿氨酸途径；维D 在这里加上第一个羟基。</p>
+<p class="rel">连着：<a href="mol.html#htrp">色氨酸</a>（九成走犬尿氨酸）、<a href="mol.html#hcort">皮质醇</a>（诱导截流）、<a href="mol.html#hvd">维生素D3</a>（加羟基）、<a href="sys.html#hdig">消化吸收</a>（加工）</p></section>
+<section class="nd" id="hkid"><h2>肾</h2><p class="core">排尿酸、草酸，浓度越过溶解度就析出结石；维D 的第二个羟基在这里加。</p>
+<p class="rel">连着：<a href="mol.html#hcox">草酸钙</a>（结石）、<a href="mol.html#hura">尿酸</a>（析出）、<a href="mol.html#hvd">维生素D3</a>（再加羟基）</p></section>
+<section class="nd" id="hene"><h2>供能三通道</h2><p class="core">磷酸肌酸、无氧糖酵解、有氧，三条按时间接力。</p>
+<p>肌肉有三个按时间尺度排开的供能通道：磷酸肌酸约撑 10 秒，无氧糖酵解撑 1–2 分钟（产乳酸），之后主要靠有氧线（这些秒数是常见估值）。</p>
+<p class="rel">连着：<a href="all.html#bday">每日摄入</a>（能量消耗）、<a href="mol.html#hpcr">磷酸肌酸</a>（约 10 秒）、<a href="mol.html#hlac">乳酸</a>（1–2 分钟）、<a href="mol.html#hatp">ATP</a>（三条都为它）、<a href="all.html#htrain">训练与恢复</a>（供能）</p></section>
+<section class="nd" id="hmot"><h2>运动系统</h2><p class="core">骨骼肌拉着骨，神经下指令。</p>
+<p class="rel">连着：<a href="tis.html#hmus">骨骼肌</a>（拉骨）、<a href="tis.html#hbone">骨</a>（支架）、<a href="tis.html#hnerv">神经组织</a>（下指令）、<a href="all.html#htrain">训练与恢复</a>（输出）</p></section>
+<section class="nd" id="hhpa"><h2>压力轴</h2><p class="core">快轴是交感神经和肾上腺素，秒级；慢轴是下丘脑—垂体—肾上腺，出皮质醇。</p>
+<pre class="txt"><code>stress -&gt; SAM 轴 (秒级)          -&gt; 肾上腺素、去甲肾上腺素
+       -&gt; HPA 轴 (分钟到小时级)  -&gt; 皮质醇                     # 清晨最高，入睡前最低</code></pre>
+<p>压力反应分成两条速度：</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>轴</th>
+<th>响应速度</th>
+<th>产物</th>
+<th>功能</th>
+<th>特点</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>SAM 轴（交感—肾上腺髓质轴）</td>
+<td>极快，秒级</td>
+<td>肾上腺素（还有去甲肾上腺素）</td>
+<td>处理急性威胁，“战斗或逃跑”：提高心率、扩张气管、迅速动员能量</td>
+<td>神经电信号直接驱动，爆发力强但持续时间短</td>
+</tr>
+<tr class="even">
+<td>HPA 轴（下丘脑—垂体—肾上腺轴）</td>
+<td>较慢，分钟到小时级</td>
+<td>皮质醇</td>
+<td>处理持续压力：调节代谢、抑制炎症、维持长期能量供应</td>
+<td>多级激素级联，有显著的昼夜节律</td>
+</tr>
+</tbody>
+</table></div>
+<p>HPA 轴的级联过程中还产生 β-内啡肽（天然止痛剂，提高痛阈）、DHEA（拮抗皮质醇的组织分解作用）、抗利尿激素 AVP（调节血压与体液平衡）、促黑素细胞激素 MSH（调节色素代谢）。</p>
+<p>原文：长期久坐加胸式浅呼吸，结果是高皮质醇、低肾上腺素。原理是浅呼吸让迷走神经张力下降、HPA 轴持续低频激活，缺乏剧烈运动让 SAM 轴没有爆发输出；表现为”累而睡不着”、腹部脂肪堆积、慢性疲劳。正常深呼吸需要横膈膜大幅下沉，横膈膜上分布着大量迷走神经纤维，它是副交感神经（负责放松）的”总开关”；久坐时腹部受压、呼吸变浅，迷走神经无法被有效激活，皮质醇的”刹车”就失灵了。快而浅的胸式呼吸往往是过度通气，血液中二氧化碳反而偏低（低碳酸血症），引起头晕、手麻、心慌，进一步触发杏仁核，陷入”焦虑—浅呼吸—更多皮质醇”的恶性循环。</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>状态</th>
+<th>呼吸方式</th>
+<th>神经系统</th>
+<th>激素表现</th>
+<th>长期结果</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>久坐应激</td>
+<td>浅、促、胸式</td>
+<td>交感神经持续微弱激活</td>
+<td>皮质醇↑↑ 肾上腺素↓</td>
+<td>腹部肥胖、失眠、慢性疲劳</td>
+</tr>
+<tr class="even">
+<td>理想平衡</td>
+<td>深、缓、腹式</td>
+<td>交感 / 副交感灵活切换</td>
+<td>节律性分泌</td>
+<td>情绪稳定、免疫力强、精力充沛</td>
+</tr>
+</tbody>
+</table></div>
+<p>审核：过度通气让二氧化碳偏低、引起头晕手麻，是站得住的生理。但”久坐浅呼吸 = 高皮质醇低肾上腺素”是一个推测的图景，单凭疲劳、睡不着、久坐或呼吸方式，判断不了皮质醇是高是低；皮质醇本身就随睡眠、疾病、药物和压力变化，真怀疑内分泌问题要靠检查。</p>
+<p>做法：</p>
+<ul>
+<li>呼吸：0.1 Hz 呼吸法（每分钟 6 次），延长呼气；4-7-8 呼吸法（吸气 4 秒，憋气 7 秒，呼气 8 秒），原文说”长呼气是降低皮质醇最快的人为干预手段”（待查）；横膈膜呼吸，坐着时保持脊柱中立，吸气时腹部鼓起而不是胸腔隆起。</li>
+<li>打断久坐：每隔 45 分钟站起来活动 3 分钟，不需要产生大量肾上腺素，但可以告诉大脑”危机已解除”；冷水洗脸、洗手，寒冷刺激皮肤受体触发迷走神经反射。</li>
+<li>光线：醒来后 1 小时内接触自然光，晨起接触 10,000 lux 以上强光，设定皮质醇的”早晨峰值”，保证它深夜能准时降下来；晚上减少蓝光。</li>
+<li>营养：镁能抑制过度的 HPA 轴活动；Omega-3 帮助大脑抑制促肾上腺皮质激素释放因子（CRF）的产生。</li>
+<li>运动：45–60 分钟中高强度阻力训练，利用急性应激提高受体敏感度、降低基线皮质醇。</li>
+</ul>
+<p>审核：这些做法本身代价都很低，问题出在承诺上。呼吸训练、运动和光照不能保证把某种激素调到特定水平，镁和 Omega-3 那两条的机制是从研究里摘出来的单句，效果大小待查。把它们当作”让节律清楚一点的习惯”来做，比当作”降皮质醇的开关”更准确。</p>
+<p class="rel">连着：<a href="mol.html#hcort">皮质醇</a>（慢轴终端）、<a href="tis.html#hnerv">神经组织</a>（上游）、<a href="all.html#hsleep">睡眠</a>（压力）</p></section>
+<section class="nd" id="hscn"><h2>节律中枢</h2><p class="core">视交叉上核是主时钟，白天的光给它对表；夜里它让松果体放褪黑素。</p>
+<p class="rel">连着：<a href="all.html#bsun">日光</a>（对表）、<a href="mol.html#hmel">褪黑素</a>（松果体夜里放）、<a href="tis.html#hnerv">神经组织</a>（主时钟）、<a href="all.html#hsleep">睡眠</a>（节律）</p></section></article>
+<nav class="pn"><a href="tis.html"><span>←</span>组织</a><a class="n" href="all.html"><span>→</span>整体与生活</a></nav>
+</main>
+</body>
+</html>

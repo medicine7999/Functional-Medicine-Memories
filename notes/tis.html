@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>组织 · 生活系统</title>
+<meta name="claude:search" content="生活系统大图的一层：按植物、加工与进入、人体三列，每个节点一段笔记，点大图里的圆直接跳到这里。">
+<style>
+:root{color-scheme:dark;
+--paper:#0c0b12;--ink:#e9e8f1;--mute:#9a97ad;--faint:#625f75;
+--rule:rgba(233,232,241,.18);--line:rgba(233,232,241,.08);--plane:rgba(255,255,255,.035);
+--g1:rgba(255,255,255,.035);--acc:#b1a6ff;--accfill:#6f5ce8;--accink:#fff;
+--hov:rgba(177,166,255,.10);--glow:rgba(177,166,255,.45);--link:#c3baff;--hin:#7fa8e6;--hbd:#e06d7b;--hfl:#86c9a0}
+:root[data-gn=light]{color-scheme:light;
+--paper:#f6f5f9;--ink:#17151f;--mute:#5f5c6f;--faint:#a19eb0;
+--rule:rgba(23,21,31,.22);--line:rgba(23,21,31,.09);--plane:rgba(23,21,31,.035);
+--g1:rgba(40,30,90,.06);--acc:#5a48d8;--accfill:#6a58e6;
+--hov:rgba(106,88,230,.09);--glow:transparent;--link:#4a3ac9;--hin:#2f6fc0;--hbd:#c0303f;--hfl:#2f8a55}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--paper);scroll-padding-top:60px}
+html body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans","Noto Sans CJK SC","Source Han Sans SC","Microsoft YaHei","Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+code{font-family:ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;font-size:.86em;background:var(--plane);padding:.1em .3em;overflow-wrap:anywhere}
+pre{overflow-x:auto;background:var(--plane);padding:14px 16px;line-height:1.55;border-left:1px solid var(--rule)}
+pre code{background:none;padding:0;font-size:13.5px;overflow-wrap:normal}
+mark{background:none;color:var(--acc);font-weight:600;text-shadow:0 0 14px var(--glow)}
+.mono{font-family:ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace}
+.lbl{font:500 11px/1.4 ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{display:flex;align-items:center;gap:18px;padding:12px 0;font-size:14px}
+.bar a{color:var(--ink);text-decoration:none}
+.bar a:hover{color:var(--acc)}
+.bar .sp{flex:1}
+.bar .dim{color:var(--mute)}
+.thm{font:11px ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;letter-spacing:.12em;padding:4px 9px;border:1px solid var(--line);background:none;color:var(--mute);cursor:pointer}
+.thm:hover{color:var(--acc);border-color:var(--acc)}
+/* 四角折线 */
+.box{position:relative;padding:20px 22px}
+.box::before,.box::after{content:"";position:absolute;inset:0;pointer-events:none;background-repeat:no-repeat;
+--c:var(--rule)}
+.box::before{background:linear-gradient(var(--c),var(--c)) top left/12px 1px,linear-gradient(var(--c),var(--c)) top left/1px 12px,
+linear-gradient(var(--c),var(--c)) top right/12px 1px,linear-gradient(var(--c),var(--c)) top right/1px 12px;background-repeat:no-repeat}
+.box::after{background:linear-gradient(var(--c),var(--c)) bottom left/12px 1px,linear-gradient(var(--c),var(--c)) bottom left/1px 12px,
+linear-gradient(var(--c),var(--c)) bottom right/12px 1px,linear-gradient(var(--c),var(--c)) bottom right/1px 12px;background-repeat:no-repeat}
+.tag{position:absolute;top:-9px;left:20px;background:var(--accfill);color:var(--accink);padding:0 6px;font:600 10.5px/18px ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;letter-spacing:.14em}
+
+.col{max-width:720px;margin:0 auto;padding:0 22px}
+.top{padding:64px 0 8px}
+.top .lbl b{color:var(--acc);font-weight:600;text-shadow:0 0 12px var(--glow)}
+h1{font-size:clamp(28px,4.6vw,40px);line-height:1.2;margin:14px 0 0;font-weight:700;letter-spacing:-.005em}
+article{padding:4px 0 32px}
+article>p:first-child{font-size:18.5px;line-height:1.75;margin:30px 0 12px;padding:2px 0 2px 18px;border-left:1px solid var(--acc)}
+h2{font-size:21px;line-height:1.35;margin:2.6em 0 .7em;padding-top:18px;border-top:1px solid var(--line);position:relative}
+h2::before{content:"";position:absolute;top:-1px;left:0;width:28px;height:1px;background:var(--acc);box-shadow:0 0 8px var(--glow)}
+h3{font-size:17.5px;margin:1.8em 0 .5em}
+table{border-collapse:collapse;font-size:14.5px;line-height:1.55;width:100%}
+.tw{overflow-x:auto;margin:1.4em 0}
+th,td{border-bottom:1px solid var(--line);padding:8px 12px 8px 0;text-align:start;vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px;border-bottom:1px solid var(--rule)}
+blockquote{margin:1.4em 0;padding:0 0 0 16px;border-left:1px solid var(--rule);color:var(--mute)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:28px 0 72px;border-top:1px solid var(--line);font-size:15px}
+.pn a{color:var(--ink);text-decoration:none;display:block}
+.pn a:hover{color:var(--acc)}
+.pn span{display:block;font:11px/1.8 ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;letter-spacing:.14em;color:var(--mute)}
+.pn .n{text-align:end}
+figure{margin:2.2em 0}figcaption{font-size:14px;line-height:1.7;color:var(--mute);margin-top:10px}figcaption a{color:var(--acc)}.src{font-size:13.5px;color:var(--mute);border-left:1px solid var(--acc)}figure.orig img{display:block;width:100%;height:auto;background:#fff;border-radius:4px}figure.orig iframe{display:block;width:100%;border:1px solid var(--line);border-radius:4px;background:#fff}.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory}.gal img{flex:0 0 88%;scroll-snap-align:start;border:1px solid var(--line)}
+</style>
+<style>
+.lay{display:flex;flex-wrap:wrap;gap:6px 14px;margin:18px 0 0;font-size:14px}
+.lay a{color:var(--mute);text-decoration:none}.lay a:hover,.lay a.on{color:var(--acc)}
+.toc{margin:26px 0 0;font-size:14.5px;line-height:2}
+.toc div{display:flex;flex-wrap:wrap;gap:2px 12px}
+.toc b{font:500 11px/2.4 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.14em;color:var(--mute);margin-right:6px}
+.toc a{text-decoration:none;color:var(--ink)}.toc a:hover{color:var(--acc)}
+.toc a.thin{color:var(--faint)}
+.colh{margin:3.4em 0 0;font:500 11px/1.4 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.2em;color:var(--acc)}
+section.nd{padding-top:6px}
+section.nd h2{margin-top:2em}
+section.nd .fm{font:600 15px ui-monospace,"JetBrains Mono",Menlo,monospace;color:var(--acc);margin:-.4em 0 .4em}
+section.nd .core{color:var(--ink)}
+section.nd .gx{font-size:13.5px;color:var(--faint);margin-top:-.6em}
+section.nd .rel{font-size:13.5px;color:var(--mute);line-height:1.9;margin-top:1.2em}
+section.nd .rel a{color:var(--mute);text-decoration:none;border-bottom:1px solid var(--line)}
+section.nd .rel a:hover{color:var(--acc)}
+article h3{font-size:16.5px;color:var(--mute);font-weight:600}
+</style>
+<script>try{const s=localStorage.getItem("gn-mode");if(s)document.documentElement.dataset.gn=s}catch(e){}</script>
+</head>
+<body>
+<nav class="bar"><div class="col in"><a href="../index.html">生活系统大图</a><span class="sp"></span><a href="cell.html" aria-label="上一层">←</a><span class="dim">第 4 层 · 组织</span><a href="sys.html" aria-label="下一层">→</a><button class="thm" type="button" onclick="const r=document.documentElement,n=r.dataset.gn==='light'?'dark':'light';r.dataset.gn=n;try{localStorage.setItem('gn-mode',n)}catch(e){}">亮 / 暗</button></div></nav>
+<main class="col">
+<div class="top"><div class="lbl">第 4 层 · 组织</div><h1>组织</h1><div class="lay"><a href="mol.html">分子</a><a href="org.html">细胞器与分子机器</a><a href="cell.html">细胞</a><a href="tis.html" class=on>组织</a><a href="sys.html">器官与系统</a><a href="all.html">整体与生活</a><a href="method.html">方法</a></div></div>
+<div class="toc"><div><b>植物</b><a href="#pmeso" class=thin>叶肉</a><a href="#pvasc">维管束</a><a href="#psup" class=thin>支撑组织</a></div><div><b>加工与进入</b><a href="#bdry">高温干热</a></div><div><b>人体</b><a href="#hgut">肠道</a><a href="#hmus">骨骼肌</a><a href="#hbone" class=thin>骨</a><a href="#htee">牙与牙菌斑</a><a href="#hskin">皮肤与头皮</a><a href="#hnerv" class=thin>神经组织</a></div></div><article><div class="colh">植物</div>
+<section class="nd" id="pmeso"><h2>叶肉</h2><p class="core">叶片里密排着含叶绿体的细胞，光合作用集中在这里，也是绿叶菜营养最密的地方。</p><p class="gx">笔记里还没有专门写这一格，这是通识。</p>
+<p class="rel">连着：<a href="org.html#pchlo">叶绿体</a>（集中在）、<a href="sys.html#pleaf">绿叶菜</a>（叶片）</p></section>
+<section class="nd" id="pvasc"><h2>维管束</h2><p class="core">植物的输送管：水和矿物质从根往上走，糖从叶往下走。菠菜根系采到的铁就沿它运到叶片。</p>
+<p>菠菜的铁：“铁是无机矿物质，没有任何生物能自己合成铁元素。”菠菜的根系在缺铁或特定土壤环境中会向土壤分泌酸性物质和螯合剂，把原本不溶于水的铁”强行溶解”拉进根系，再经维管束运到叶片，参与叶绿素合成所需的关键酶。“所以铁不是合成的，而是高效采集的。”菠菜的铁是非血红素铁，同时含大量草酸，实际吸收率低。</p>
+<p class="rel">连着：<a href="sys.html#proot">根与茎</a>（根往上送）、<a href="sys.html#pleaf">绿叶菜</a>（铁运到叶）、<a href="mol.html#bfe">铁</a>（菠菜根系采铁）</p></section>
+<section class="nd" id="psup"><h2>支撑组织</h2><p class="core">根和茎靠大量纤维素、半纤维素撑住身体，所以根茎类纤维多。</p>
+<p class="rel">连着：<a href="org.html#pwall">细胞壁</a>（加厚）、<a href="sys.html#proot">根与茎</a>（纤维骨架）</p></section>
+<div class="colh">加工与进入</div>
+<section class="nd" id="bdry"><h2>高温干热</h2><p class="core">约 120°C 以上、表面变干时的焦化链：丙烯酰胺、杂环胺、多环芳烃、醛类。原则：不产生油烟，也不把食物烤焦。</p>
+<p>核心原则：“不产生油烟，也不把食物烤焦。”有害的不是”油”或”某种锅”本身，而是这条链：高温 → 化学反应 → 有害产物 → 进入身体 → 损伤；烹饪方式只是触发第一步的条件，而水把温度锁在约 100°C、表面不干，链条在第一步就断了。</p>
+<pre class="txt"><code>heat(食物, T &gt; 约120°C, 表面变干) -&gt; 有害产物
+有害产物 -&gt; 吃进去(消化道吸收入血) / 吸进去(直接进肺) -&gt; 损伤</code></pre>
+<p>约 120°C 是常见的近似值，意思是焦化反应要的温度明显高过水的沸点。产物按原料分四种：淀粉类（土豆、面包、饼干）加天冬酰胺生成丙烯酰胺，焦黄越深越多；肉、鱼（肌酸加氨基酸）生成杂环胺；脂肪滴到明火或高温面上燃烧、烟熏，生成多环芳烃，附着在食物表面，也进入烟里；油加热到冒烟、反复使用，生成醛类（丙烯醛等）和氧化油脂。</p>
+<p>产生油烟的做法，全部戒除：深炸、半炸、煎、炒（爆炒、干煸）、爆香和炝锅、泼热油、过油和滑油、红烧前的煸炒、明火烤、炭烤、烟熏、烤箱或空气炸锅烤带肥的肉。没有油烟但仍会产生有害产物的：空气炸锅、烤箱、烧烤把淀粉或肉烤到焦黄发黑，同样生成丙烯酰胺（淀粉类）和杂环胺（肉类）。“没油烟不等于没有高温副产物”，所以完整的原则才是”不产生油烟，也不把食物烤焦”。安全范围：水煮、蒸、炖、生食、打浆。</p>
+<p>结论：彻底戒掉这些，营养上几乎没有损失，因为没有哪种营养素必须靠油烟烹饪才能拿到。脂溶性营养的吸收只要同一餐里有脂肪就够了，“坚果加橄榄油已经满足”。能说得上的代价只有两个：少了焦香风味，外食和社交时选择变少，这两条和营养无关。好处很明确：不吸入油烟里的醛类、多环芳烃和细颗粒物，不吃反复加热后氧化的油，热量更好控制，没有烫伤和起火风险，也不用再清理厨房里那层油垢。</p>
+<figure class="f-cooking box"><span class="tag">图 · 有害产物链</span>
+<style>
+.f-cooking{margin:2.2em 0;padding:34px 20px 18px;--vel:#8fe3f5}
+:root[data-gn=light] .f-cooking{--vel:#1f8fb0}
+.f-cooking svg{width:100%;height:auto;display:block;background-image:linear-gradient(var(--g1) 1px,transparent 1px),linear-gradient(90deg,var(--g1) 1px,transparent 1px);background-size:20px 20px;user-select:none;-webkit-user-select:none}
+.f-cooking .ctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
+.f-cooking .ctl i{font:12px ui-monospace,Menlo,Consolas,monospace;font-style:normal;color:var(--mute)}
+.f-cooking button{font:12px ui-monospace,Menlo,Consolas,monospace;padding:7px 11px;min-height:36px;border:1px solid var(--rule);background:none;color:var(--ink);cursor:pointer}
+.f-cooking button:hover{border-color:var(--acc);color:var(--acc)}
+.f-cooking button.main,.f-cooking button.on{background:var(--accfill);border-color:var(--accfill);color:var(--accink)}
+.f-cooking .ro{margin:12px 0 0;font:13px/1.7 ui-monospace,Menlo,Consolas,monospace;color:var(--ink)}
+.f-cooking .ro span{display:block;color:var(--mute)}
+.f-cooking .mono{font:11px ui-monospace,Menlo,Consolas,monospace;fill:var(--mute)}
+.f-cooking .zh{font-size:12px;fill:var(--mute)}
+.f-cooking .sm{font-size:11px;fill:var(--mute)}
+.f-cooking .sym{font:italic 13px Georgia,serif;fill:var(--ink)}
+.f-cooking .tg rect{fill:var(--accfill)}
+.f-cooking .tg text{font:600 10px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.1em;fill:var(--accink)}
+.f-cooking [data-m]{cursor:pointer}
+</style>
+<svg viewBox="0 0 540 360" role="img" aria-label="烹饪有害产物链：上方是 20 到 250 摄氏度的温度轴，中间是高温、化学反应、有害产物、进入身体、损伤五步链条，下方是四种原料和对应产物">
+<defs><pattern id="f-cooking-h" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" style="stroke:var(--hbd);stroke-opacity:.35;stroke-width:1.2"/></pattern></defs>
+<g id="f-cooking-g"></g>
+</svg>
+<div class="ctl"><i>加热方式</i>
+<button data-k="boil">水煮</button><button data-k="steam">蒸</button><button data-k="stew">炖</button><button data-k="fry">油煎</button><button data-k="bake">烤</button><button data-k="fire">明火</button>
+</div>
+<div class="ctl"><i>原料</i>
+<button data-t="0">淀粉</button><button data-t="1">肉、鱼</button><button data-t="2">脂肪滴</button><button data-t="3">油</button>
+<button id="f-cooking-play" class="main">重新加热</button>
+</div>
+<p class="ro" id="f-cooking-ro"></p>
+<figcaption>上面是温度轴，紫色条是食物表面的温度。有水时（水煮、蒸、炖）温度停在约 100°C，表面一直是湿的，链条在第一步就断了；干热时表面先在 100°C 附近把水蒸干，然后才越过约 120°C，按选中的原料亮起对应的产物，再看产物从吃进去还是吸进去进入身体。换加热方式会重新从 20°C 加热；原料可以在按钮或图里的行上点选，油煎时锅里一定有油。升温快慢是示意。</figcaption>
+<script>
+{
+  const F = document.querySelector('.f-cooking');
+  const $ = id => F.querySelector('#f-cooking-' + id);
+  const svg = F.querySelector('svg'), G = $('g');
+  const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const tw = s => { let w = 0; for (const ch of s) w += /[\u3000-\u9fff\uff00-\uffef]/.test(ch) ? 10.5 : 6.4; return w; };
+  const tag = (x, y, s) => '<g class="tg"><rect x="' + x.toFixed(1) + '" y="' + (y - 11) + '" width="' + (tw(s) + 12).toFixed(1) + '" height="16"/><text x="' + (x + 6).toFixed(1) + '" y="' + (y + 1) + '">' + s + '</text></g>';
+
+  /* ---------- 模型（不依赖 DOM） ---------- */
+  const M = {
+    boil: { n: '水煮', w: 1, max: 100 }, steam: { n: '蒸', w: 1, max: 100 }, stew: { n: '炖', w: 1, max: 100 },
+    fry: { n: '油煎', w: 0, max: 180, oil: 1 }, bake: { n: '烤', w: 0, max: 200 }, fire: { n: '明火', w: 0, max: 250 }
+  };
+  const MAT = [
+    { a: '淀粉 + 天冬酰胺', s: '土豆 面包 饼干', p: '丙烯酰胺', c: '>120°C · 表面干' },
+    { a: '肉、鱼', s: '肌酸 + 氨基酸', p: '杂环胺', c: '>120°C · 表面干' },
+    { a: '脂肪滴', s: '滴到明火或高温面', p: '多环芳烃', c: '燃烧 · 烟熏' },
+    { a: '油', s: '加热到冒烟、反复用', p: '醛类与氧化油脂', c: '油冒烟' }
+  ];
+  const S = { m: 'fry', sel: [1, 0, 0, 0], T: 20, dry: 0, ch: 0, t: 0 };
+  const selected = i => S.sel[i] || (i === 3 && M[S.m].oil);
+  function step(dt) {
+    const m = M[S.m], r = 70;
+    if (S.T < 100) S.T = Math.min(100, S.T + r * dt);
+    else if (m.w) { S.T = 100; S.dry = 0; }                       // 水在场：锁在 100°C，表面不干
+    else if (S.dry < 1) { S.dry = Math.min(1, S.dry + dt / 1.6); S.T = 100; } // 先把表面的水蒸干
+    else S.T = Math.min(m.max, S.T + r * dt);
+    if (S.T > 120 && S.dry >= 1) S.ch = Math.min(1, S.ch + dt * (S.T - 120) / 900);
+    S.t += dt;
+  }
+  function state() {
+    const m = M[S.m], hot = S.T > 120 && S.dry >= 1;
+    const on = [hot, hot, !m.w && S.T >= 190, !!m.oil && S.T >= 170].map((v, i) => v && selected(i));
+    const any = on.some(v => v), smoke = on[2] || on[3];
+    let reach, brk = 0, why;
+    if (m.w) { reach = 0; brk = 1; why = '水把温度锁在约 100°C、表面不干，到不了焦化反应要的温度'; }
+    else if (!hot) { reach = 0; why = S.T < 100 ? '升温中' : S.dry < 1 ? '表面还在蒸发水分，温度停在约 100°C' : '表面已干，温度还没越过约 120°C'; }
+    else if (!S.sel.some(v => v) && !m.oil) { reach = 1; brk = 2; why = '没有选原料'; }
+    else if (!any) { reach = 2; brk = 3; why = '选中的原料在这种做法下不生成产物'; }
+    else { reach = 5; }
+    return { hot, on, any, smoke, eat: any, reach, brk, why };
+  }
+  function settle() { S.T = 20; S.dry = 0; S.ch = 0; S.t = 0; for (let k = 0; k < 180; k++) step(0.05); }
+
+  /* ---------- 画面 ---------- */
+  const XL = 60, XR = 500, X = T => XL + (T - 20) / 230 * (XR - XL);
+  function render() {
+    const st = state(), m = M[S.m];
+    let s = '<text class="mono" x="24" y="25">身体流水线</text>';
+    ['输入', '加工', '调控', '输出'].forEach((t, n) => {
+      const x = 172 + n * 76, o = n === 0;
+      s += '<rect x="' + x + '" y="10" width="70" height="20" style="fill:' + (o ? 'var(--accfill)' : 'none') + ';stroke:' + (o ? 'var(--accfill)' : 'var(--rule)') + '"/><text x="' + (x + 35) + '" y="24" text-anchor="middle" style="font-size:12px;fill:' + (o ? 'var(--accink)' : 'var(--mute)') + '">' + t + '</text>';
+    });
+    // 温度轴
+    const x100 = X(100), x120 = X(120), xT = X(S.T);
+    s += '<rect x="' + x120.toFixed(1) + '" y="66" width="' + (XR - x120).toFixed(1) + '" height="14" style="fill:url(#f-cooking-h)"/>';
+    s += '<rect x="' + XL + '" y="68" width="' + (xT - XL).toFixed(1) + '" height="10" style="fill:' + (S.T > 120 ? 'var(--hbd)' : 'var(--acc)') + ';fill-opacity:.75"/>';
+    s += '<rect x="' + XL + '" y="68" width="' + (XR - XL) + '" height="10" style="fill:none;stroke:var(--rule)"/>';
+    s += '<text class="sym" x="' + (XL - 16) + '" y="78">T</text>';
+    [20, 50, 100, 120, 150, 200, 250].forEach(T => {
+      const x = X(T).toFixed(1);
+      s += '<line x1="' + x + '" y1="80" x2="' + x + '" y2="85" style="stroke:var(--rule)"/><text class="mono" x="' + x + '" y="97" text-anchor="middle">' + T + '</text>';
+    });
+    s += '<text class="mono" x="' + XR + '" y="110" text-anchor="end">°C（食物表面）</text>';
+    s += '<line x1="' + x100.toFixed(1) + '" y1="50" x2="' + x100.toFixed(1) + '" y2="80" style="stroke:var(--vel);stroke-width:1.2;stroke-dasharray:3 2"/>';
+    s += '<text x="' + (x100 - 4).toFixed(1) + '" y="56" text-anchor="end" style="font-size:11px;fill:var(--vel)">水在场：锁在约 100°C</text>';
+    s += '<line x1="' + x120.toFixed(1) + '" y1="50" x2="' + x120.toFixed(1) + '" y2="80" style="stroke:var(--hbd);stroke-width:1.2;stroke-dasharray:5 3"/>';
+    s += '<text x="' + (x120 + 4).toFixed(1) + '" y="56" style="font-size:11px;fill:var(--hbd)">约 120°C：焦化反应要的温度</text>';
+    s += '<path d="M' + X(m.max).toFixed(1) + ' 87l-4 7h8z" style="fill:var(--mute)"/>';
+    s += '<circle cx="' + xT.toFixed(1) + '" cy="73" r="6" style="fill:var(--acc);filter:drop-shadow(0 0 3px var(--glow))"/>';
+    // 表面水分 / 焦黄
+    s += '<text class="zh" x="' + XL + '" y="131">表面水分</text><rect x="122" y="121" width="140" height="12" style="fill:none;stroke:var(--rule)"/>';
+    s += '<rect x="122" y="121" width="' + (140 * (1 - S.dry)).toFixed(1) + '" height="12" style="fill:var(--vel);fill-opacity:.55"/>';
+    s += '<text class="zh" x="290" y="131">焦黄</text><rect x="324" y="121" width="140" height="12" style="fill:none;stroke:var(--rule)"/>';
+    s += '<rect x="324" y="121" width="' + (140 * S.ch).toFixed(1) + '" height="12" style="fill:var(--hbd);fill-opacity:.7"/>';
+    s += '<text class="mono" x="470" y="131">' + Math.round(S.ch * 100) + '%</text>';
+    // 链条
+    const NODE = ['高温 >120°C', '化学反应', '有害产物', '进入身体', '损伤'];
+    NODE.forEach((t, i) => {
+      const x = 36 + i * 97, lit = i < st.reach, bk = st.brk === i + 1;
+      s += '<rect x="' + x + '" y="152" width="84" height="28" style="fill:' + (lit ? 'var(--accfill)' : 'none') + ';stroke:' + (bk ? 'var(--hbd)' : lit ? 'var(--accfill)' : 'var(--rule)') + ';stroke-width:' + (bk ? 1.6 : 1) + (bk ? ';stroke-dasharray:4 3' : '') + '"/>';
+      s += '<text x="' + (x + 42) + '" y="170" text-anchor="middle" style="font-size:12px;fill:' + (lit ? 'var(--accink)' : bk ? 'var(--hbd)' : 'var(--mute)') + '">' + t + '</text>';
+      if (i < 4) s += '<path d="M' + (x + 86) + ' 166h8m-4 -3l4 3l-4 3" style="fill:none;stroke:' + (i < st.reach - 1 ? 'var(--acc)' : 'var(--rule)') + '"/>';
+      if (bk) {
+        const cx = x - 6;
+        s += '<path d="M' + (cx - 5) + ' 161l10 10m0 -10l-10 10" style="stroke:var(--hbd);stroke-width:2"/>';
+        s += '<text x="' + (x + 42) + '" y="196" text-anchor="middle" style="font-size:11px;fill:var(--hbd)">在这一步断掉</text>';
+      }
+    });
+    [['吃进去', st.eat && st.reach >= 4, 333], ['吸进去', st.smoke && st.reach >= 4, 378]].forEach(e => {
+      s += '<circle cx="' + e[2] + '" cy="192" r="3.5" style="fill:' + (e[1] ? 'var(--acc)' : 'none') + ';stroke:' + (e[1] ? 'var(--acc)' : 'var(--rule)') + '"/>';
+      s += '<text x="' + (e[2] + 6) + '" y="196" style="font-size:11px;fill:' + (e[1] ? 'var(--ink)' : 'var(--faint)') + '">' + e[0] + '</text>';
+    });
+    // 原料 → 产物
+    s += '<text class="mono" x="36" y="222">原料（点选）</text><text class="mono" x="236" y="222">条件</text><text class="mono" x="330" y="222">产物</text>';
+    MAT.forEach((d, i) => {
+      const y = 230 + i * 28, sel = selected(i), on = st.on[i], forced = i === 3 && m.oil && !S.sel[3];
+      s += '<g data-m="' + i + '"><rect x="36" y="' + y + '" width="192" height="22" style="fill:' + (sel ? 'var(--hov)' : 'transparent') + ';stroke:' + (sel ? 'var(--ink)' : 'var(--line)') + '"/>';
+      s += '<circle cx="47" cy="' + (y + 11) + '" r="3.5" style="fill:' + (sel ? 'var(--ink)' : 'none') + ';stroke:var(--mute)"/>';
+      s += '<text x="56" y="' + (y + 15) + '" style="font-size:12px;fill:' + (sel ? 'var(--ink)' : 'var(--faint)') + '">' + d.a + '</text>';
+      s += '<text x="' + (60 + tw(d.a)) + '" y="' + (y + 15) + '" class="sm"' + (sel ? '' : ' style="fill:var(--faint)"') + '>' + (forced ? '油煎时必在' : d.s) + '</text></g>';
+      s += '<text x="236" y="' + (y + 8) + '" class="sm">' + d.c + '</text>';
+      s += '<path d="M232 ' + (y + 15) + 'H324m-4 -3l4 3l-4 3" style="fill:none;stroke:' + (on ? 'var(--acc)' : 'var(--line)') + '"/>';
+      const op = on ? (i < 2 ? 0.35 + 0.65 * S.ch : 1) : 0;
+      s += '<rect x="330" y="' + y + '" width="178" height="22" style="fill:var(--accfill);fill-opacity:' + op.toFixed(2) + ';stroke:' + (on ? 'var(--accfill)' : 'var(--line)') + '"/>';
+      s += '<text x="340" y="' + (y + 15) + '" style="font-size:12px;fill:' + (on ? 'var(--accink)' : 'var(--faint)') + '">' + d.p + (on && i < 2 ? '（越焦越多）' : '') + '</text>';
+    });
+    s += '<text class="zh" x="36" y="352" style="fill:var(--ink)">核心原则：不产生油烟，也不把食物烤焦</text>';
+    s += '<text class="sym" x="508" y="352" text-anchor="end">heat → product → body</text>';
+    G.innerHTML = s;
+    readout(st);
+  }
+  function readout(st) {
+    const m = M[S.m];
+    const surf = m.w ? '湿（水在场）' : S.dry >= 1 ? '干' : S.dry > 0 ? '正在变干 ' + Math.round(S.dry * 100) + '%' : '湿';
+    let chain;
+    if (st.brk) chain = '链条在第 ' + st.brk + ' 步断掉：' + st.why;
+    else if (st.reach === 0) chain = '链条还没走到第 1 步：' + st.why;
+    else chain = '链条走完 5 步：高温 → 化学反应 → 有害产物 → 进入身体 → 损伤';
+    const prods = MAT.filter((d, i) => st.on[i]).map(d => d.p);
+    const way = [st.eat ? '吃进去' : '', st.smoke ? '吸进去（站在灶边就已经吸入）' : ''].filter(Boolean).join(' + ');
+    const note = m.w ? '安全范围：水煮、蒸、炖、生食、打浆' : st.smoke ? '产生油烟的做法，全部戒除' : S.m === 'fire' ? '明火、炭烤在戒除清单里：选上脂肪滴，看它滴到明火上燃烧、烟熏生成多环芳烃' : S.m === 'bake' ? '没油烟不等于没有高温副产物：烤到焦黄发黑同样生成丙烯酰胺、杂环胺' : '';
+    $('ro').innerHTML = m.n + ' · T = ' + Math.round(S.T) + '°C · 表面' + surf + ' · 焦黄 ' + Math.round(S.ch * 100) + '%' +
+      '<span>' + chain + '</span>' +
+      (prods.length ? '<span>产物：' + prods.join('、') + '；入口：' + way + '</span>' : '') +
+      (note ? '<span>' + note + '</span>' : '');
+  }
+  function ui() {
+    F.querySelectorAll('[data-k]').forEach(b => b.classList.toggle('on', b.dataset.k === S.m));
+    F.querySelectorAll('[data-t]').forEach(b => b.classList.toggle('on', !!selected(+b.dataset.t)));
+    $('play').textContent = playing ? '暂停' : '重新加热';
+  }
+
+  /* ---------- 操作 ---------- */
+  let playing = false, last = 0;
+  function frame(t) {
+    if (!playing) return;
+    const dt = last ? Math.min(0.05, (t - last) / 1000) : 0; last = t;
+    step(dt);
+    if (S.t > 9 || (M[S.m].w && S.t > 3.5)) { playing = false; ui(); }
+    render();
+    if (playing) requestAnimationFrame(frame);
+  }
+  function heat() {
+    S.T = 20; S.dry = 0; S.ch = 0; S.t = 0;
+    if (reduce) { settle(); playing = false; ui(); render(); return; }
+    playing = true; last = 0; ui(); render(); requestAnimationFrame(frame);
+  }
+  F.querySelectorAll('[data-k]').forEach(b => { b.onclick = () => { S.m = b.dataset.k; heat(); }; });
+  const toggle = i => { if (i >= 0 && i < 4 && !(i === 3 && M[S.m].oil)) { S.sel[i] = S.sel[i] ? 0 : 1; ui(); render(); } };
+  F.querySelectorAll('[data-t]').forEach(b => { b.onclick = () => toggle(+b.dataset.t); });
+  svg.addEventListener('click', e => { const g = e.target && e.target.closest && e.target.closest('[data-m]'); if (g && g.getAttribute) toggle(+g.getAttribute('data-m')); });
+  $('play').onclick = () => { if (playing) { playing = false; ui(); } else heat(); };
+
+  settle(); ui(); render();                 // 初始：油煎淀粉，已加热到头
+}
+</script>
+</figure>
+<p class="rel">连着：<a href="mol.html#bacr">丙烯酰胺</a>（淀粉加天冬酰胺）、<a href="mol.html#bbap">苯并[a]芘</a>（脂肪燃烧）</p></section>
+<div class="colh">人体</div>
+<section class="nd" id="hgut"><h2>肠道</h2><p class="core">吸收在小肠；膳食纤维到大肠被菌群发酵成短链脂肪酸。胃肠容易受刺激，所以不吃辛辣调味料。</p>
+<p>这一条是整页所有做法的前提，原话照录：“我的胃肠对刺激性食物比较敏感，吃了某些辛辣、刺激性调味料容易不舒服。为了减少不适，我选择避开它们，不勉强自己吃。”“我不吃黑胡椒、白胡椒、辣椒、辣椒粉、花椒，以及其他会让我不舒服的刺激性调味料。”</p>
+<p>它们主要用于调味，不是人体必需的营养来源，不吃不会造成营养缺乏、免疫力下降或身体变差，也不必为了所谓的营养或免疫好处勉强吃。一句话：“我的肠胃容易受刺激，这些刺激性调味料不吃也没有损失。”所以鱼罐头去腥不用黑胡椒、花椒粉、七味唐辛子、豆瓣酱、韩式辣酱，糙米、全谷物这类难消化的主食也按这条来取舍。</p>
+<p class="rel">连着：<a href="mol.html#pce">纤维素</a>（喂菌群）、<a href="cell.html#hent">肠上皮细胞</a>（吸收层）、<a href="sys.html#hdig">消化吸收</a>（小肠吸收）</p></section>
+<section class="nd" id="hmus"><h2>骨骼肌</h2><p class="core">ATP 的最终用户。三条供能通道按时间排开：磷酸肌酸约 10 秒，无氧糖酵解 1–2 分钟，之后靠有氧。</p>
+<p>下面是肱二头肌屈肘，放大镜里是肌原纤维之间的线粒体，示意。</p>
+<figure class="orig"><img src="../orig/energy-biceps.svg" alt="肱二头肌与线粒体" loading="lazy"><figcaption>肱二头肌与线粒体</figcaption></figure>
+<p>训练给的适应分两类：耐力训练促进线粒体相关的适应；抗阻训练主要是神经、肌肉和结缔组织的适应。具体怎么安排见训练与恢复。</p>
+<p class="rel">连着：<a href="cell.html#hsat">卫星细胞</a>（修复增粗）、<a href="cell.html#hfib">肌纤维</a>（组成）、<a href="sys.html#hmot">运动系统</a>（拉骨）</p></section>
+<section class="nd" id="hbone"><h2>骨</h2><p class="core">胶原给韧性，羟基磷灰石给硬度。钙、维生素D、维K、维C 和受力都挂在这里。</p><p class="gx">笔记里还没有专门写这一格，这是通识。</p>
+<p class="rel">连着：<a href="mol.html#bk2">维生素K2</a>（羧化骨钙素）、<a href="mol.html#pk1">维生素K1</a>（羧化）、<a href="mol.html#hcol">胶原</a>（韧）、<a href="mol.html#hhap">羟基磷灰石</a>（硬）、<a href="cell.html#host">骨细胞</a>（边拆边建）、<a href="mol.html#hvd">维生素D3</a>（管钙吸收）、<a href="sys.html#hmot">运动系统</a>（支架）</p></section>
+<section class="nd" id="htee"><h2>牙与牙菌斑</h2><p class="core">釉质是羟基磷灰石；牙菌斑是长在上面的生物膜，要靠刷牙和牙线的机械力带走，矿化后成牙结石。</p>
+<p>牙菌斑是附着在牙面的微生物群落，形成生物膜、嵌在宿主和细菌来源的基质里；食物残渣可能在，但不是它的定义。形成顺序是唾液成分先在牙面形成一层获得性膜，微生物再附着上去、逐步长成生物膜。刷牙和牙线这类机械清洁能去掉它，清水漱口替代不了。牙结石是牙菌斑吸收唾液或龈沟液里的矿物质后逐渐矿化而成，不是细菌本身”变硬”，形成后要专业洁治。和皮肤清洁同一个道理：生物膜要靠机械力带走，不是靠冲。</p>
+<p class="rel">连着：<a href="mol.html#hhap">羟基磷灰石</a>（釉质）、<a href="all.html#hortho">牙齿矫正</a>（矫正咬合）</p></section>
+<section class="nd" id="hskin"><h2>皮肤与头皮</h2><p class="core">身体和外界碰头的表面：皮脂、汗、角质、菌群。清洁是带走污物，不是把基底一起洗掉：表面活性剂一头亲水一头亲油，围成胶束把水冲不走的氧化皮脂带走。衣服被子在这层外面调节冷热湿气。</p>
+<p>衣服和被子也贴着这层表面，作用是在身体与天气之间调节冷热和湿气：贴身层舒适、排汗，把湿气从皮肤带走；保暖层靠蓬松度留住空气，天暖或活动量大时减薄；外层挡风、防水。被子的保暖不只看厚度，还看填充物能不能蓬松留住空气、面料透不透气。</p>
+<p>为什么要洗澡，先算一笔账。人体每天脱落约 5000 万个皮肤细胞（每分钟三四万个），室内灰尘中 20%–50% 是人类皮屑，皮屑又是尘螨的主要食物。不洗澡集中清理，这些皮屑会散布全屋；皮肤油脂沾上衣物和枕套后会氧化变黄、产生酸臭味、加速纤维老化。所以”在浴室利用排水系统花 10–15 分钟集中处理全身皮屑，远比后续花数小时吸尘、拖地、拆洗床品更高效”。沐浴露就是用表面活性剂把皮肤表面水冲不走的氧化油脂和游离皮屑带进下水道。（20%–50% 这个比例待查。）</p>
+<p>皮肤表面值得关心的东西，分成四类（角质不是”分泌”出来的，是死细胞本身）：</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>类别</th>
+<th>来源</th>
+<th>本质</th>
+<th>洗得掉吗</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>皮脂</td>
+<td>皮脂腺</td>
+<td>甘油三酯、蜡酯、角鲨烯、胆固醇酯</td>
+<td>能，靠表面活性剂</td>
+</tr>
+<tr class="even">
+<td>汗液</td>
+<td>小汗腺 + 大汗腺</td>
+<td>水、电解质、乳酸、尿素；大汗腺另含蛋白质、脂质、类固醇</td>
+<td>水溶部分能冲走，脂质部分要表面活性剂</td>
+</tr>
+<tr class="odd">
+<td>角质</td>
+<td>表皮角质形成细胞的终末产物</td>
+<td>角蛋白 + 角化包膜（死细胞本身）</td>
+<td>表面活性剂无效，靠物理剥离或自然脱落</td>
+</tr>
+<tr class="even">
+<td>细菌</td>
+<td>出生时定植，终身共生</td>
+<td>葡萄球菌、棒状杆菌、丙酸杆菌</td>
+<td>洗不掉，只能暂时减少</td>
+</tr>
+</tbody>
+</table></div>
+<p>前三类是”底物”，第四类是”加工者”：“汗本身从来不臭，是细菌把它做臭的。”角质怎么来的见角质细胞。常驻菌住在角质层最外层、嵌在脂质和脱落的细胞碎屑里，机械摩擦清除不了，洗完一出汗味道就回来；它们多数是友军，痤疮丙酸杆菌分解皮脂产生的游离脂肪酸维持了皮肤表面的弱酸性，挡住金黄色葡萄球菌和链球菌，“拼命杀菌，往往是给病原体腾地方”。足底是这张清单最好的反例：既无皮脂腺也无大汗腺，却是全身最臭的地方之一，因为厚角质层里的角蛋白被细菌分解（甲基硫醇、异戊酸、氨），加上鞋子锁死湿度。气味的三要素是底物 + 细菌 + 湿度。</p>
+<p>清洁到底在做什么，一句话：“表活管油，水流管水溶性脏东西，摩擦管角质，三者分工不同，谁也替代不了谁。”表面活性剂是一头亲水、一头亲油的两亲分子，在水中聚成胶束，疏水尾巴插进油污、亲水头朝外，把油”包”起来随水冲走，它不改变油脂的分子结构；35–40℃ 的温水降低皮脂黏度，流动水带走汗液、尿素、乳酸和悬浮颗粒，指腹摩擦松动附着的角质。硬水会拆台：钙镁离子抢先和阴离子表面活性剂结合成不溶的钙镁皂，白白消耗有效成分，残留还沉在皮肤上，所以沐浴露普遍复配耐硬水的两性表面活性剂和柠檬酸、EDTA 这类螯合剂；“洗干净了”的那种干涩感，往往就是钙镁皂在摩擦手指。</p>
+<p>家里和身上所有的清洁办法排成一张表，分三种做法：物理剥离（表面活性剂排成胶束，把油和基底分开）、溶剂溶解（醇类、油脂靠分子间作用力把油拉进溶剂相）、化学分解（强碱、氧化剂、有机酸断键或氧化，改变污染物的分子结构）。</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>清洁机制</th>
+<th>作用机理</th>
+<th>对应成分 / 场景</th>
+<th>分子行为</th>
+<th>潜在影响 / 限制</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>表面活性剂</td>
+<td>物理乳化与分散</td>
+<td>洗洁精、洗发水、眼镜水</td>
+<td>降低界面张力；疏水尾端结合油脂，亲水头朝外形成胶束包裹油滴，分散于水中</td>
+<td>不改变油脂分子结构；要水流冲走</td>
+</tr>
+<tr class="even">
+<td>有机溶剂</td>
+<td>相似相溶</td>
+<td>乙醇、异丙醇、解胶剂</td>
+<td>渗透并破坏油脂分子间作用力，直接溶解非极性油脂</td>
+<td>可溶解塑料（如 ABS）或破坏屏幕涂层</td>
+</tr>
+<tr class="odd">
+<td>强碱</td>
+<td>皂化反应</td>
+<td>油烟机清洗剂、重油污净</td>
+<td>水解油脂的酯键，把三酰甘油变成水溶性的脂肪酸盐和甘油</td>
+<td>强腐蚀性，水解皮肤蛋白质与脂质膜</td>
+</tr>
+<tr class="even">
+<td>氧化剂</td>
+<td>氧化变性</td>
+<td>次氯酸钠、84 消毒液</td>
+<td>夺取电子，破坏色素共轭双键和微生物的蛋白质、核酸</td>
+<td>腐蚀金属，损伤有机涂层与组织</td>
+</tr>
+<tr class="odd">
+<td>脂溶性有机酸</td>
+<td>角质松解与脂质渗透</td>
+<td>水杨酸（BHA）</td>
+<td>渗透毛孔，溶解细胞间脂质，促使角质层脱落</td>
+<td>有皮肤刺激性，要控制浓度</td>
+</tr>
+<tr class="even">
+<td>植物油脂</td>
+<td>脂质互溶</td>
+<td>霍霍巴油</td>
+<td>和皮脂结构相近，靠非极性相互作用浸润、稀释硬化油脂</td>
+<td>要按摩促进混合，残留可能堵毛孔</td>
+</tr>
+</tbody>
+</table></div>
+<p>原文：“污染物与基底在化学上越相似，选择性分离越不可能，误伤基底就越是必然。”油烟机的聚合油垢和不锈钢完全不同质，强碱可以随便用；皮肤表面的皮脂和屏障脂质是同类物质，只能温和乳化，力度一大就伤屏障；角质和表皮是同一种材质，物理上无法只去掉该去掉的那部分。还有一句：“把共生菌当污染物是错的。”</p>
+<p>审核：这个判断的方向是对的，越像越难分，这正是皮肤不能套用家居强力去污逻辑的原因。要修的是”同类物质”这一步：角质层由角化细胞加细胞间脂质构成，屏障脂质主要是神经酰胺、胆固醇和脂肪酸，而皮脂是皮脂腺分泌的甘油三酯、蜡酯、角鲨烯，组成不同。所以温和的清洁能主要带走皮脂和污物、少伤屏障，选择性不是零；但力度、时长、水温一上去，表面脂质会被一起带走，这时直觉就应验了。是否刺激取决于完整配方、用法和个人皮肤状态，不能只看某个成分名或”去油强”的标签。</p>
+<p>这个直觉在自己的皮肤上应验过两次。一次是白泥洗面奶：它靠高岭土、膨润土做物理吸附、弱摩擦剥离和强去油，而当时的皮肤”表面很多白色栓塞、能一搓就掉”，是角质结构紊乱加皮脂栓松散，“使用这种强去油的洗面奶，连本来就不多的表层脂质也会一起洗掉，反而会加剧皮肤问题”；这本身就是基底受损的表现，此时应该降低清洁强度而不是提高。另一次是秋冬：“我在秋冬季节曾因清洁过度，洗澡后起疹。我把这次反应与过度清洁联系起来；水温、摩擦和当时的皮肤状态也可能参与。”它提醒的是，皮肤不适时减少不必要的清洁与摩擦，用自己耐受的保湿产品。</p>
+<p>由四类东西反推怎么洗，答案是按腺体分区，而不是全身同一个强度：</p>
+<pre class="txt"><code>wash(部位):
+    油性区 (脸、前胸、后背)   皮脂腺 面部 400–900 个/cm², 躯干 100–150  -&gt; 温和表面活性剂, 别上皂基
+    潮湿区 (腋窝、腹股沟)     多大汗腺 (蛋白质、类固醇)               -&gt; 清洁力稍强; 擦干比洗干净更重要
+    干燥区 (四肢、小腿)       皮脂腺 &lt; 50 个/cm²                      -&gt; 清水即可
+    足底                      无皮脂腺、无大汗腺, 皮厚                 -&gt; 可用强一点的; 胜负手在干燥</code></pre>
+<p>几个硬指标，原文：水温 37–40℃，别贪烫；时长 10–15 分钟，泡到皮肤起皱（角质层含水量从 10–20% 升到 50% 以上）就该出来；频率成人 2–3 天一次，干冷季节 3–5 天，天天洗不是必须；搓澡一周 1–2 次封顶，不搓红为界，长期猛搓有摩擦性黑变病的风险；洗完 3 分钟内涂身体乳，“角质细胞是砖、细胞间脂质是灰浆，神经酰胺占灰浆的 40–50%，你不补灰浆，前面洗得再对也是白洗”。（核对：洗浴频率、水温和是否用清洁剂没有人人适用的固定值，按活动量、气候、皮肤状态和污物情况调整；“3 分钟”的意思是趁皮肤尚微湿时涂。潮湿区”棒状杆菌偏好弱碱”那句待查。）</p>
+<p>回到最初的问题：“我真的需要沐浴露吗？”答案是需要的不是”全身打泡沫”，而是腋下、裆部外围、脚这几个部位的点状清洁，那里的氧化皮脂和细菌代谢物是疏水的，水拿它们没办法；四肢的汗和浮尘水冲就够。搓出多少泥既不能证明需要沐浴露，也不能证明不需要，因为泥大半是角质，沐浴露本来就拿它没辙，它只证明”你已经在做高强度的物理去角质了，保湿那一步一个字都不能省”。最后一句：“洗干净是一种感觉，洗对了是一套清单。”</p>
+<p>秋冬皮肤干的时候：洗浴水温和不烫，避免久洗和用力搓；清洁产品按需用，易干或敏感的区域少接触清洁剂；浴后轻轻按干，皮肤尚微湿时涂保湿；甘油、神经酰胺和封闭性润肤成分是常见的保湿成分，不必一概选”无油”配方，质地按干燥程度和耐受选；柔软透气的衣物减少持续摩擦。皮脂有保护作用，但不是越多越好，清洁也不以去尽油脂为目标；干燥、紧绷提示耐受下降，但不能单凭它推断皮脂腺会代偿性出油。头皮、面部、胸部反复出现瘙痒、红斑或油腻性鳞屑，原因可能不同；含酮康唑或二硫化硒的产品只适用于部分问题，按说明或医生建议用。</p>
+<p>三条常见误解，原文 / 审核：</p>
+<ul>
+<li>剃须刀。原文：“剃须刀的多刀头成本高，从多刀头到单刀头减少对胡须和皮肤的刺激。”审核：刀头数本身不决定刺激，刀片状态、剃须方式、产品和个人敏感度都影响，按自己的体验选。</li>
+<li>吹头和感冒。原文：头发要吹干，但不能用风扇直吹，冷风长时间吹头会刺激面部和鼻腔黏膜的微血管剧烈收缩，血流减少让免疫细胞不能及时到局部，呼吸道纤毛运动变慢，潜伏的病毒趁机在黏膜上大量繁殖，引发感冒。审核：普通感冒由呼吸道病毒引起，没有接触病毒就不会因为吹头感冒；鼻腔受冷、局部防御变弱这一段是一种研究假说（待查），吹头方式不能当作会不会感冒的判断依据。</li>
+<li>体味。汗液、皮脂和皮肤微生物共同决定体味，部位、环境和个体差异很大，不是所有气味都归因于”没洗干净”；某些部位反复有味，是大汗腺在皮下脂肪层深处，根本够不着。</li>
+</ul>
+<p>头皮是同一个原则的特例。头皮出现红肿、疼痛或小疹子后，重点不是洗得更彻底，而是先停掉可能的刺激、减少摩擦，让皮肤恢复。接触性皮炎、毛囊炎和化学损伤看起来可能相似，有过化学刺激和局部脱发、这次又出现疼痛和红疹，最好尽早让皮肤科检查；接触性皮炎的重点是找出并避开诱因，毛囊炎的治疗看具体病因（<a href="https://www.aad.org/contact-dermatitis-tips">AAD</a>、<a href="https://www.mayoclinic.org/diseases-conditions/folliculitis/diagnosis-treatment/drc-20361662">Mayo Clinic</a>）。洗法：温凉水轻冲；清水洗不掉油时，用以往不刺痛的温和洗发产品，先在手上揉出泡沫，再用指腹轻轻带过并冲净；不必固定几天只用清水，也不必一概停用某类表面活性剂。洗后用干净柔软的毛巾按压吸水，不来回擦、不长时间包着；短发敞开晾干，要吹就用不烫的风、保持距离，刺痛就停。不挤、不抠、不抓；痒时可以用干净的凉湿毛巾短敷约 10–15 分钟。不要把莫匹罗星、夫西地酸这类抗生素软膏当通用消炎药涂：红疹不一定是细菌感染，外用药膏本身也可能引起接触性反应。红肿扩大、疼痛加重、出脓或发热要及时就医；几天不见好、反复发作或伴局部脱发也要预约皮肤科，就诊前记下症状开始时间、近期用过的洗护产品和变化。</p>
+<p>毛巾和内裤是同一个原则用在织物上。那串追问的核心问题，原话是：洗涤是否必须杀光所有细菌之后才算安全，还是只要把污物和微生物降到日常可接受的水平，感染风险就已经很低？结论是后者。对一般健康人、自己专用的毛巾和衣物，正常洗涤并彻底干燥后，不必追求无菌，也不必把毛巾和内裤严格分开洗。美国疾控中心（CDC）的医疗机构洗涤指南区分”卫生洁净”和”无菌”：洗涤通过机械、化学、热作用去除或灭活微生物，织物可以卫生洁净而并非无菌。</p>
+<pre class="txt"><code>towel_day:
+    use  : 脸 -&gt; 身体 -&gt; 肛周最后            # 减少当次从脏处带到脸上
+    wash : 洗衣液正常洗 -&gt; 去污、稀释、漂洗、减少微生物
+    dry  : 彻底晾干或烘干                    # 不是消毒，但不给潮湿里继续繁殖的机会
+    next : 同一条毛巾可以再擦脸
+exception(可见粪便 | 家人腹泻或艰难梭菌 | 正在传播的皮肤感染):
+    按洗标允许的最高水温洗，必要时含氯漂白剂，听医护或当地卫生建议</code></pre>
+<p>湿衣物别长时间闷在洗衣机或洗衣桶里。自己的手记两句：“煮洗是最好的”，“同样适用其他衣物维护”。它和”不必追求无菌”不矛盾：煮洗是能做时最彻底的那一档，前提是洗标允许，很多织物不能煮。</p>
+<p class="rel">连着：<a href="mol.html#hvd">维生素D3</a>（在皮肤里合成）、<a href="mol.html#hseb">皮脂</a>（护屏障）、<a href="cell.html#hker">角质细胞</a>（砖和灰浆）</p></section>
+<section class="nd" id="hnerv"><h2>神经组织</h2><p class="core">神经元加胶质细胞。节律主时钟和压力轴的上游都在这里。</p>
+<p class="rel">连着：<a href="cell.html#hneu">神经元</a>（组成）、<a href="sys.html#hscn">节律中枢</a>（主时钟）、<a href="sys.html#hhpa">压力轴</a>（上游）、<a href="sys.html#hmot">运动系统</a>（下指令）</p></section></article>
+<nav class="pn"><a href="cell.html"><span>←</span>细胞</a><a class="n" href="sys.html"><span>→</span>器官与系统</a></nav>
+</main>
+</body>
+</html>

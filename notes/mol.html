@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分子 · 生活系统</title>
+<meta name="claude:search" content="生活系统大图的一层：按植物、加工与进入、人体三列，每个节点一段笔记，点大图里的圆直接跳到这里。">
+<style>
+:root{color-scheme:dark;
+--paper:#0c0b12;--ink:#e9e8f1;--mute:#9a97ad;--faint:#625f75;
+--rule:rgba(233,232,241,.18);--line:rgba(233,232,241,.08);--plane:rgba(255,255,255,.035);
+--g1:rgba(255,255,255,.035);--acc:#b1a6ff;--accfill:#6f5ce8;--accink:#fff;
+--hov:rgba(177,166,255,.10);--glow:rgba(177,166,255,.45);--link:#c3baff;--hin:#7fa8e6;--hbd:#e06d7b;--hfl:#86c9a0}
+:root[data-gn=light]{color-scheme:light;
+--paper:#f6f5f9;--ink:#17151f;--mute:#5f5c6f;--faint:#a19eb0;
+--rule:rgba(23,21,31,.22);--line:rgba(23,21,31,.09);--plane:rgba(23,21,31,.035);
+--g1:rgba(40,30,90,.06);--acc:#5a48d8;--accfill:#6a58e6;
+--hov:rgba(106,88,230,.09);--glow:transparent;--link:#4a3ac9;--hin:#2f6fc0;--hbd:#c0303f;--hfl:#2f8a55}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--paper);scroll-padding-top:60px}
+html body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans","Noto Sans CJK SC","Source Han Sans SC","Microsoft YaHei","Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+code{font-family:ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;font-size:.86em;background:var(--plane);padding:.1em .3em;overflow-wrap:anywhere}
+pre{overflow-x:auto;background:var(--plane);padding:14px 16px;line-height:1.55;border-left:1px solid var(--rule)}
+pre code{background:none;padding:0;font-size:13.5px;overflow-wrap:normal}
+mark{background:none;color:var(--acc);font-weight:600;text-shadow:0 0 14px var(--glow)}
+.mono{font-family:ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace}
+.lbl{font:500 11px/1.4 ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{display:flex;align-items:center;gap:18px;padding:12px 0;font-size:14px}
+.bar a{color:var(--ink);text-decoration:none}
+.bar a:hover{color:var(--acc)}
+.bar .sp{flex:1}
+.bar .dim{color:var(--mute)}
+.thm{font:11px ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;letter-spacing:.12em;padding:4px 9px;border:1px solid var(--line);background:none;color:var(--mute);cursor:pointer}
+.thm:hover{color:var(--acc);border-color:var(--acc)}
+/* 四角折线 */
+.box{position:relative;padding:20px 22px}
+.box::before,.box::after{content:"";position:absolute;inset:0;pointer-events:none;background-repeat:no-repeat;
+--c:var(--rule)}
+.box::before{background:linear-gradient(var(--c),var(--c)) top left/12px 1px,linear-gradient(var(--c),var(--c)) top left/1px 12px,
+linear-gradient(var(--c),var(--c)) top right/12px 1px,linear-gradient(var(--c),var(--c)) top right/1px 12px;background-repeat:no-repeat}
+.box::after{background:linear-gradient(var(--c),var(--c)) bottom left/12px 1px,linear-gradient(var(--c),var(--c)) bottom left/1px 12px,
+linear-gradient(var(--c),var(--c)) bottom right/12px 1px,linear-gradient(var(--c),var(--c)) bottom right/1px 12px;background-repeat:no-repeat}
+.tag{position:absolute;top:-9px;left:20px;background:var(--accfill);color:var(--accink);padding:0 6px;font:600 10.5px/18px ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;letter-spacing:.14em}
+
+.col{max-width:720px;margin:0 auto;padding:0 22px}
+.top{padding:64px 0 8px}
+.top .lbl b{color:var(--acc);font-weight:600;text-shadow:0 0 12px var(--glow)}
+h1{font-size:clamp(28px,4.6vw,40px);line-height:1.2;margin:14px 0 0;font-weight:700;letter-spacing:-.005em}
+article{padding:4px 0 32px}
+article>p:first-child{font-size:18.5px;line-height:1.75;margin:30px 0 12px;padding:2px 0 2px 18px;border-left:1px solid var(--acc)}
+h2{font-size:21px;line-height:1.35;margin:2.6em 0 .7em;padding-top:18px;border-top:1px solid var(--line);position:relative}
+h2::before{content:"";position:absolute;top:-1px;left:0;width:28px;height:1px;background:var(--acc);box-shadow:0 0 8px var(--glow)}
+h3{font-size:17.5px;margin:1.8em 0 .5em}
+table{border-collapse:collapse;font-size:14.5px;line-height:1.55;width:100%}
+.tw{overflow-x:auto;margin:1.4em 0}
+th,td{border-bottom:1px solid var(--line);padding:8px 12px 8px 0;text-align:start;vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px;border-bottom:1px solid var(--rule)}
+blockquote{margin:1.4em 0;padding:0 0 0 16px;border-left:1px solid var(--rule);color:var(--mute)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:28px 0 72px;border-top:1px solid var(--line);font-size:15px}
+.pn a{color:var(--ink);text-decoration:none;display:block}
+.pn a:hover{color:var(--acc)}
+.pn span{display:block;font:11px/1.8 ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Noto Sans Mono CJK SC",monospace;letter-spacing:.14em;color:var(--mute)}
+.pn .n{text-align:end}
+figure{margin:2.2em 0}figcaption{font-size:14px;line-height:1.7;color:var(--mute);margin-top:10px}figcaption a{color:var(--acc)}.src{font-size:13.5px;color:var(--mute);border-left:1px solid var(--acc)}figure.orig img{display:block;width:100%;height:auto;background:#fff;border-radius:4px}figure.orig iframe{display:block;width:100%;border:1px solid var(--line);border-radius:4px;background:#fff}.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory}.gal img{flex:0 0 88%;scroll-snap-align:start;border:1px solid var(--line)}
+</style>
+<style>
+.lay{display:flex;flex-wrap:wrap;gap:6px 14px;margin:18px 0 0;font-size:14px}
+.lay a{color:var(--mute);text-decoration:none}.lay a:hover,.lay a.on{color:var(--acc)}
+.toc{margin:26px 0 0;font-size:14.5px;line-height:2}
+.toc div{display:flex;flex-wrap:wrap;gap:2px 12px}
+.toc b{font:500 11px/2.4 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.14em;color:var(--mute);margin-right:6px}
+.toc a{text-decoration:none;color:var(--ink)}.toc a:hover{color:var(--acc)}
+.toc a.thin{color:var(--faint)}
+.colh{margin:3.4em 0 0;font:500 11px/1.4 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.2em;color:var(--acc)}
+section.nd{padding-top:6px}
+section.nd h2{margin-top:2em}
+section.nd .fm{font:600 15px ui-monospace,"JetBrains Mono",Menlo,monospace;color:var(--acc);margin:-.4em 0 .4em}
+section.nd .core{color:var(--ink)}
+section.nd .gx{font-size:13.5px;color:var(--faint);margin-top:-.6em}
+section.nd .rel{font-size:13.5px;color:var(--mute);line-height:1.9;margin-top:1.2em}
+section.nd .rel a{color:var(--mute);text-decoration:none;border-bottom:1px solid var(--line)}
+section.nd .rel a:hover{color:var(--acc)}
+article h3{font-size:16.5px;color:var(--mute);font-weight:600}
+</style>
+<script>try{const s=localStorage.getItem("gn-mode");if(s)document.documentElement.dataset.gn=s}catch(e){}</script>
+</head>
+<body>
+<nav class="bar"><div class="col in"><a href="../index.html">生活系统大图</a><span class="sp"></span><a href="method.html" aria-label="上一层">←</a><span class="dim">第 1 层 · 分子</span><a href="org.html" aria-label="下一层">→</a><button class="thm" type="button" onclick="const r=document.documentElement,n=r.dataset.gn==='light'?'dark':'light';r.dataset.gn=n;try{localStorage.setItem('gn-mode',n)}catch(e){}">亮 / 暗</button></div></nav>
+<main class="col">
+<div class="top"><div class="lbl">第 1 层 · 分子</div><h1>分子</h1><div class="lay"><a href="mol.html" class=on>分子</a><a href="org.html">细胞器与分子机器</a><a href="cell.html">细胞</a><a href="tis.html">组织</a><a href="sys.html">器官与系统</a><a href="all.html">整体与生活</a><a href="method.html">方法</a></div></div>
+<div class="toc"><div><b>植物</b><a href="#pce">纤维素</a><a href="#pst" class=thin>淀粉</a><a href="#pchl" class=thin>叶绿素 a</a><a href="#pk1">维生素K1</a><a href="#plyc">番茄红素</a><a href="#pcaf">咖啡因</a><a href="#pcga">绿原酸</a><a href="#psul">萝卜硫素</a><a href="#perg">麦角硫因</a><a href="#poxa">草酸</a><a href="#pphy">植酸</a></div><div><b>加工与进入</b><a href="#bglu">葡萄糖</a><a href="#baa">氨基酸</a><a href="#bfa">脂肪酸</a><a href="#bvc">维生素C</a><a href="#bfe">铁</a><a href="#bk2">维生素K2</a><a href="#bacr">丙烯酰胺</a><a href="#bbap">苯并[a]芘</a></div><div><b>人体</b><a href="#hatp" class=thin>ATP</a><a href="#hacoa">乙酰CoA</a><a href="#hpcr" class=thin>磷酸肌酸</a><a href="#hlac">乳酸</a><a href="#hfol">叶酸</a><a href="#hheme" class=thin>血红素</a><a href="#hcol" class=thin>胶原</a><a href="#hhap" class=thin>羟基磷灰石</a><a href="#hcox">草酸钙</a><a href="#hura">尿酸</a><a href="#htrp">色氨酸</a><a href="#h5ht">血清素</a><a href="#hmel">褪黑素</a><a href="#htyr">酪氨酸</a><a href="#hcort">皮质醇</a><a href="#hvd">维生素D3</a><a href="#hion">离子</a><a href="#hseb" class=thin>皮脂</a></div></div><article><div class="colh">植物</div>
+<section class="nd" id="pce"><h2>纤维素</h2><div class="fm">(C₆H₁₀O₅)n</div><p class="core">葡萄糖用 β 键连成长链，砌出细胞壁。人没有拆 β 键的酶，所以它成了膳食纤维，到大肠里喂菌群。</p>
+<p>纤维在小肠里不被吸收，它的作用在两头：延缓同一餐里糖的吸收，到大肠后被菌群发酵成短链脂肪酸（乙酸、丙酸、丁酸），丁酸是结肠细胞的重要能量来源。</p>
+<p class="rel">连着：<a href="org.html#pwall">细胞壁</a>（砌成）、<a href="tis.html#hgut">肠道</a>（喂菌群）</p></section>
+<section class="nd" id="pst"><h2>淀粉</h2><div class="fm">(C₆H₁₀O₅)n</div><p class="core">也是葡萄糖连成的，但用的是 α 键，人能拆。和纤维素分子式一样，差别只在键的朝向。主食的碳水几乎都是它。</p>
+<p class="rel">连着：<a href="org.html#pamy">淀粉体</a>（存在）、<a href="mol.html#bglu">葡萄糖</a>（α 键拆开）</p></section>
+<section class="nd" id="pchl"><h2>叶绿素 a</h2><div class="fm">C₅₅H₇₂MgN₄O₅</div><p class="core">卟啉环中心抓着一个镁，负责吸收光。人的血红素是同一种环，中心换成了铁。</p>
+<p class="rel">连着：<a href="org.html#pchlo">叶绿体</a>（嵌在类囊体）、<a href="mol.html#hheme">血红素</a>（同一种环）</p></section>
+<section class="nd" id="pk1"><h2>维生素K1</h2><div class="fm">C₃₁H₄₆O₂</div><p class="core">长在叶绿体类囊体膜上，光反应里帮着传递能量，所以叶子越绿 K1 越多。到了人体里是几种蛋白羧化的辅因子。</p>
+<p>维生素K1是叶绿体类囊体膜上的核心组分，在光反应里负责把光系统 I 吸收的能量向下游传递，所以光合作用强度直接决定 K1 含量，深绿色叶菜里发育完全的叶绿体多，K1 含量极高。到了人体里，它和 K2 一样是若干蛋白质羧化的辅因子。</p>
+<p class="rel">连着：<a href="org.html#pchlo">叶绿体</a>（传光能）、<a href="tis.html#hbone">骨</a>（羧化）</p></section>
+<section class="nd" id="plyc"><h2>番茄红素</h2><div class="fm">C₄₀H₅₆</div><p class="core">有色体里的类胡萝卜素，和 β-胡萝卜素分子式相同、形状不同。脂溶，加热破壁并配油才容易放出来。</p>
+<p>番茄红素属于脂溶性物质。生番茄里多为全反式结构，分子呈线性刚性，容易在水脂界面聚集结晶，人体不易吸收；顺式异构体分子链弯曲，结晶度低，在细胞膜里溶解度和扩散速率更高。蔬菜汁灌装前的高温瞬时灭菌提供了热动力学条件，让部分全反式番茄红素热异构化为顺式。这就是”番茄酱比生番茄易利用”在分子层面的样子：加热先破细胞壁和有色体，再把分子掰弯，同一餐的油再把它带进来。</p>
+<p class="rel">连着：<a href="org.html#pchro">有色体</a>（存在）、<a href="org.html#bcut">切碎</a>（破壁放出）、<a href="cell.html#bheat">加热与水</a>（配油更易吸收）</p></section>
+<section class="nd" id="pcaf"><h2>咖啡因</h2><div class="fm">C₈H₁₀N₄O₂</div><p class="core">咖啡豆和茶叶里的生物碱，对植物是防虫的苦味。咖啡和抹茶真正的区别在它的剂量，不在&quot;抗氧化&quot;。</p>
+<p>咖啡和抹茶的功效说法，逐条原文 / 审核：</p>
+<p>第 1 条，维生素C 或柑橘汁让绿茶儿茶素”回收率”提高。</p>
+<p>原文：加维C或柑橘汁后 EGCG 回收率飙升到 98%，可跨膜吸收的游离儿茶素猛增 6 到 13 倍。</p>
+<p>审核：研究是真的（Purdue，Green 等 2007，Molecular Nutrition and Food Research），但它是体外模拟胃和小肠消化，测的是消化液里还剩多少儿茶素，不是人体吸收了多少。纯绿茶模拟消化后剩下不到 20%，加柑橘汁能保留得多得多；维C 让两种主要儿茶素的回收量分别提高约 6 倍和 13 倍。“可跨膜吸收的数量猛增 6 到 13 倍”把体外回收直接说成了人体吸收，说过头了。</p>
+<p>可保留的结论：喝抹茶或绿茶时挤点柠檬汁，能减少儿茶素在偏碱性的肠道环境里被降解，这一步代价几乎为零。</p>
+<p>第 2 条，咖啡绿原酸随烘焙损耗。</p>
+<p>原文：绿原酸在烘焙中大量损耗，中浅烘保留较多，深烘极少。</p>
+<p>审核：正确，保留。</p>
+<p>第 3 条，多酚量级。</p>
+<p>原文：15 g 手冲约 150 到 300 mg 抗氧化多酚；2 g 高质量抹茶约 200 到 300 mg 儿茶素，两者同一量级。</p>
+<p>审核：咖啡这边大体合理。抹茶这边偏向上限：不同产品实测差异极大，有研究测了 27 个日本抹茶样品，EGCG 平均只有每克十几毫克（出处待查），等级和价格也不代表含量；也有资料给到每克上百毫克。结论改成”同一量级，但抹茶的波动远大于咖啡，具体看产品”。</p>
+<p>第 4 条，“咖啡只萃取 20% 到 25%，抹茶吃下 100%，所以抹茶利用率极高”。</p>
+<p>审核：这条逻辑有两个错。第一，20% 左右是咖啡粉总质量的萃取率，绿原酸这类水溶性多酚的萃取率高得多，大部分都进了杯子；而且上面那 150 到 300 mg 本来就是杯中的量，不能再打一次折。第二，“吃下 100%”不等于”吸收 100%“。儿茶素和绿原酸一样，口服生物利用度都很低，进入血液的只有很小一部分。全叶摄入的优势在于原料总量更多，而不是利用率更高。</p>
+<p>第 5 条，“EGCG 是已知最强的天然抗氧化剂之一，在护 DNA、抗衰老、调血糖方面证据比咖啡更集中”。</p>
+<p>审核：“最强”来自试管里的化学抗氧化测定。口服后血浆浓度不足以直接清除自由基，真正发生的主要是 Nrf2 这类间接效应。人体随机对照试验里，绿茶或儿茶素对空腹血糖的改善很小，谈不上”证据更集中”。补充一条安全边界：高剂量 EGCG 浓缩补充剂（每天几百毫克以上）和肝损伤病例有关；日常喝抹茶一般达不到这个量，但不建议另外吃 EGCG 胶囊。</p>
+<p>咖啡那一侧的边界：咖啡含咖啡因和多种其他化合物，观察性研究发现的健康关联不等于因果，短期随机试验也不能直接证明长期疾病预防或危害。2023 年一项纳入 100 名成人的随机交叉试验（<a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2204737">NEJM 2023</a>）比较了喝含咖啡因咖啡的日子和不喝咖啡的日子的短期差异，看的是室性早搏、步数和睡眠时间这些指标；这是小型短期试验，不能单独推断长期心血管风险，也不能代表所有人的反应。未过滤咖啡里的咖啡醇等成分可能影响血脂；咖啡因也可能影响血压、睡眠和焦虑感，反应因人而异。咖啡和肝病、糖尿病等慢性结局的观察性关联，要和临床试验、潜在混杂分开讨论。“直接清除自由基”“护肝”“预防帕金森”这类说法要先说明是什么研究类型、什么人群，不能从体外机制或观察性关联直接推出对个人的结论。</p>
+<p>结论：抹茶和咖啡的多酚大致在同一量级，两者”抗氧化”的卖点都主要停留在体外和机制层面。真正能区分两者的是别的东西：咖啡因剂量（一份抹茶通常比一杯滴滤咖啡少）、抹茶里的 L-茶氨酸，以及我自己的耐受和睡眠反应。</p>
+<p>咖啡豆的三种烘焙状态（生豆、浅／中烘、深烘）做成了下面这张互动图（指到或点豆子看成分变化），成分按整颗种仁说明、趋势定性不报数。要点：生豆里的代表成分是绿原酸类、咖啡因、葫芦巴碱，以及细胞壁多糖、脂质、蛋白质和蔗糖；绿原酸类随烘焙加深总体减少，烘焙程度对它的影响通常大于阿拉比卡和罗布斯塔的品种差异；葫芦巴碱持续下降；咖啡因相对耐热，但不是完全不变。来源是 From Plantation to Cup: Changes in Bioactive Compounds during Coffee Processing（Foods，2021）和 Acids in coffee: A review of sensory measurements and meta-analysis of chemical composition（2022）。</p>
+<figure class="orig"><iframe src="../orig/foods-coffee.html" title="咖啡豆三种烘焙状态" loading="lazy" style="height:700px"></iframe><figcaption>咖啡豆三种烘焙状态　·　<a href="../orig/foods-coffee.html">单独打开</a></figcaption></figure>
+<p class="rel">连着：<a href="sys.html#pseed">种子</a>（咖啡豆）、<a href="all.html#pdef">化学防御</a>（防御）</p></section>
+<section class="nd" id="pcga"><h2>绿原酸</h2><div class="fm">C₁₆H₁₈O₉</div><p class="core">茄子这类植物的酚类防御物质，合成后运进液泡存着。切开后碰上多酚氧化酶就褐变。</p>
+<p>原文：“变黑越快的蔬菜，往往说明它里边的酚类和绿原酸含量越丰富。”审核：变黑快慢同时取决于酶的多少和活性、底物、氧气、酸碱度，多酚多的食材往往确实容易褐变，但速度不能直接当成总营养或多酚含量的读数。原文还写了一种工业处理”在极短时间内进行无氧闭环冷压和瞬时灭菌”，几乎完整保留茄子肉和皮里的绿原酸，这像是某个产品的宣传（待查）。</p>
+<p class="rel">连着：<a href="org.html#pvac">液泡</a>（运进来存）、<a href="org.html#penz">分隔存放的酶</a>（多酚氧化酶褐变）、<a href="all.html#pdef">化学防御</a>（防御）</p></section>
+<section class="nd" id="psul"><h2>萝卜硫素</h2><div class="fm">C₆H₁₁NOS₂</div><p class="core">平时不存在：前体萝卜硫苷和黑芥子酶分开放，切碎后两者相遇才生成。所以西兰花切碎静置约 40 分钟再加热。</p>
+<p>“黑芥子酶其热失活临界点在 60°C - 70°C，在热传导开始后的数十秒内，黑芥子酶的蛋白质空间结构会发生不可逆折叠，导致其催化活性 Vmax 降至接近 0。”在 25°C 下，切碎破坏细胞壁后，酶促反应约 40 分钟达到饱和。所以做法是”先切碎西兰花，静置 40 分钟后再进行油水煎”，此时已经生成的萝卜硫素在 100°C 下热稳定性较好，不会因为后续加热而失效。按戒除油烟的规则，这里的”油水煎”做成加水的蒸或焖，温度锁在约 100°C。</p>
+<p>“冷冻西兰花在工厂里已经焯水，黑芥子酶已经失活，切碎静置不会再生成萝卜硫素。吃冷冻西兰花时，出锅后撒一点芥末籽粉或和辛子（芥末粉），里面的黑芥子酶可以补上这一步。”</p>
+<p>原文：“切开并静置，萝卜硫素的产生是一个二级反应。”审核：这是酶催化的反应（黑芥子酶把液泡里的硫苷，萝卜硫苷，水解成萝卜硫素），说它是”二级反应”没有依据（待查）；40 分钟、60–70°C 的数字方向和常见研究一致，具体时间因品种和切碎程度而异（待查）；萝卜硫素本身并不算很耐热，长时间高温煮会减少，蒸几分钟损失较小（待查）。整件事是分隔存放的酶的典型例子：酶和底物原本分装在不同的隔间里，切碎才让它们碰上；加热先把酶关掉，就造不出来了。</p>
+<p>萝卜硫素是异硫氰酸盐，不走可可、蓝莓那种血管多酚路线，是较强的膳食 Nrf2 激活物，强项是上调肝脏和细胞的 II 相解毒酶系，和可可多酚不重叠，有独立的保留价值。</p>
+<p class="rel">连着：<a href="org.html#penz">分隔存放的酶</a>（黑芥子酶切出）、<a href="org.html#bcut">切碎</a>（切碎静置）</p></section>
+<section class="nd" id="perg"><h2>麦角硫因</h2><div class="fm">C₉H₁₅N₃O₂S</div><p class="core">蘑菇里多的含硫分子。蘑菇是真菌不是植物，放在这边是因为它在食物这一侧。</p>
+<p>“人类为麦角硫因进化出了一个高度专一的转运蛋白 OCTN1，转运效率比其他底物高上百倍，在红细胞、骨髓、肾、免疫细胞里高表达。进化不会平白无故为一个无关分子造专用通道——但它至今没有’必需营养素’的正式身份，2023 年 EFSA 也只是批准了合成麦角硫因作为新食品原料。它到底算不算维生素，仍未定论。”（“高上百倍”待查。）麦角硫因主要来自蘑菇。单一转运通路本身证明不了它是必需营养素、缺了会致病或补了有临床获益，这需要人体证据；这个问题本来就是开着的。</p>
+<p class="rel">连着：<a href="sys.html#pmush">蘑菇</a>（富含）</p></section>
+<section class="nd" id="poxa"><h2>草酸</h2><div class="fm">C₂H₂O₄</div><p class="core">存在菠菜等的液泡里，两个羧基像钳子一样夹住钙。在肠里夹住钙和铁，在尿里和钙析出结石。</p>
+<p>草酸是多齿配体，结构紧凑，两个氧原子像钳子一样同时夹住钙离子，形成五元环结构。这样的结构在热力学和动力学上极稳定，难溶于水，人体消化酶无法分解，最终会随粪便排出体外。这也就是螯合效应。</p>
+<p>同一把钳子在两个地方意思相反：在肠道里，草酸夹住食物里的钙一起随粪便排出，钙少吸收了一些，草酸也没进血；在尿里，草酸夹住钙析出晶体，就是草酸钙结石。菠菜的草酸装在液泡里，焯水能带走一部分。草酸对铁吸收的影响常被认为很大，但实际影响不宜夸大（待查）。</p>
+<p class="rel">连着：<a href="org.html#pvac">液泡</a>（可溶性草酸）、<a href="all.html#pdef">化学防御</a>（防御）、<a href="mol.html#bfe">铁</a>（夹住铁）、<a href="mol.html#hcox">草酸钙</a>（和钙析出）、<a href="org.html#bsoak">焯水与浸泡</a>（焯水溶出）</p></section>
+<section class="nd" id="pphy"><h2>植酸</h2><div class="fm">C₆H₁₈O₂₄P₆</div><p class="core">种子里存磷的分子，六个磷酸基团带满负电，会螯合铁、锌、钙。浸泡、发酵能减少它。</p>
+<p>在生物演化中，种子是植物基因延续的载体，也是昆虫、鸟类等的营养食物。因此植酸为植物提供了防御机制。昆虫、鸟类体内缺乏植酸酶。植酸进入消化道后，会螯合动物体内的锌、铁、钙等必需矿物质，抑制消化酶活性，阻碍消化吸收。所以过度摄入高植酸食物会导致动物出现矿物质缺乏症或消化不良。</p>
+<p>原文 / 审核。审核：植酸在种子里首先是磷和矿物质的储存形式，发芽时由种子自己的植酸酶分解、把磷放出来给幼苗用；“防御”是在这之上的一种演化解读（待查）。原文说昆虫、鸟类缺乏植酸酶，人的小肠同样基本没有足量的植酸酶，所以螯合矿物质这件事对人也成立。植酸（全谷物、豆类、坚果）也会降低同餐铁吸收。</p>
+<p>对人，植酸可能降低同一餐中铁、锌等矿物质的吸收，程度取决于食物组成、加工方式、整餐搭配和个人营养状况，不能概括成”吸收归零”，也不能给所有人套一个固定比例。浸泡、发芽、发酵和烹煮可能改变植酸含量，效果因食物和工艺而异；浸泡水也会带走部分水溶性成分。全麦意面和糙米的植酸账算在种子那一节，红豆浸泡的账在焯水与浸泡。</p>
+<p class="rel">连着：<a href="org.html#poil">油体与蛋白体</a>（种子的磷仓库）、<a href="all.html#pdef">化学防御</a>（防御）、<a href="mol.html#bfe">铁</a>（夹住铁）、<a href="org.html#bsoak">焯水与浸泡</a>（浸泡减少）、<a href="cell.html#bfer">发酵</a>（被拆掉）</p></section>
+<div class="colh">加工与进入</div>
+<section class="nd" id="bglu"><h2>葡萄糖</h2><div class="fm">C₆H₁₂O₆</div><p class="core">两边共用的那个分子：叶绿体把它造出来，人把淀粉拆回它，再送进线粒体烧掉。</p>
+<p>要看怎么定义控糖。普通人群稳定胰岛素水平和促进减重，胰岛素抵抗人群缓解胰岛素抵抗，糖前期人群减缓糖尿病发展，糖尿病人群与药物配合稳定血糖，这四种情况的控糖方式、标准、优先级是不同的。</p>
+<p>“很少有绝对健康的食物，对一方面健康，往往是另一方面在为你负重前行。对胰岛好，往往就是把压力转移给胃肠、大脑和心理健康。”所以不同情况的人，不同方面的优先级和取舍是不同的，要基于自己的基因、身体情况、工作学习需求、心理健康和情绪状态来设置和调整。学习相关知识，科学搭配、品类轮换，根据客观需求对应性调整碳水来源和比例，远比无脑对着某一个控糖食谱吃更健康、更可行。“你让一个只有轻度胰岛素抵抗的高脑力需求或高情绪稳定需求的打工人，每餐吃 1 拳糙米饭，那得到的不是健康，是工作出错、脑子丢包、情绪爆炸和心理疾病。”</p>
+<p>原文：“升糖越慢，对胃肠的刺激和消化负担越大，越不适合支持高脑力需求和高情绪稳定需求，也越容易让人情绪差、缺乏满足感、吃得郁郁寡欢。”</p>
+<p>审核：站一半。慢升糖的主食（糙米、全谷物）往往纤维多、更难消化，对”肠胃容易受刺激”的人负担确实更大，这一层对你成立。但升糖速度本身不直接决定胃肠负担和情绪：血糖反应受份量、加工、纤维、脂肪、蛋白质和个人情况共同影响，同样的低升糖可以来自加了蛋白和脂肪的一餐，胃肠未必更累。结论保留”按自己的需求取舍”，不把”慢升糖 = 伤胃伤情绪”当成规律。</p>
+<p>进化心理学认为，人类在演化过程中学会了优先获取高能量的食物以维持生存。多巴胺系统在此过程中充当了强化学习与动机驱动的生物学基础，“其实就是在告诉我们吃什么更容易生存下去”。精制碳水能够最快转化为血糖，为大脑和身体供能，因此我们对碳水和糖的成瘾性强，这就是碳水成瘾现象。但在物质过剩的现代，这种机制导致了过量摄入。超加工食品计算出糖、脂肪与盐的比例，这个比例能最大化刺激大脑分泌多巴胺，同时避开饱腹感。</p>
+<p>（核对：“碳水成瘾”是对现象的描述，不是一个可以套用的诊断。促成过量的主要是高度加工、易得、适口性强的食物，尤其是糖和脂肪一起出现的组合，单独的碳水或单独的多巴胺解释不了全部。原文最后一句讲的正是这个组合，方向是对的。）</p>
+<p>蜂蜜：“蜂蜜里的维生素和矿物质含量非常低，果糖 38%、葡萄糖 31%。”（核对：果糖和葡萄糖的比例随花源变化，38% 和 31% 是一个常见值；按甜味用途、份量和总糖来看待蜂蜜，不因为”天然”就推断它有独特的代谢收益。）</p>
+<p class="rel">连着：<a href="mol.html#pst">淀粉</a>（α 键拆开）、<a href="org.html#pchlo">叶绿体</a>（光合作用造出）、<a href="org.html#hmito">线粒体</a>（烧成 ATP）、<a href="mol.html#hacoa">乙酰CoA</a>（糖酵解后汇入）、<a href="mol.html#hlac">乳酸</a>（无氧时）</p></section>
+<section class="nd" id="baa"><h2>氨基酸</h2><div class="fm">如亮氨酸 C6H13NO2</div><p class="core">蛋白质拆成的零件（式子是亮氨酸）。九种必需氨基酸按固定比例要，完成得最差的那一种决定整份蛋白能用多少。</p>
+<p>九种必需氨基酸不是按 1:1 需要的，而是按固定比例，每种有自己的份额。判断短板看的不是谁的绝对量最少，而是谁相对自己那份要求完成得最差；最差的那一种决定整份蛋白质能用多少，配比之外还要总量够、训练给信号。</p>
+<pre class="txt"><code>share[i]  = 参照份额（每 1 g 蛋白质需要多少 mg）              # 九个数，见下
+ratio[i]  = 食物里氨基酸 i 的 mg / 1 g 蛋白质 ÷ share[i]      # 达标率，100% 是够用线
+limit     = min(ratio[1..9])                                 # 完成得最差的那一种
+usable    = 蛋白质总量 × min(limit, 100%)                     # 某一种只到 80%，整份大致按八成用
+leftover  = 每种超过 limit 的部分 -&gt; 分解当能量用              # 单独多加一种不会多合成
+protein   = synthesize(usable, 训练信号)                      # 想合成更多：整套氨基酸更多 + 训练刺激</code></pre>
+<p>参照线（WHO 成人，每 1 g 蛋白质所需 mg）：组氨酸 15，异亮氨酸 30，亮氨酸 59，赖氨酸 45，蛋+胱氨酸 22，苯丙+酪氨酸 38，苏氨酸 23，色氨酸 6，缬氨酸 39。色氨酸要得很少，达到 6 就算够。（核对：这九个数和 WHO/FAO/UNU 2007 年的成人参考模式一致。）所以比较的时候不能看哪一种的毫克数最小，色氨酸的毫克数永远最小，但它只要 6；要把每种除以自己那份，看完成了百分之几。</p>
+<p>把合成蛋白质想成按固定配方装配零件。某一种只达到 80%，整份蛋白质大致只能按八成有效利用；全部过了 100%，就没有谁卡住别人。此时单独加赖氨酸不会合成更多，多出来的会被分解当能量用。只有某种低于 100% 时，单独补它才有用。</p>
+<p>想合成更多，要增加的是整套氨基酸（蛋白质总量），外加训练给肌肉的刺激。多出来被分解的氨基酸，脱掉氨基以后碳骨架汇进乙酰CoA 那条线。</p>
+<figure class="f-protein box"><span class="tag">图 · 按配方装配</span>
+<style>
+.f-protein{margin:2.2em 0;padding:34px 20px 18px}
+.f-protein svg{width:100%;height:auto;display:block;background-image:linear-gradient(var(--g1) 1px,transparent 1px),linear-gradient(90deg,var(--g1) 1px,transparent 1px);background-size:20px 20px;user-select:none;-webkit-user-select:none;touch-action:none}
+.f-protein .ctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
+.f-protein button{font:12px ui-monospace,Menlo,Consolas,monospace;padding:7px 11px;min-height:36px;border:1px solid var(--rule);background:none;color:var(--ink);cursor:pointer}
+.f-protein button:hover{border-color:var(--acc);color:var(--acc)}
+.f-protein button.main,.f-protein button.on{background:var(--accfill);border-color:var(--accfill);color:var(--accink)}
+.f-protein input[type=range]{accent-color:var(--acc);width:130px}
+.f-protein label{display:inline-flex;align-items:center;gap:6px;font:12px ui-monospace,Menlo,Consolas,monospace;color:var(--mute);min-height:36px}
+.f-protein label b{font-weight:400;color:var(--ink);min-width:3.2em}
+.f-protein .ro{margin:12px 0 0;font:13px/1.7 ui-monospace,Menlo,Consolas,monospace;color:var(--ink)}
+.f-protein .ro span{display:block;color:var(--mute)}
+.f-protein .mono{font:11px ui-monospace,Menlo,Consolas,monospace;fill:var(--mute)}
+.f-protein .num{font:11px ui-monospace,Menlo,Consolas,monospace;fill:var(--ink);stroke:var(--paper);stroke-width:3px;paint-order:stroke;stroke-linejoin:round}
+.f-protein .zh{font-size:12px;fill:var(--mute)}
+.f-protein .sym{font:italic 13px Georgia,serif;fill:var(--ink)}
+.f-protein .tg rect{fill:var(--accfill)}
+.f-protein .tg text{font:600 10px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.1em;fill:var(--accink)}
+</style>
+<svg viewBox="0 0 540 364" role="img" aria-label="九种必需氨基酸的达标率柱状图：可拖动柱子，最短的那根和 100% 中较低的一条是可用线，超出部分画成淡色表示被分解当能量">
+<defs>
+<pattern id="f-protein-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" style="stroke:var(--faint);stroke-width:1.2"/></pattern>
+</defs>
+<g id="f-protein-g"></g>
+</svg>
+<div class="ctl">
+<button id="f-protein-milk" class="on">奶昔（不加きな粉）</button>
+<button id="f-protein-low">假设赖氨酸只到 80%</button>
+<button id="f-protein-lys" class="main">只加赖氨酸 +20%</button>
+</div>
+<div class="ctl">
+<label>选中 <b id="f-protein-sel-n"></b><input type="range" id="f-protein-sl" min="0" max="250" step="1" value="134"><b id="f-protein-sl-v"></b></label>
+</div>
+<p class="ro" id="f-protein-ro"></p>
+<figcaption>九根柱子是九种必需氨基酸各自完成了自己那份的百分之几（每种先除以 WHO 成人参照份额，柱子下面的小字就是份额 mg/g），默认是绿色蔬菜奶昔不加きな粉的达标率。紫色实线是可用线，取最短那根和 100% 里较低的一个：某一种只到 80%，整份就大致按八成用；全部过了 100%，就没有谁卡住别人。柱子超过可用线的部分画成淡色斜线，是会被分解当能量的那部分。拖动柱子顶端（或点选后用滑块）改达标率；按"只加赖氨酸"看单独加高一根什么时候有用、什么时候没用。富余比例按毫克加权估算，示意，数值不对应个人情况。</figcaption>
+<script>
+{
+  const F = document.querySelector('.f-protein');
+  const $ = id => F.querySelector('#f-protein-' + id);
+  const svg = F.querySelector('svg'), G = $('g');
+  const tw = s => { let w = 0; for (const ch of s) w += /[\u3000-\u9fff\uff00-\uffef]/.test(ch) ? 10.5 : 6.4; return w; };
+  const tag = (x, y, s) => '<g class="tg"><rect x="' + x + '" y="' + (y - 11) + '" width="' + (tw(s) + 12).toFixed(1) + '" height="16"/><text x="' + (x + 6) + '" y="' + (y + 1) + '">' + s + '</text></g>';
+
+  /* ---------- 数值部分 ---------- */
+  const NAME = ['组氨酸', '异亮氨酸', '亮氨酸', '赖氨酸', '蛋+胱氨酸', '苯丙+酪氨酸', '苏氨酸', '色氨酸', '缬氨酸'];
+  const SHORT = ['组', '异亮', '亮', '赖', '蛋+胱', '苯丙+酪', '苏', '色', '缬'];
+  const SHARE = [15, 30, 59, 45, 22, 38, 23, 6, 39];                 // WHO 成人参照，mg / 1 g 蛋白质
+  const SMOOTHIE = [166, 157, 141, 134, 155, 227, 173, 220, 151];    // 奶昔达标率 %
+  const PROT = 27;                                                    // 这杯约 27 g 蛋白质
+  const LYS = 3;
+  let r = SMOOTHIE.slice(), sel = LYS, preset = 'milk', msg = '';
+  function assemble(r) {                                              // 按配方装配
+    let k = 0; for (let i = 1; i < 9; i++) if (r[i] < r[k]) k = i;
+    const line = Math.min(r[k], 100);                                 // 可用线：最短那根和 100% 取低
+    let tot = 0, used = 0;
+    for (let i = 0; i < 9; i++) { tot += SHARE[i] * r[i]; used += SHARE[i] * Math.min(r[i], line); }
+    return { k, line, usable: PROT * line / 100, excess: tot > 0 ? 1 - used / tot : 0 };
+  }
+
+  /* ---------- 画面 ---------- */
+  const PT = 70, PB = 280, KY = (PB - PT) / 250, X0 = 60, SW = 52, BW = 30;
+  const Y = p => PB - p * KY, CX = i => X0 + SW * i + SW / 2;
+  function render() {
+    const a = assemble(r);
+    let s = '';
+    // 身体流水线条（不可点）
+    s += '<text class="mono" x="60" y="25">身体流水线</text>';
+    ['输入', '加工', '调控', '输出'].forEach((t, n) => {
+      const x = 172 + n * 76, on = n === 1;
+      s += '<rect x="' + x + '" y="10" width="70" height="20" style="fill:' + (on ? 'var(--accfill)' : 'none') + ';stroke:' + (on ? 'var(--accfill)' : 'var(--rule)') + '"/>';
+      s += '<text x="' + (x + 35) + '" y="24" text-anchor="middle" style="font-size:12px;fill:' + (on ? 'var(--accink)' : 'var(--mute)') + '">' + t + '</text>';
+    });
+    // 纵轴与刻度
+    for (let p = 0; p <= 250; p += 50) {
+      s += '<line x1="' + (X0 - 4) + '" y1="' + Y(p) + '" x2="' + (X0 + SW * 9) + '" y2="' + Y(p) + '" style="stroke:var(--line);stroke-width:' + (p ? 0.6 : 1.2) + '"/>';
+      s += '<text class="mono" x="' + (X0 - 8) + '" y="' + (Y(p) + 4) + '" text-anchor="end">' + p + '</text>';
+    }
+    s += '<text class="mono" x="' + (X0 - 8) + '" y="' + (PT - 10) + '" text-anchor="end">%</text>';
+    // 柱子
+    for (let i = 0; i < 9; i++) {
+      const x = CX(i) - BW / 2, top = Y(r[i]), cut = Y(Math.min(r[i], a.line)), isSel = i === sel;
+      s += '<rect x="' + (CX(i) - SW / 2 + 2) + '" y="' + PT + '" width="' + (SW - 4) + '" height="' + (PB - PT) + '" style="fill:' + (isSel ? 'var(--hov)' : 'transparent') + ';cursor:ns-resize"/>';
+      if (r[i] > a.line) s += '<rect x="' + x + '" y="' + top.toFixed(1) + '" width="' + BW + '" height="' + (cut - top).toFixed(1) + '" style="fill:url(#f-protein-hatch);stroke:var(--faint);stroke-width:1;stroke-dasharray:3 2;pointer-events:none"/>';
+      s += '<rect x="' + x + '" y="' + cut.toFixed(1) + '" width="' + BW + '" height="' + (PB - cut).toFixed(1) + '" style="fill:var(--acc);fill-opacity:' + (isSel ? 0.5 : 0.32) + ';stroke:var(--acc);stroke-width:' + (isSel ? 1.6 : 1) + ';pointer-events:none"/>';
+      s += '<line x1="' + (x - 3) + '" y1="' + top.toFixed(1) + '" x2="' + (x + BW + 3) + '" y2="' + top.toFixed(1) + '" style="stroke:var(--ink);stroke-width:1.4;pointer-events:none"/>';
+      s += '<text class="num" x="' + CX(i) + '" y="' + Math.max(PT - 4, top - 6).toFixed(1) + '" text-anchor="middle"' + (i === a.k ? ' style="fill:var(--acc)"' : '') + '>' + r[i] + '</text>';
+      s += '<text x="' + CX(i) + '" y="' + (PB + 17) + '" text-anchor="middle" style="font-size:12px;fill:' + (isSel ? 'var(--acc)' : 'var(--ink)') + '">' + SHORT[i] + '</text>';
+      s += '<text class="mono" x="' + CX(i) + '" y="' + (PB + 32) + '" text-anchor="middle">' + SHARE[i] + '</text>';
+    }
+    s += '<text class="mono" x="' + (X0 - 8) + '" y="' + (PB + 32) + '" text-anchor="end">mg/g</text>';
+    // 够用线 100%
+    s += '<line x1="' + (X0 - 4) + '" y1="' + Y(100) + '" x2="' + (X0 + SW * 9) + '" y2="' + Y(100) + '" style="stroke:var(--mute);stroke-width:1;stroke-dasharray:5 4;pointer-events:none"/>';
+    // 可用线
+    const ly = Y(a.line);
+    s += '<line x1="' + (X0 - 4) + '" y1="' + ly.toFixed(1) + '" x2="' + (X0 + SW * 9) + '" y2="' + ly.toFixed(1) + '" style="stroke:var(--acc);stroke-width:2;pointer-events:none;filter:drop-shadow(0 0 3px var(--glow))"/>';
+    // 最短那根：标签 + 引线
+    const kx = CX(a.k), ktop = Y(r[a.k]);
+    const tx = Math.min(Math.max(kx - 20, X0), X0 + SW * 9 - 60);
+    s += '<line x1="' + kx + '" y1="' + (PB + 38) + '" x2="' + kx + '" y2="' + (PB + 46) + '" style="stroke:var(--acc);stroke-width:1"/>';
+    s += tag(tx, PB + 57, '最短');
+    // 顶部图例
+    s += tag(60, 54, '可用线 ' + a.line + '%');
+    s += '<rect x="' + (172) + '" y="44" width="12" height="12" style="fill:url(#f-protein-hatch);stroke:var(--faint);stroke-dasharray:3 2"/>';
+    s += '<text class="zh" x="190" y="54">超过可用线 → 分解当能量</text>';
+    s += '<line x1="356" y1="50" x2="376" y2="50" style="stroke:var(--mute);stroke-dasharray:5 4"/><text class="zh" x="382" y="54">够用线 100%</text>';
+    // 公式
+    s += '<text class="sym" x="' + X0 + '" y="' + (PB + 78) + '">usable = 27 g × min(最短, 100%)</text>';
+    G.innerHTML = s;
+    readout(a);
+  }
+  function readout(a) {
+    const lim = a.line < 100
+      ? '整份蛋白质大致只能按' + (a.line % 10 === 0 ? ['零', '一', '二', '三', '四', '五', '六', '七', '八', '九'][a.line / 10] + '成' : ' ' + a.line + '%') + '有效利用'
+      : '全部过了 100%，没有谁卡住别人';
+    $('ro').innerHTML = '最短：' + NAME[a.k] + ' ' + r[a.k] + '% · 可用线 ' + a.line + '% · ' + lim +
+      '<span>按配方能用：27 g × ' + a.line + '% ≈ ' + a.usable.toFixed(1) + ' g；超过可用线、被分解当能量的约占九种必需氨基酸的 ' + Math.round(a.excess * 100) + '%（按毫克加权，示意）</span>' +
+      (msg ? '<span>' + msg + '</span>' : '') +
+      '<span>配比达标不等于总量够：这杯约 27 g，一天约需 65–85 g，其余 40–55 g 靠别的餐</span>';
+  }
+  function ui() {
+    $('milk').classList.toggle('on', preset === 'milk');
+    $('low').classList.toggle('on', preset === 'low');
+    $('sel-n').textContent = NAME[sel];
+    $('sl').value = r[sel]; $('sl-v').textContent = r[sel] + '%';
+  }
+  function refresh() { ui(); render(); }
+
+  /* ---------- 操作 ---------- */
+  $('milk').onclick = () => { r = SMOOTHIE.slice(); preset = 'milk'; sel = LYS; msg = ''; refresh(); };
+  $('low').onclick = () => { r = SMOOTHIE.slice(); r[LYS] = 80; preset = 'low'; sel = LYS; msg = '假设赖氨酸只到 80%：它成了最短那根，其余八种再多也只能按八成装配'; refresh(); };
+  $('lys').onclick = () => {
+    const before = assemble(r).usable;
+    r[LYS] = Math.min(250, r[LYS] + 20); sel = LYS; preset = '';
+    const after = assemble(r).usable;
+    msg = after > before + 1e-9
+      ? '只加赖氨酸：可用量从 ' + before.toFixed(1) + ' g 升到 ' + after.toFixed(1) + ' g（它原来低于 100%，单独补它有用）'
+      : '只加赖氨酸：可用量还是 ' + after.toFixed(1) + ' g，没变（全部已过 100%，多出来的会被分解当能量）';
+    refresh();
+  };
+  $('sl').oninput = e => { r[sel] = +e.target.value; preset = ''; msg = ''; refresh(); };
+  function pt(e) { const m = svg.getScreenCTM().inverse(), q = svg.createSVGPoint(); q.x = e.clientX; q.y = e.clientY; return q.matrixTransform(m); }
+  const slotAt = x => { const i = Math.floor((x - X0) / SW); return i >= 0 && i < 9 ? i : -1; };
+  const valAt = y => Math.max(0, Math.min(250, Math.round((PB - y) / KY)));
+  let drag = false;
+  svg.addEventListener('pointerdown', e => {
+    const q = pt(e), i = slotAt(q.x);
+    if (i < 0 || q.y < PT - 14 || q.y > PB + 36) return;
+    sel = i;
+    if (q.y <= PB) { drag = true; svg.setPointerCapture(e.pointerId); }
+    refresh();
+  });
+  svg.addEventListener('pointermove', e => {
+    if (!drag) return;
+    const q = pt(e); r[sel] = valAt(q.y); preset = ''; msg = ''; refresh();
+  });
+  const end = () => { drag = false; };
+  svg.addEventListener('pointerup', end); svg.addEventListener('pointercancel', end);
+
+  refresh();
+}
+</script>
+</figure>
+<p class="rel">连着：<a href="org.html#poil">油体与蛋白体</a>（豆类蛋白）、<a href="org.html#hribo">核糖体</a>（按配方装配）、<a href="mol.html#htrp">色氨酸</a>（其中一种）、<a href="mol.html#htyr">酪氨酸</a>（其中一种）、<a href="mol.html#hacoa">乙酰CoA</a>（碳骨架互转）</p></section>
+<section class="nd" id="bfa"><h2>脂肪酸</h2><div class="fm">如油酸 C18H34O2</div><p class="core">油的主体（式子是油酸，橄榄油以它为主）。在线粒体里每轮切下一个两碳的乙酰CoA。</p>
+<p>膳食脂肪包括饱和脂肪酸、单不饱和脂肪酸和多不饱和脂肪酸。人体可以合成部分脂肪酸；必需脂肪酸要从饮食获得，饱和脂肪酸不是必需营养素。脂质参与细胞膜结构、能量储存和信号分子代谢，同一餐的脂肪帮助脂溶性维生素和部分类胡萝卜素吸收，这一点不要求由饱和脂肪提供。长链脂肪酸在线粒体里每轮切下一个乙酰CoA。</p>
+<p>脂肪酸按碳链里碳碳双键的数量分：饱和脂肪酸没有双键，单不饱和恰有 1 个，多不饱和有 2 个或更多。“单不饱和与多不饱和是’不饱和脂肪酸’的两种并列类别，不是包含关系。”</p>
+<pre class="txt"><code>饱和     : 双键 0
+单不饱和 : 双键 1   油酸（橄榄油的主要脂肪酸）
+多不饱和 : 双键 ≥2  亚油酸 2 个（omega-6 必需脂肪酸）、α-亚麻酸 3 个（植物性 omega-3 必需脂肪酸）</code></pre>
+<p>常见油品的近似脂肪酸组成（每 100 g 油）：</p>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>油品</th>
+<th>单不饱和</th>
+<th>多不饱和</th>
+<th>饱和</th>
+<th>总不饱和</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>大豆油</td>
+<td>约 22.8 g</td>
+<td>约 57.7 g</td>
+<td>约 15.6 g</td>
+<td>约 80.5 g</td>
+</tr>
+<tr class="even">
+<td>橄榄油</td>
+<td>约 73.0 g</td>
+<td>约 10.5 g</td>
+<td>约 13.8 g</td>
+<td>约 83.5 g</td>
+</tr>
+</tbody>
+</table></div>
+<p>这些是常见组成的近似值，会因品种、产地和加工方式而变。按”总不饱和脂肪酸”比，橄榄油略高；按”多不饱和脂肪酸”比，大豆油明显更高。所以”不饱和脂肪酸越多就必然越健康”不能当单独的判断标准，更有依据的做法是用不饱和脂肪来源替代饱和脂肪来源，并结合总摄入量和整体饮食看。化学上的抗氧化机制也推不出某种油”保护血管”。双键多的油更容易氧化，这正是高温干热那条链里”油加热到冒烟、反复使用 → 醛类和氧化油脂”的那一步，放在戒除油烟的规则下，油都是出锅后生淋或拌。鱼罐头”出锅淋柠檬汁和生橄榄油”就是这么用的。</p>
+<p>橄榄油主要由甘油三酯构成，脂肪酸以油酸为主。初榨橄榄油用机械等物理方式取得、未经精炼，通常保留较多天然多酚；精炼后风味较淡，部分多酚会减少。市面上常见的”橄榄油”通常是精炼橄榄油和适合食用的初榨橄榄油调配的。橄榄多酚有抗氧化作用，较明确的健康声称是：在符合特定含量条件时，有助于保护血脂免受氧化应激（欧盟健康声称登记）。</p>
+<p>“奶油是从全脂牛奶中分离出来的脂肪层，市面上常见的淡奶油，脂肪含量通常在百分之三十五左右。它含有较多水分，打发后会变得蓬松，因此是制作冰激凌的原料。冰激凌就是将一个奶油，快速搅拌引入空气，再通过快速低温冷冻。至于黄油就是固态的奶油。黄油是把奶油进一步剧烈搅打，将其中的水分几乎全部分离出去后，提取出的纯固态油脂。它的脂肪含量通常高达百分之八十以上。”审核：奶油、黄油的关系和两个脂肪比例都站得住（黄油约 80% 是脂肪，其余主要是水，不算”纯”油脂）；冰激凌除了奶油还有其他乳成分、糖等配料，不等于单纯把奶油搅打后冻结，具体以产品标签为准。</p>
+<p>按碳链长度还有一种分法。短链脂肪酸通常指乙酸、丙酸、丁酸，一部分由肠道菌发酵可利用的膳食纤维和抗性淀粉产生，丁酸是结肠细胞的重要能量来源，也参与局部信号和代谢，效果受饮食、菌群和个人差异影响。长链脂肪酸来自膳食脂肪，在体内参与膜脂组成、能量储存和信号分子合成；不同脂肪酸的作用不同，不能把所有 omega-3 概括成同等的”抗炎”或抑制血小板效果，也不应只凭链长推断临床效果。</p>
+<p class="rel">连着：<a href="mol.html#hacoa">乙酰CoA</a>（β 氧化切成）、<a href="org.html#poil">油体与蛋白体</a>（植物油）</p></section>
+<section class="nd" id="bvc"><h2>维生素C</h2><div class="fm">C₆H₈O₆</div><p class="core">液泡和细胞质里的水溶性维生素，怕热、易进水。人体靠会饱和的转运蛋白吸收，剂量越大吸收率越低，超量部分有一部分变成草酸。</p>
+<p>任何物质的摄入都存在一个效益曲线：有效区间满足酶促反应的辅因子需求，毒性区间超过系统处理能力，代谢产物浓度越过物理化学平衡的阈值，导致不可逆的相变。维生素C是算例：剂量越大吸收率越低，多吃的部分越来越不划算，吸收进去又超量的那部分有一部分会变成草酸，草酸和钙在尿里过饱和就析出结石。</p>
+<pre class="txt"><code>absorbed  = dose × 吸收率(dose)          # 小肠的钠依赖性维生素C转运体（SVCT1）主动吸收，会饱和
+            dose &lt; 200 mg    -&gt; 吸收率 90% 以上
+            dose &gt; 1000 mg   -&gt; 转运体饱和，降到 50% 以下
+            dose 数克以上     -&gt; 可降到 20% 以下
+gut_left  = dose − absorbed              # 留在肠道 -&gt; 改变渗透压 -&gt; 进入大肠
+renal     = absorbed 中超过肾阈值的部分   # 必须经肾排泄
+oxalate   = 维生素C -&gt; 脱氢抗坏血酸 -&gt; … -&gt; 草酸     # 内源性代谢
+stone     = 尿草酸 + 钙 -&gt; 过饱和 -&gt; 草酸钙晶体析出   # 不可逆的相变</code></pre>
+<p>维生素C在体内并非完全排出，其中一部分会通过内源性代谢转化为草酸。从转运蛋白的角度看，人体小肠通过钠依赖性维生素C转运体主动吸收维生素C：剂量 &lt;200 mg 吸收率 90% 以上；剂量 &gt;1000 mg 时 SVCT1 转运蛋白达到饱和，吸收率降至 50% 以下。短时间内摄入巨大剂量时，吸收率会从 90% 一路下降，数克以上的超大剂量时可降到 20% 以下。这三个数待查出处。（核对：现版本引的美国国立卫生研究院膳食补充剂办公室资料写的是，中等摄入每天 30–180 mg 时吸收约 70%–90%，每天超过 1 g 时降到 50% 以下。形状一样，低剂量那一头的数更保守。）</p>
+<p>未被吸收的维生素C在肠道内会改变渗透压，而吸收进入血液但超过肾阈值的部分，则必须通过肾脏排泄。摄入过量的维生素C会直接提高血液及尿液中草酸根离子的浓度。肾结石的形成本质上是尿液中溶质的过饱和沉淀过程。</p>
+<p>所以任何物质的摄入都存在一个效益曲线：</p>
+<ul>
+<li>有效区间：满足酶促反应的辅因子需求。</li>
+<li>毒性区间：超过系统处理能力（代谢负载），代谢产物（草酸）浓度超过物理化学平衡的阈值，导致不可逆的相变。</li>
+</ul>
+<p>这也是为什么我要估测每日摄入与过载。</p>
+<p>把吸收率乘回剂量看得更清楚：100 mg 吸收约 90 mg；1000 mg 吸收约 500 mg，多吃的 900 mg 只多换来约 400 mg；再往上吃到几克，吸收量几乎不再涨，多出来的基本都留在肠道里。曲线的意思不是”多吃有害”这一句话，而是每多吃一份，换回来的越来越少，代价（肠道里的渗透压、肾的排泄、草酸）却在往上走。</p>
+<figure class="f-curve box"><span class="tag">图 · 剂量与吸收</span>
+<style>
+.f-curve{margin:2.2em 0;padding:34px 20px 18px;--vel:#8fe3f5}
+:root[data-gn=light] .f-curve{--vel:#1f8fb0}
+.f-curve svg{width:100%;height:auto;display:block;background-image:linear-gradient(var(--g1) 1px,transparent 1px),linear-gradient(90deg,var(--g1) 1px,transparent 1px);background-size:20px 20px;user-select:none;-webkit-user-select:none;touch-action:none}
+.f-curve .ctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
+.f-curve button{font:12px ui-monospace,Menlo,Consolas,monospace;padding:7px 11px;min-height:36px;border:1px solid var(--rule);background:none;color:var(--ink);cursor:pointer}
+.f-curve button:hover{border-color:var(--acc);color:var(--acc)}
+.f-curve button.main,.f-curve button.on{background:var(--accfill);border-color:var(--accfill);color:var(--accink)}
+.f-curve input[type=range]{accent-color:var(--acc);width:160px}
+.f-curve label{display:inline-flex;align-items:center;gap:6px;font:12px ui-monospace,Menlo,Consolas,monospace;color:var(--mute);min-height:36px}
+.f-curve label b{font-weight:400;color:var(--ink);min-width:4.6em}
+.f-curve .ro{margin:12px 0 0;font:13px/1.7 ui-monospace,Menlo,Consolas,monospace;color:var(--ink)}
+.f-curve .ro span{display:block;color:var(--mute)}
+.f-curve .mono{font:11px ui-monospace,Menlo,Consolas,monospace;fill:var(--mute)}
+.f-curve .num{font:11px ui-monospace,Menlo,Consolas,monospace;fill:var(--ink);stroke:var(--paper);stroke-width:3px;paint-order:stroke;stroke-linejoin:round}
+.f-curve .zh{font-size:12px;fill:var(--mute)}
+.f-curve .sym{font:italic 13px Georgia,serif;fill:var(--ink)}
+.f-curve .tg rect{fill:var(--accfill)}
+.f-curve .tg text{font:600 10px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.1em;fill:var(--accink)}
+</style>
+<svg viewBox="0 0 540 350" role="img" aria-label="维生素C剂量与吸收的曲线图：横轴是对数剂量，紫色曲线是吸收率，青色曲线是吸收量，可拖动剂量游标，右侧条形显示这一剂吸收和留在肠道的比例">
+<defs>
+<pattern id="f-curve-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" style="stroke:var(--faint);stroke-width:1.2"/></pattern>
+</defs>
+<g id="f-curve-g"></g>
+</svg>
+<div class="ctl">
+<label>剂量 <input type="range" id="f-curve-d" min="0" max="1000" step="1" value="741"><b id="f-curve-d-v"></b></label>
+<button id="f-curve-play" class="main">播放：剂量从 10 扫到 5000</button>
+</div>
+<div class="ctl">
+<button id="f-curve-p100">100 mg</button>
+<button id="f-curve-p200">200 mg</button>
+<button id="f-curve-p1000">1000 mg</button>
+<button id="f-curve-p2000">2000 mg</button>
+<button id="f-curve-p5000">5000 mg</button>
+</div>
+<p class="ro" id="f-curve-ro"></p>
+<figcaption>横轴是维生素C一次的剂量（对数刻度，10 到 5000 mg）。紫色曲线是吸收率，左轴，按原文的三个锚点平滑连起来：200 mg 以下 90% 以上，1000 mg 以上转运体饱和、50% 以下，数克以上 20% 以下（这几个数出处待查）。青色曲线是吸收量 = 剂量 × 吸收率，右轴：越往右，多吃的部分换回来的越少。右边的条是这一剂的去向，实心是吸收的，斜线是留在肠道、进入大肠的。红色虚线是原文的"长期每天超过 2000 mg，尿草酸显著升高"，背景按它分成有效区间和毒性区间两段。拖动剂量（滑块，或在图上左右拖）看读数；曲线是示意，数值不对应个人情况。</figcaption>
+<script>
+{
+  const F = document.querySelector('.f-curve');
+  const $ = id => F.querySelector('#f-curve-' + id);
+  const svg = F.querySelector('svg'), G = $('g');
+  const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const tw = s => { let w = 0; for (const ch of s) w += /[\u3000-\u9fff\uff00-\uffef]/.test(ch) ? 10.5 : 6.4; return w; };
+  const tag = (x, y, s, anchorEnd) => { const w = tw(s) + 12, x0 = anchorEnd ? x - w : x; return '<g class="tg"><rect x="' + x0.toFixed(1) + '" y="' + (y - 11) + '" width="' + w.toFixed(1) + '" height="16"/><text x="' + (x0 + 6).toFixed(1) + '" y="' + (y + 1) + '">' + s + '</text></g>'; };
+
+  /* ---------- 数值部分：吸收率曲线（原文锚点，对数剂量上做单调三次插值） ---------- */
+  const AX = [1, Math.log10(200), 3, Math.log10(3000), Math.log10(5000)];
+  const AY = [0.92, 0.90, 0.50, 0.20, 0.13];
+  const M = (() => {
+    const n = AX.length, h = [], d = [], m = new Array(n);
+    for (let i = 0; i < n - 1; i++) { h[i] = AX[i + 1] - AX[i]; d[i] = (AY[i + 1] - AY[i]) / h[i]; }
+    m[0] = d[0]; m[n - 1] = d[n - 2];
+    for (let i = 1; i < n - 1; i++) {
+      if (d[i - 1] * d[i] <= 0) m[i] = 0;
+      else { const w1 = 2 * h[i] + h[i - 1], w2 = h[i] + 2 * h[i - 1]; m[i] = (w1 + w2) / (w1 / d[i - 1] + w2 / d[i]); }
+    }
+    return m;
+  })();
+  function rate(dose) {
+    const t = Math.log10(dose);
+    if (t <= AX[0]) return AY[0];
+    if (t >= AX[AX.length - 1]) return AY[AY.length - 1];
+    let i = 0; while (t > AX[i + 1]) i++;
+    const h = AX[i + 1] - AX[i], s = (t - AX[i]) / h, s2 = s * s, s3 = s2 * s;
+    return (2 * s3 - 3 * s2 + 1) * AY[i] + (s3 - 2 * s2 + s) * h * M[i] + (-2 * s3 + 3 * s2) * AY[i + 1] + (s3 - s2) * h * M[i + 1];
+  }
+  const absorbed = d => d * rate(d);
+  const sl2d = v => Math.pow(10, 1 + Math.log10(500) * v / 1000);        // 滑块 0..1000 -> 10..5000 mg
+  const d2sl = d => Math.round((Math.log10(d) - 1) / Math.log10(500) * 1000);
+
+  /* ---------- 画面 ---------- */
+  const XL = 56, XR = 420, PT = 62, PB = 262, AMAX = 800;
+  const X = d => XL + (Math.log10(d) - 1) / Math.log10(500) * (XR - XL);
+  const D = x => Math.pow(10, 1 + (x - XL) / (XR - XL) * Math.log10(500));
+  const YR = f => PB - f * (PB - PT), YA = a => PB - a / AMAX * (PB - PT);
+  let dose = 1000;
+  function render() {
+    let s = '';
+    // 身体流水线条（不可点）
+    s += '<text class="mono" x="56" y="25">身体流水线</text>';
+    ['输入', '加工', '调控', '输出'].forEach((t, n) => {
+      const x = 172 + n * 76, on = n === 1;
+      s += '<rect x="' + x + '" y="10" width="70" height="20" style="fill:' + (on ? 'var(--accfill)' : 'none') + ';stroke:' + (on ? 'var(--accfill)' : 'var(--rule)') + '"/>';
+      s += '<text x="' + (x + 35) + '" y="24" text-anchor="middle" style="font-size:12px;fill:' + (on ? 'var(--accink)' : 'var(--mute)') + '">' + t + '</text>';
+    });
+    // 背景两段
+    const x2k = X(2000);
+    s += '<rect x="' + XL + '" y="' + PT + '" width="' + (x2k - XL).toFixed(1) + '" height="' + (PB - PT) + '" style="fill:var(--hfl);fill-opacity:.07"/>';
+    s += '<rect x="' + x2k.toFixed(1) + '" y="' + PT + '" width="' + (XR - x2k).toFixed(1) + '" height="' + (PB - PT) + '" style="fill:var(--hbd);fill-opacity:.09"/>';
+    s += tag(XL + 4, PT + 16, '有效区间');
+    s += tag(XR - 4, PT + 16, '毒性区间', true);
+    // 网格刻度
+    [10, 20, 50, 100, 200, 500, 1000, 2000, 5000].forEach(d => {
+      const x = X(d);
+      s += '<line x1="' + x.toFixed(1) + '" y1="' + PB + '" x2="' + x.toFixed(1) + '" y2="' + (PB + 4) + '" style="stroke:var(--rule)"/>';
+      s += '<text class="mono" x="' + x.toFixed(1) + '" y="' + (PB + 16) + '" text-anchor="middle">' + (d >= 1000 ? d / 1000 + 'k' : d) + '</text>';
+    });
+    s += '<text class="mono" x="' + XR + '" y="' + (PB + 30) + '" text-anchor="end">剂量 mg（对数）</text>';
+    for (let k = 0; k <= 4; k++) {
+      const y = PT + k * (PB - PT) / 4;
+      s += '<line x1="' + XL + '" y1="' + y + '" x2="' + XR + '" y2="' + y + '" style="stroke:var(--line);stroke-width:' + (k === 4 ? 1.2 : 0.6) + '"/>';
+      s += '<text class="mono" x="' + (XL - 6) + '" y="' + (y + 4) + '" text-anchor="end" style="fill:var(--acc)">' + (100 - k * 25) + '</text>';
+      s += '<text class="mono" x="' + (XR + 5) + '" y="' + (y + 4) + '" style="fill:var(--vel)">' + (AMAX - k * AMAX / 4) + '</text>';
+    }
+    s += '<text class="mono" x="' + (XL - 6) + '" y="' + (PT - 8) + '" text-anchor="end" style="fill:var(--acc)">吸收率 %</text>';
+    s += '<text class="mono" x="' + (XR + 5) + '" y="' + (PT - 8) + '" style="fill:var(--vel)">mg</text>';
+    // 1000 mg：转运体饱和；2000 mg：尿草酸
+    const x1k = X(1000);
+    s += '<line x1="' + x1k.toFixed(1) + '" y1="' + PT + '" x2="' + x1k.toFixed(1) + '" y2="' + PB + '" style="stroke:var(--mute);stroke-width:.8;stroke-dasharray:2 3"/>';
+    s += '<line x1="' + x2k.toFixed(1) + '" y1="' + PT + '" x2="' + x2k.toFixed(1) + '" y2="' + PB + '" style="stroke:var(--hbd);stroke-width:1.4;stroke-dasharray:5 3"/>';
+    ['长期每天', '尿草酸', '显著升高'].forEach((t, n) => { s += '<text x="' + (x2k + 5).toFixed(1) + '" y="' + (140 + n * 15) + '" style="font-size:11px;fill:var(--hbd)">' + t + '</text>'; });
+    // 曲线
+    let pr = '', pa = '';
+    for (let k = 0; k <= 160; k++) {
+      const d = Math.pow(10, 1 + Math.log10(500) * k / 160);
+      pr += (k ? 'L' : 'M') + X(d).toFixed(1) + ' ' + YR(rate(d)).toFixed(1);
+      pa += (k ? 'L' : 'M') + X(d).toFixed(1) + ' ' + YA(absorbed(d)).toFixed(1);
+    }
+    s += '<path d="' + pa + '" style="fill:none;stroke:var(--vel);stroke-width:1.8;stroke-dasharray:6 3"/>';
+    s += '<path d="' + pr + '" style="fill:none;stroke:var(--acc);stroke-width:2.2;filter:drop-shadow(0 0 3px var(--glow))"/>';
+    // 原文锚点
+    [[200, 0.90, '90%', -6, 18, 'end'], [1000, 0.50, '50%', 6, -9, 'start'], [3000, 0.20, '20%', -6, 18, 'end']].forEach(a => {
+      const x = X(a[0]), y = YR(a[1]);
+      s += '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="3.6" style="fill:var(--paper);stroke:var(--acc);stroke-width:1.6"/>';
+      s += '<text class="num" x="' + (x + a[3]).toFixed(1) + '" y="' + (y + a[4]).toFixed(1) + '" text-anchor="' + a[5] + '" style="fill:var(--acc)">' + a[2] + '</text>';
+    });
+    // 游标
+    const xd = X(dose), f = rate(dose), a = absorbed(dose);
+    s += '<line x1="' + xd.toFixed(1) + '" y1="' + PT + '" x2="' + xd.toFixed(1) + '" y2="' + PB + '" style="stroke:var(--ink);stroke-width:1"/>';
+    s += '<circle cx="' + xd.toFixed(1) + '" cy="' + YR(f).toFixed(1) + '" r="5" style="fill:var(--acc)"/>';
+    s += '<circle cx="' + xd.toFixed(1) + '" cy="' + YA(a).toFixed(1) + '" r="5" style="fill:var(--vel)"/>';
+    s += '<rect x="' + (xd - 14).toFixed(1) + '" y="' + PT + '" width="28" height="' + (PB - PT) + '" style="fill:transparent;cursor:ew-resize"/>';
+    const lab = Math.round(dose) + ' mg', lx = Math.min(Math.max(xd - (tw(lab) + 12) / 2, XL), XR - tw(lab) - 12);
+    s += tag(lx, PB + 46, lab);
+    // 这一剂的去向（100% 堆叠条）
+    const BX = 462, BW = 24, ya = PB - f * (PB - PT);
+    s += '<text class="zh" x="' + (BX + BW / 2) + '" y="' + (PT - 8) + '" text-anchor="middle" style="fill:var(--ink)">这一剂</text>';
+    s += '<rect x="' + BX + '" y="' + PT + '" width="' + BW + '" height="' + (ya - PT).toFixed(1) + '" style="fill:url(#f-curve-hatch);stroke:var(--faint);stroke-dasharray:3 2"/>';
+    s += '<rect x="' + BX + '" y="' + ya.toFixed(1) + '" width="' + BW + '" height="' + (PB - ya).toFixed(1) + '" style="fill:var(--acc);fill-opacity:.4;stroke:var(--acc)"/>';
+    s += '<text class="zh" x="' + (BX + BW + 6) + '" y="' + ((PT + ya) / 2 + 4).toFixed(1) + '">肠道</text>';
+    s += '<text class="zh" x="' + (BX + BW + 6) + '" y="' + ((ya + PB) / 2 + 4).toFixed(1) + '" style="fill:var(--acc)">吸收</text>';
+    // 公式
+    s += '<text class="sym" x="' + XL + '" y="' + (PB + 76) + '">absorbed = dose × rate(dose)</text>';
+    s += '<line x1="270" y1="' + (PB + 72) + '" x2="290" y2="' + (PB + 72) + '" style="stroke:var(--acc);stroke-width:2.2"/><text class="zh" x="295" y="' + (PB + 76) + '">吸收率（左轴）</text>';
+    s += '<line x1="390" y1="' + (PB + 72) + '" x2="410" y2="' + (PB + 72) + '" style="stroke:var(--vel);stroke-width:1.8;stroke-dasharray:6 3"/><text class="zh" x="415" y="' + (PB + 76) + '">吸收量（右轴）</text>';
+    G.innerHTML = s;
+    readout(f, a);
+  }
+  function readout(f, a) {
+    const d = dose, marg = absorbed(Math.min(d + 100, 5100)) - a;
+    let zone;
+    if (d < 200) zone = '剂量 <200 mg：吸收率 90% 以上，几乎全收';
+    else if (d < 1000) zone = '200–1000 mg：转运体开始吃紧，吸收率往下走';
+    else zone = '>1000 mg：钠依赖性维生素C转运体（SVCT1）饱和，吸收率降到 50% 以下' + (d >= 2900 ? '；数克以上可降到 20% 以下' : '');
+    $('ro').innerHTML = '剂量 ' + Math.round(d) + ' mg · 吸收率 ' + (f * 100).toFixed(0) + '% · 吸收 ' + Math.round(a) + ' mg · 留在肠道 ' + Math.round(d - a) + ' mg' +
+      '<span>此处每多吃 100 mg，只多吸收约 ' + Math.max(0, marg).toFixed(0) + ' mg</span>' +
+      '<span>' + zone + '</span>' +
+      '<span>' + (d >= 2000 ? '毒性区间：长期每天超过 2000 mg，尿液草酸浓度会显著升高（原文，出处待查）' : '有效区间：满足酶促反应的辅因子需求；没吸收的留在肠道改变渗透压，超过肾阈值的经肾排泄') + '</span>';
+  }
+  function ui() {
+    $('d').value = d2sl(dose); $('d-v').textContent = Math.round(dose) + ' mg';
+    [100, 200, 1000, 2000, 5000].forEach(p => $('p' + p).classList.toggle('on', Math.abs(dose - p) < 0.5));
+    $('play').textContent = playing ? '暂停' : '播放：剂量从 10 扫到 5000';
+  }
+  function setDose(d) { dose = Math.max(10, Math.min(5000, d)); ui(); render(); }
+
+  /* ---------- 操作 ---------- */
+  $('d').oninput = e => { stop(); setDose(sl2d(+e.target.value)); };
+  [100, 200, 1000, 2000, 5000].forEach(p => { $('p' + p).onclick = () => { stop(); setDose(p); }; });
+  let playing = false, last = 0, u = 0;
+  function frame(t) {
+    if (!playing) return;
+    const dt = last ? Math.min(0.05, (t - last) / 1000) : 0; last = t;
+    u += dt / 7;                                                       // 7 秒扫完
+    if (u >= 1) { u = 1; playing = false; }
+    setDose(Math.pow(10, 1 + Math.log10(500) * u));
+    if (playing) requestAnimationFrame(frame);
+  }
+  function stop() { if (playing) { playing = false; ui(); } }
+  $('play').onclick = () => {
+    if (playing) { stop(); return; }
+    playing = true; last = 0; u = dose >= 4999 ? 0 : (Math.log10(dose) - 1) / Math.log10(500);
+    ui(); requestAnimationFrame(frame);
+  };
+  function pt(e) { const m = svg.getScreenCTM().inverse(), q = svg.createSVGPoint(); q.x = e.clientX; q.y = e.clientY; return q.matrixTransform(m); }
+  let drag = false;
+  svg.addEventListener('pointerdown', e => {
+    const q = pt(e);
+    if (q.x < XL - 6 || q.x > XR + 6 || q.y < PT || q.y > PB + 20) return;
+    stop(); drag = true; svg.setPointerCapture(e.pointerId); setDose(D(q.x));
+  });
+  svg.addEventListener('pointermove', e => { if (drag) setDose(D(pt(e).x)); });
+  const end = () => { drag = false; };
+  svg.addEventListener('pointerup', end); svg.addEventListener('pointercancel', end);
+
+  setDose(1000);
+  if (reduce) playing = false;
+}
+</script>
+</figure>
+<p>虽然维生素C是水溶性的，通常认为多余的部分会随尿液排出，但人体代谢维生素C的产物之一正是草酸。在人体内，维生素C会通过一系列生化反应降解，代谢途径中包含脱氢抗坏血酸，并最终产生草酸。如果长期超大剂量摄入，通常指每日超过 2000 mg，尿液中的草酸浓度会显著升高（出处待查）。（核对：2000 mg 也是美国给成人定的维生素C可耐受最高摄入量，那个上限主要依据的是渗透性腹泻这类肠道反应；另外，观察性研究里补充剂和结石的关系并非对所有性别和人群相同，个人结石史这些因素也要算进去。）</p>
+<p>水果中含有大量的膳食纤维和果胶。吃猕猴桃或刺梨时，维生素C是包裹在纤维里的，进入肠道的吸收过程是缓慢的。大剂量的高浓度补充剂如泡腾片会瞬间让血液中的维生素C浓度达到峰值，迫使肾脏在短时间内高压排泄。</p>
+<p>原文 / 审核。原文：“天然食物中含有生物类黄酮、钾和其他植物营养素。研究表明，类黄酮可以提高 VC 的利用率。因为吸收利用率高了，留在尿液中等待转化为草酸的’废物’自然就少了。”审核：人体研究大多发现食物来源和合成的维生素C生物利用度相近，类黄酮提高利用率的证据不足（待查）；而且这条推理和上面的流水线方向相反：变成草酸的是吸收进体内的那部分，没吸收的留在肠道，吸收得多不会让尿里等着变草酸的变少。站得住的是前一段”缓慢吸收 vs 瞬间峰值”那一层：同样的量分散吃，比一次冲到峰值，肾的压力小。</p>
+<p class="rel">连着：<a href="org.html#pvac">液泡</a>（细胞液里）、<a href="org.html#htr">转运蛋白</a>（会饱和）、<a href="mol.html#hcox">草酸钙</a>（超量变草酸）、<a href="mol.html#hcol">胶原</a>（羟化的辅因子）、<a href="mol.html#bfe">铁</a>（帮铁吸收）、<a href="org.html#bsoak">焯水与浸泡</a>（也流进水）、<a href="cell.html#bheat">加热与水</a>（流失进汤）</p></section>
+<section class="nd" id="bfe"><h2>铁</h2><div class="fm">Fe²⁺ / Fe³⁺</div><p class="core">没有生物能造铁，只能采。植物里是非血红素铁，容易被植酸、草酸夹住；肉里的血红素铁吸收得好。维C 帮非血红素铁吸收。</p>
+<p>膳食铁有两种形态。血红素铁主要在肉类和动物内脏里，以血红素结合的形式存在，走自己的吸收途径；非血红素铁在植物性食物里，动物性食物里也有，吸收前通常要在肠腔里还原、再由肠上皮细胞摄取，吸收率很受同餐搭配影响。吸收进来以后两种铁进同一个铁代谢池，用于血红蛋白、肌红蛋白和其他含铁蛋白质；进池以前，两种来源的生物利用度不同。</p>
+<p>两种铁共用一个总闸门：肝脏分泌的铁调素。铁充足或有炎症时铁调素升高，抑制膜铁转运蛋白把铁从肠细胞送进血；缺铁时铁调素降低。血红素铁同样受这个闸门和铁状态的调节，并不是完全绕过。</p>
+<p>非血红素铁的可调性最强。往下拉的：植酸（全谷物、豆类、坚果），茶、咖啡、可可里的多酚；往上推的：维生素C，这也是维生素C有效区间里的一项具体用途。草酸的影响见草酸那一节。所以搭配上：豆类、谷物或深绿色蔬菜同餐配甜椒、柑橘、猕猴桃或西兰花，冷冻西兰花也可以；茶、咖啡、高可可巧克力和富含非血红素铁的那一餐错开，尤其在需要提高铁吸收的时候。牛奶和钙对单餐铁吸收可能有影响，但长期饮食里的意义不确定，不必一概避开。蓝莓的维生素C含量低，不算在里面。</p>
+<p>红肉这一侧：较高的红肉摄入和结直肠癌风险升高有关，血红素铁是被提出的机制之一，加工肉和红肉的证据强度不同。被提出的机制有两条：血红素可能促进肠道里亚硝基化合物的形成；血红素促进氧化，可能增加丙二醛、4-羟基壬烯醛这类脂质过氧化产物，细胞和动物研究提示它们会影响肠上皮。这些是观察性关联加机制假说，不是确定的人体因果。有缺铁、贫血、铁过载风险或正在补铁，应依据化验结果并咨询医疗专业人员，不要仅凭饮食机制自行补铁或停用处方补充剂。这一段的出处待查。</p>
+<p class="rel">连着：<a href="mol.html#bvc">维生素C</a>（帮铁吸收）、<a href="mol.html#hheme">血红素</a>（两种形态）、<a href="mol.html#pphy">植酸</a>（夹住铁）、<a href="mol.html#poxa">草酸</a>（夹住铁）、<a href="tis.html#pvasc">维管束</a>（菠菜根系采铁）、<a href="org.html#hmito">线粒体</a>（铁硫簇传电子）、<a href="org.html#hnuc">细胞核</a>（造 DNA 原料）</p></section>
+<section class="nd" id="bk2"><h2>维生素K2</h2><div class="fm">C₄₆H₆₄O₂</div><p class="core">纳豆菌发酵时合成（式子是 MK-7），大豆本身几乎没有。作为辅因子羧化骨钙素，帮钙沉到骨里。</p>
+<p>纯大豆里几乎没有维生素K，纳豆芽孢杆菌在发酵中合成了长链的 K2（主要是 MK-7）。它的作用是作为辅因子羧化骨钙素和基质 Gla 蛋白，前者帮助钙沉积到骨骼，后者抑制血管钙化；“它是骨钙代谢的重要一环，但不是唯一的开关，维生素D、钙、力学负荷同样关键。”补 K2 不能简单说成把血钙”导入骨骼”、必然防止血管钙化。纳豆激酶和 K2 是两种不同成分，证据不能互相替代。服用华法林等抗凝药的人要保持维生素K摄入稳定，不要自行大幅改变纳豆摄入，用药时向医护人员确认。</p>
+<p class="rel">连着：<a href="cell.html#bfer">发酵</a>（纳豆菌合成）、<a href="tis.html#hbone">骨</a>（羧化骨钙素）</p></section>
+<section class="nd" id="bacr"><h2>丙烯酰胺</h2><div class="fm">C₃H₅NO</div><p class="core">淀粉类食物里的天冬酰胺遇上还原糖，在约 120°C 以上干热时生成，焦黄越深越多。</p>
+<p>旧理解：“糖醋类、红烧类菜品在烹饪中为实现美拉德反应加入了大量蔗糖，也就是中餐的炒糖色。”</p>
+<p>修正：中餐”炒糖色”其实是焦糖化，只有糖本身受热分解、聚合变色。糖-氨基酸褐变（美拉德反应）需要还原糖和氨基酸（蛋白质）一起参与，典型例子是煎肉、烤面包表皮、酱油的颜色和香气。红烧菜里两种反应往往同时发生：糖色来自焦糖化，肉表面的褐变和香味来自糖-氨基酸褐变。</p>
+<p>这和高温干热那条链是连着的：丙烯酰胺本身就是糖-氨基酸褐变的副产物，天冬酰胺是一种氨基酸，和还原糖在干热的表面上反应，所以”焦黄越深越多”。两种褐变都要表面先变干、温度越过沸点，水在场时都很难发生，这也是炖菜颜色浅、烤和煎颜色深的原因。</p>
+<p class="rel">连着：<a href="tis.html#bdry">高温干热</a>（淀粉加天冬酰胺）、<a href="sys.html#hdig">消化吸收</a>（吃进去）</p></section>
+<section class="nd" id="bbap"><h2>苯并[a]芘</h2><div class="fm">C₂₀H₁₂</div><p class="core">脂肪滴到明火或高温面上燃烧生成的多环芳烃，附在食物表面，也随油烟被吸进去。</p>
+<p>两条入口：吃进去和吸进去。油烟的特殊之处在第二条：“就算不吃那盘菜，站在灶边就已经吸入醛类、多环芳烃和细颗粒物。”</p>
+<p class="rel">连着：<a href="tis.html#bdry">高温干热</a>（脂肪燃烧）、<a href="sys.html#hdig">消化吸收</a>（吃进去，也吸进去）</p></section>
+<div class="colh">人体</div>
+<section class="nd" id="hatp"><h2>ATP</h2><div class="fm">C₁₀H₁₆N₅O₁₃P₃</div><p class="core">细胞里的能量货币。肌肉收缩时 ATP 的作用是让肌球蛋白头&quot;松手&quot;，用力的那一下靠的是上一轮水解预存的能量。</p>
+<p class="rel">连着：<a href="org.html#hmito">线粒体</a>（产出）、<a href="org.html#hsarc">肌节</a>（松手靠它）、<a href="sys.html#hene">供能三通道</a>（三条都为它）</p></section>
+<section class="nd" id="hacoa"><h2>乙酰CoA</h2><div class="fm">C₂₃H₃₈N₇O₁₇P₃S</div><p class="core">糖、脂肪、部分氨基酸最后都被切成两碳的乙酰基，挂在辅酶A 上送进三羧酸循环。</p>
+<p>碳骨架不是随便互换的，记三句。偶数碳脂肪酸在人体里通常不能净生成葡萄糖，因为它们只切出乙酰CoA；甘油和奇数碳脂肪酸（经丙酰CoA）可以给糖异生提供碳。氨基酸脱氨后的碳骨架可以进糖异生、酮体生成或别的途径，看是哪种氨基酸、身体处在什么状态（多余氨基酸被分解当能量，走的就是这条路）。丙二酰CoA 这类信号调节脂肪酸进线粒体，进食、运动、能量状态会让燃料比例动态变化，但不是”碳水一多，脂肪燃烧就在分子层面被锁死”那么绝对。</p>
+<p class="rel">连着：<a href="mol.html#bglu">葡萄糖</a>（糖酵解后汇入）、<a href="mol.html#bfa">脂肪酸</a>（β 氧化切成）、<a href="mol.html#baa">氨基酸</a>（碳骨架互转）、<a href="org.html#hmito">线粒体</a>（三羧酸循环）</p></section>
+<section class="nd" id="hpcr"><h2>磷酸肌酸</h2><div class="fm">C₄H₁₀N₃O₅P</div><p class="core">肌肉里的速效电池，把磷酸交给 ADP，约撑 10 秒。</p>
+<p class="rel">连着：<a href="sys.html#hene">供能三通道</a>（约 10 秒）</p></section>
+<section class="nd" id="hlac"><h2>乳酸</h2><div class="fm">C₃H₆O₃</div><p class="core">无氧糖酵解的产物，这条通道约撑 1–2 分钟。</p>
+<p>糖酵解在细胞质里进行，丙酮酸进线粒体再氧化；脂肪酸和部分氨基酸也从不同入口进到这条线。高强度活动时糖酵解很快，乳酸就在糖酵解通量高的时候形成，它可以被别的组织拿去用或再转化，不是”缺氧产生的废物”。</p>
+<p class="rel">连着：<a href="mol.html#bglu">葡萄糖</a>（无氧时）、<a href="sys.html#hene">供能三通道</a>（1–2 分钟）</p></section>
+<section class="nd" id="hfol"><h2>叶酸</h2><div class="fm">C₁₉H₁₉N₇O₆</div><p class="core">名字来自&quot;叶&quot;，绿叶菜里多。给 DNA 复制提供一碳单位，缺了分裂最快的细胞先出问题。</p>
+<p>叶酸和 B12 参与一碳代谢和同型半胱氨酸代谢，缺乏时补上能改善相关生化指标，但营养充足的人额外补，不等于临床疾病风险一定降低。它们在分裂线上的位置见细胞核。</p>
+<p class="rel">连着：<a href="sys.html#pleaf">绿叶菜</a>（叶里多）、<a href="org.html#hnuc">细胞核</a>（一碳单位）</p></section>
+<section class="nd" id="hheme"><h2>血红素</h2><div class="fm">C₃₄H₃₂FeN₄O₄</div><p class="core">卟啉环中心抓一个铁，红细胞靠它运氧。和叶绿素是同一种环，中心一个是铁一个是镁。</p>
+<p class="rel">连着：<a href="mol.html#bfe">铁</a>（两种形态）、<a href="mol.html#pchl">叶绿素 a</a>（同一种环）、<a href="cell.html#hrbc">红细胞</a>（运氧）</p></section>
+<section class="nd" id="hcol"><h2>胶原</h2><div class="fm">(甘-脯-羟脯)n</div><p class="core">骨、皮肤、肌腱里的主要结构蛋白，三肽&quot;甘氨酸-脯氨酸-羟脯氨酸&quot;一再重复，给骨韧性。把脯氨酸羟化那一步要维C 当辅因子。</p><p class="gx">笔记里还没有专门写这一格，这是通识。</p>
+<p class="rel">连着：<a href="mol.html#bvc">维生素C</a>（羟化的辅因子）、<a href="tis.html#hbone">骨</a>（韧）</p></section>
+<section class="nd" id="hhap"><h2>羟基磷灰石</h2><div class="fm">Ca₁₀(PO₄)₆(OH)₂</div><p class="core">骨和牙釉质里的矿物晶体，给硬度。骨像钢筋混凝土：胶原是钢筋，它是混凝土。</p><p class="gx">笔记里还没有专门写这一格，这是通识。</p>
+<p class="rel">连着：<a href="tis.html#hbone">骨</a>（硬）、<a href="tis.html#htee">牙与牙菌斑</a>（釉质）</p></section>
+<section class="nd" id="hcox"><h2>草酸钙</h2><div class="fm">CaC₂O₄</div><p class="core">草酸和钙在尿里过饱和时析出的晶体，最常见的结石成分，是一种不可逆的相变。</p>
+<p>肾结石中最常见的类型是草酸钙结石。当尿液中的草酸与钙结合，若浓度达到过饱和状态，就会析出晶体并逐渐累积成石。除了维生素C转化，饮食中直接摄入的高草酸食物（如菠菜、甜菜、欧芹、浓茶等）也是主要来源。</p>
+<p class="rel">连着：<a href="mol.html#bvc">维生素C</a>（超量变草酸）、<a href="mol.html#poxa">草酸</a>（和钙析出）、<a href="sys.html#hkid">肾</a>（结石）</p></section>
+<section class="nd" id="hura"><h2>尿酸</h2><div class="fm">C₅H₄N₄O₃</div><p class="core">嘌呤（C₅H₄N₄）的终产物，人缺尿酸氧化酶，就停在这一步。它是血里抗氧化的主力，浓度太高又会析出结晶。</p>
+<pre class="txt"><code>purine    = 食物嘌呤(约 20%) + 自己合成(约 80%)
+urate     = 黄嘌呤氧化酶(purine) -&gt; 尿酸 -&gt; 肾(约 70%) + 肠(约 30%)
+crystal   = 血尿酸 &gt; 溶解度上限 -&gt; 单钠尿酸盐结晶</code></pre>
+<p>“维生素C很难穿过血脑屏障，尿酸可以，脑脊液里尿酸是抗氧化主力”这一点是反的。脉络丛会用 SVCT2 主动把维生素C泵进脑脊液，脑脊液维生素C浓度约为血浆的数倍，神经元内部更高；尿酸在脑脊液中只有血浆的十分之一左右。尿酸是血浆里的抗氧化主力，不是脑里的。</p>
+<p>人类祖先丢失制造维生素C的基因（GULO，约六千万年前，整个类人猿亚目都丢了）和丢失尿酸酶基因（约一两千万年前，人猿超科）是两次独立的事件，相隔几千万年，并不是同时发生。（核对，待查：丢 GULO 的通常说是简鼻亚目，连眼镜猴也算在内，比类人猿亚目范围大一点。）尿酸酶失活使人类尿酸水平是其他哺乳动物的 5–10 倍，一种流行假说认为它部分补位了血浆抗氧化能力。“获得维生素C合成能力后人就变傻了”只能算玩笑，没有证据。</p>
+<p>而且维生素C有一个问题，合成太耗葡萄糖了，牛羊每天要用 4% 的葡萄糖合成维生素C，这已经是不小的演化压力了；相比之下，尿酸却只是代谢副产物再利用。</p>
+<p>虽然尿酸占据了血清抗氧化能力的 60%，但不意味着维生素C不重要，维生素C依旧占血清抗氧化能力的 15%～20%。维生素C由于还原性是尿酸的 8 倍，天然适合高效中和大量产生自由基的地方，比如被紫外线照射的皮肤，所以维生素C会显著减少紫外线损伤，对皮肤有极强的保护作用。同时，维生素C还是胶原蛋白合成酶（脯氨酸羟化酶）的辅助因子，没有它胶原蛋白合成不了。所以身体会把维生素C”泵”进皮肤，皮肤的维生素C水平是血液的 4–6 倍。如果缺乏维生素C，皮肤失去保护，胶原蛋白消耗更多，同时还无法补充，很快就会伤口不愈合，血管脆弱，得坏血病。这一段的数字（4%、60%、15%～20%、8 倍、4–6 倍）待查出处。</p>
+<p>虽然无法主动合成，但这东西植物很喜欢造，对于生活在热带雨林里啃水果的祖先来说，简直是唾手可得。</p>
+<p>综上所述，抗氧化主力选尿酸而非维生素C，是非常划算，能让人变聪明，减少能量消耗，代价也只是偶尔得吃点水果蔬菜，直到一群猴子登上了帆船……</p>
+<p>原文 / 审核。“能让人变聪明”和上面自己说的”变傻了只能算玩笑”是同一类说法，没有证据，当玩笑留着；“减少能量消耗”和”代价只是偶尔吃点水果蔬菜”是这段推理站得住的部分。尿酸在血浆中有化学抗氧化作用，但这不等于高尿酸有益，下面嘌呤那段就是它越过阈值的那一头。</p>
+<p>嘌呤不是能量的单位，而是构成能量货币（ATP、ADP）和遗传物质（DNA、RNA）的核心含氮杂环碱基。ATP 由腺嘌呤、核糖和三个磷酸基团组成，高能磷酸键储存并释放能量，腺嘌呤是分子的碱基骨架。</p>
+<p>临床营养学上按每 100 g 食物里的嘌呤含量分三档：低嘌呤小于 50 mg；中嘌呤 50–150 mg（如三文鱼约 120–150 mg、金枪鱼约 120–150 mg、鸡胸肉约 130 mg）；高嘌呤大于 150 mg（如沙丁鱼约 210–300 mg、动物内脏约 250–400 mg）。动物内脏高，是因为肝脏、胰脏这些器官细胞排列紧密，细胞核多、体积大，单位重量里的 DNA 和 RNA 多。</p>
+<p>原文 / 审核。原文：“沙丁鱼等小型鱼类：肌肉中富含能量代谢活跃的肌纤维（含大量 ATP、ADP），且常连带鱼皮、鱼籽或部分小内脏食用，核酸含量高。”审核：食物嘌呤主要按核酸（DNA、RNA）和肌苷酸、次黄嘌呤这类游离嘌呤来算；鱼死后肌肉里的 ATP 会降解成肌苷酸（鲜味的来源），所以和 ATP 有间接关系，但”肌纤维能量代谢活跃所以 ATP 多”不是主因。后半句”常连皮、籽、小内脏一起吃，核酸多”更像主因（待查）。</p>
+<p>摄入以后的路径是一样的：人体的嘌呤约 80% 由自己合成，约 20% 来自食物；无论是中嘌呤的三文鱼还是高嘌呤的沙丁鱼、内脏，嘌呤最终都被黄嘌呤氧化酶氧化成尿酸，主要经肾随尿（约 70%）和经肠随粪（约 30%）排出。正常浓度下尿酸有抗氧化作用；短期或长期大量摄入高嘌呤食物，尿酸生成超过肾的排泄上限，血尿酸浓度越过溶解度上限（约 420 μmol/L）时，会析出针状的单钠尿酸盐结晶，沉积在关节或肾脏，可能引发痛风、尿酸性肾结石或痛风性肾病。这几个比例、420 μmol/L 和各食物的毫克数待查出处，可对照日本的食品嘌呤含量表。</p>
+<p>这和维生素C那条线是同一个模型：有效区间里尿酸是血浆的抗氧化主力，越过溶解度阈值就从溶液里析出结晶，也就是开头说的”代谢产物浓度超过物理化学平衡的阈值，导致不可逆的相变”。草酸钙结石和尿酸盐结晶，是同一种失衡落在两种物质上。</p>
+<p>日常参考：尿酸正常且无痛风史的人，正常吃中嘌呤食物（如三文鱼、鸡胸肉）并保持充足饮水，通常可正常代谢；高尿酸或痛风的人要控制高嘌呤食物的频率和单次分量，避免集中大量吃沙丁鱼、动物内脏。</p>
+<p class="rel">连着：<a href="sys.html#hkid">肾</a>（析出）</p></section>
+<section class="nd" id="htrp"><h2>色氨酸</h2><div class="fm">C₁₁H₁₂N₂O₂</div><p class="core">必需氨基酸，血清素唯一的原料。但吃进去九成以上在肝里走犬尿氨酸途径，进脑的只有约 1–2%。</p>
+<pre class="txt"><code>trp = 食物蛋白里的色氨酸                                       # 必需氨基酸，只能吃进来
+trp -&gt; 肝脏 犬尿氨酸途径                         (&gt; 90%)       [色氨酸2,3-双加氧酶 TDO；皮质醇可诱导它]
+trp -&gt; 血脑屏障(大分子中性氨基酸载体, 与别的氨基酸竞争)
+    -&gt; 脑内 血清素                               (约 1%–2%)    [需 B6]
+5-HT(肠道嗜铬细胞) -&gt; 血液 -&gt; 血小板储存                       # 全身 90% 以上的血清素，不进脑
+松果体(夜里, SCN 放行): 血清素 -&gt; 褪黑素                       # 夜里见强光会被压下去</code></pre>
+<p>“色氨酸是合成血清素的唯一来源。”色氨酸是必需氨基酸，人体无法自身合成，必须通过膳食蛋白质摄入；如果饮食中长期缺乏色氨酸，脑内血清素的合成将直接受到抑制。它在九种必需氨基酸里份额最小（参照份额 6 mg/g）。</p>
+<p>增加色氨酸摄入可以在一定程度上提升血清素水平，但最终的合成效率还受三样东西调控：光照刺激（激活色氨酸羟化酶，待查）、维生素 B6 浓度（B6 是把 5-羟色氨酸变成血清素那一步的辅酶），以及跨血脑屏障的转运效率。最后这一条是个竞争问题：色氨酸必须通过大分子中性氨基酸载体才能进入大脑，这个载体是竞争性的，血液中其他氨基酸浓度过高时，会竞争性抑制色氨酸的入脑效率。</p>
+<p>吃进去的色氨酸怎么分：仅约 1%–2% 用于大脑血清素的合成，超过 90% 经肝脏的犬尿氨酸途径代谢掉（常见估值）。另一方面，全身约 90% 以上的血清素由肠道嗜铬细胞制造。这些血清素除了在局部调节肠道蠕动，很大一部分释放进血液，立刻被血小板吸收储存，随血液循环游走全身，在身体受损时帮助血管收缩和止血。</p>
+<figure class="f-rhythm box"><span class="tag">图 · 色氨酸的分流与 24 小时节律</span>
+<style>
+.f-rhythm{margin:2.2em 0;padding:34px 20px 18px}
+.f-rhythm svg{width:100%;height:auto;display:block;background-image:linear-gradient(var(--g1) 1px,transparent 1px),linear-gradient(90deg,var(--g1) 1px,transparent 1px);background-size:20px 20px;user-select:none;-webkit-user-select:none}
+.f-rhythm .ctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
+.f-rhythm button{font:12px ui-monospace,Menlo,Consolas,monospace;padding:7px 11px;min-height:36px;border:1px solid var(--rule);background:none;color:var(--ink);cursor:pointer}
+.f-rhythm button:hover{border-color:var(--acc);color:var(--acc)}
+.f-rhythm button.main,.f-rhythm button.on{background:var(--accfill);border-color:var(--accfill);color:var(--accink)}
+.f-rhythm input[type=range]{accent-color:var(--acc);width:110px}
+.f-rhythm label{display:inline-flex;align-items:center;gap:6px;font:12px ui-monospace,Menlo,Consolas,monospace;color:var(--mute);min-height:36px}
+.f-rhythm label b{font-weight:400;color:var(--ink);min-width:4.6em}
+.f-rhythm .ro{margin:12px 0 0;font:13px/1.7 ui-monospace,Menlo,Consolas,monospace;color:var(--ink)}
+.f-rhythm .ro span{display:block;color:var(--mute)}
+.f-rhythm .ro span.cur{color:var(--ink)}
+.f-rhythm .mono{font:11px ui-monospace,Menlo,Consolas,monospace;fill:var(--mute)}
+.f-rhythm .zh{font-size:11.5px;fill:var(--mute)}
+.f-rhythm .zi{font-size:12px;fill:var(--ink)}
+.f-rhythm .sym{font:italic 13px Georgia,serif;fill:var(--ink)}
+.f-rhythm .tg rect{fill:var(--accfill)}
+.f-rhythm .tg text{font:600 10px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.1em;fill:var(--accink)}
+</style>
+<svg viewBox="0 0 540 440" role="img" aria-label="色氨酸分流图：色氨酸池分成肝脏犬尿氨酸途径、脑内血清素和其他三路，压力调分流阀，光照接到血清素或视交叉上核；下方是皮质醇和褪黑素的 24 小时曲线">
+<defs>
+<pattern id="f-rhythm-hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" style="stroke:var(--acc);stroke-width:1"/></pattern>
+<marker id="f-rhythm-ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" style="fill:var(--mute)"/></marker>
+<marker id="f-rhythm-ara" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" style="fill:var(--acc)"/></marker>
+</defs>
+<g id="f-rhythm-g"></g>
+</svg>
+<div class="ctl">
+<button id="f-rhythm-m-o" class="on">原文的说法</button>
+<button id="f-rhythm-m-r">审核后的说法</button>
+<button id="f-rhythm-nl">夜里开强光：关</button>
+<button id="f-rhythm-play" class="main">播放：走一天</button>
+</div>
+<div class="ctl">
+<label>压力 <input type="range" id="f-rhythm-s" min="0" max="100" step="1" value="30"><b id="f-rhythm-s-v"></b></label>
+<label>白天光照 <input type="range" id="f-rhythm-l" min="0" max="1" step="0.01" value="0.62"><b id="f-rhythm-l-v"></b></label>
+</div>
+<p class="ro" id="f-rhythm-ro"></p>
+<figcaption>上半是吃进去的色氨酸怎么分：绝大部分在肝脏走犬尿氨酸途径，进脑做血清素的只有约 1%–2%（这一路放大 20 倍画），皮质醇作用在肝脏那个分流阀上。拖压力滑块看阀门开大，拖光照滑块看光照接到哪里；两个按钮切换原文和审核后的读法：原文里光照是"白天攒血清素"，审核后光照接到视交叉上核去对表。下半是皮质醇早高、褪黑素夜高的 24 小时节律，可以打开"夜里开强光"，或点曲线区域把时刻游标移过去。分流比例和曲线形状都是示意，数值不对应个人情况。</figcaption>
+<script>
+{
+  const F = document.querySelector('.f-rhythm');
+  const $ = id => F.querySelector('#f-rhythm-' + id);
+  const svg = F.querySelector('svg'), G = $('g');
+  const reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  const tw = s => { let w = 0; for (const ch of s) w += /[\u3000-\u9fff\uff00-\uffef]/.test(ch) ? 10.5 : 6.4; return w; };
+  const tag = (x, y, s) => '<g class="tg"><rect x="' + x + '" y="' + (y - 11) + '" width="' + (tw(s) + 12).toFixed(1) + '" height="16"/><text x="' + (x + 6) + '" y="' + (y + 1) + '">' + s + '</text></g>';
+  const clamp = (a, lo, hi) => Math.max(lo, Math.min(hi, a));
+
+  /* ---------- 玩具模型（示意） ---------- */
+  const st = { mode: 'o', s: 30, l: 0.62, nl: false, t: 7.75 };
+  const lux = v => 300 * Math.pow(100000 / 300, v);                       // 滑块 0..1 → 300..100,000 lux
+  const lightF = v => clamp(Math.log10(lux(v) / 300) / Math.log10(10000 / 300), 0, 1.25) / 1.25;   // 0..1，10,000 lux 时约 0.8
+  function split(s) {                                                        // 色氨酸去向：分流阀开度随皮质醇变大
+    const v = 1 + 1.5 * s / 100;
+    const wk = 0.92 * v, wb = 0.015, wo = 0.065, T = wk + wb + wo;
+    return { kyn: wk / T, brain: wb / T, other: wo / T, valve: v };
+  }
+  function store(m, s, l) {                                                  // 原文：白天"血清素储备"随光照涨；审核：光照不改储备
+    const b = split(s).brain / 0.015;
+    return m === 'o' ? b * (0.35 + 0.65 * lightF(l)) : 1;
+  }
+  const hrs = t => ((t % 24) + 24) % 24;
+  function cortisol(t, s, l) {                                               // 清晨最高、入睡前最低；压力让晚上降不下去
+    const h = hrs(t - 6), a = 0.6 + 0.4 * lightF(l);
+    let c = h < 1.75 ? 0.18 + 0.72 * a * Math.pow(h / 1.75, 1.5) : 0.12 + 0.78 * a * Math.exp(-(h - 1.75) / 4.5);
+    if (h >= 1.75) c += 0.32 * (s / 100) * (1 - Math.exp(-(h - 1.75) / 4));
+    return clamp(c, 0, 1);
+  }
+  function melatonin(t, m, s, l, nl) {                                       // 入夜开始升、后半夜高峰、天亮消失
+    const on = 21 + (nl ? 1.5 : 0), u = hrs(t - on);
+    let amp;
+    if (m === 'o') amp = clamp(0.25 + 0.75 * store('o', s, l), 0, 1) * (1 - 0.45 * s / 100);   // 原文：储备越多越顺；皮质醇不降则升不上来
+    else amp = 0.55 + 0.45 * lightF(l);                                      // 审核：白天光照把表对准，夜间信号更分明
+    let v = u < 10 ? amp * Math.pow(Math.sin(Math.PI * u / 10), 1.4) : 0;
+    const tt = hrs(t);
+    if (nl && tt >= 21 && tt < 23.5) v *= 0.25;                              // 夜里见强光被压下去
+    return v;
+  }
+
+  /* ---------- 画面 ---------- */
+  const PX0 = 44, PX1 = 520, PY0 = 312, PY1 = 412;
+  const tx = t => PX0 + (PX1 - PX0) * t / 24, ty = v => PY1 - (PY1 - PY0) * v;
+  function strip() {
+    const L = ['输入', '加工', '调控', '输出'];
+    let s = '';
+    L.forEach((n, i) => {
+      const x = 150 + i * 96, on = i === 2;
+      s += '<rect x="' + x + '" y="8" width="86" height="20" style="fill:' + (on ? 'var(--accfill)' : 'none') + ';stroke:' + (on ? 'var(--accfill)' : 'var(--rule)') + '"/>';
+      s += '<text x="' + (x + 43) + '" y="22" text-anchor="middle" style="font:600 11px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.1em;fill:' + (on ? 'var(--accink)' : 'var(--mute)') + '">' + n + '</text>';
+      if (i < 3) s += '<text class="mono" x="' + (x + 91) + '" y="22" text-anchor="middle">·</text>';
+    });
+    s += '<text class="mono" x="20" y="22">身体流水线</text>';
+    return s;
+  }
+  function node(x, y, w, h, t1, t2, hi, dim) {
+    let s = '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" style="fill:' + (hi ? 'var(--hov)' : 'var(--paper)') + ';stroke:' + (hi ? 'var(--acc)' : 'var(--rule)') + ';stroke-width:1;opacity:' + (dim ? 0.35 : 1) + '"/>';
+    s += '<text class="zi" x="' + (x + 7) + '" y="' + (y + 15) + '" style="opacity:' + (dim ? 0.4 : 1) + '">' + t1 + '</text>';
+    if (t2) s += '<text class="zh" x="' + (x + 7) + '" y="' + (y + 29) + '" style="opacity:' + (dim ? 0.4 : 1) + '">' + t2 + '</text>';
+    return s;
+  }
+  const pct = x => (x * 100).toFixed(x < 0.1 ? 2 : 1) + '%';
+  function render() {
+    const m = st.mode, sp = split(st.s), o = m === 'o';
+    let s = strip();
+    s += tag(20, 52, '色氨酸的分流');
+    // 色氨酸池
+    const cx = 74, cy = 176;
+    s += '<line x1="8" y1="' + cy + '" x2="' + (cx - 40) + '" y2="' + cy + '" style="stroke:var(--mute);stroke-width:1" marker-end="url(#f-rhythm-ar)"/>';
+    s += '<text class="zh" x="8" y="' + (cy - 8) + '">食物蛋白</text>';
+    s += '<circle cx="' + cx + '" cy="' + cy + '" r="36" style="fill:var(--plane);stroke:var(--acc);stroke-width:1.2"/>';
+    s += '<text class="zi" x="' + cx + '" y="' + (cy - 2) + '" text-anchor="middle">色氨酸</text><text class="zh" x="' + cx + '" y="' + (cy + 14) + '" text-anchor="middle">必需氨基酸</text>';
+    // 三条流：总宽 56 对应 100%
+    const W = 56, yk = 120, yb = 196, yo = 252, xE = 376;
+    const band = (y, th, sty) => '<path d="M' + (cx + 34) + ',' + cy + ' C' + (cx + 80) + ',' + cy + ' ' + (cx + 70) + ',' + y + ' ' + (cx + 120) + ',' + y + ' L' + xE + ',' + y + '" style="fill:none;stroke-width:' + th.toFixed(2) + ';' + sty + '"/>';
+    s += band(yk, Math.max(1, W * sp.kyn), 'stroke:var(--acc);stroke-opacity:.42');
+    s += band(yo, Math.max(1, W * sp.other), 'stroke:var(--mute);stroke-opacity:.5');
+    const thB = W * sp.brain * 20;                                          // 放大 20 倍
+    s += band(yb, thB, 'stroke:var(--hin);stroke-opacity:.55');
+    s += '<text class="mono" x="' + (cx + 128) + '" y="' + (yb + thB / 2 + 13) + '">×20 放大</text>';
+    // 血脑屏障
+    s += '<line x1="232" y1="' + (yb - 22) + '" x2="232" y2="' + (yb + 22) + '" style="stroke:var(--ink);stroke-width:1.4;stroke-dasharray:3 3"/>';
+    s += '<text class="zh" x="232" y="' + (yb - 26) + '" text-anchor="middle">血脑屏障</text>';
+    // 分流阀
+    const vx = 232, ang = clamp((sp.valve - 1) / 1.5, 0, 1) * 70;
+    s += '<circle cx="' + vx + '" cy="' + yk + '" r="11" style="fill:var(--paper);stroke:var(--acc);stroke-width:1.4"/>';
+    s += '<line x1="' + vx + '" y1="' + (yk - 9) + '" x2="' + vx + '" y2="' + (yk + 9) + '" transform="rotate(' + (90 - ang).toFixed(1) + ' ' + vx + ' ' + yk + ')" style="stroke:var(--acc);stroke-width:2.2"/>';
+    s += '<text class="sym" x="' + (vx + 15) + '" y="' + (yk + 22) + '">TDO</text><text class="zh" x="' + (vx + 48) + '" y="' + (yk + 22) + '">分流阀 · 开度 ×' + sp.valve.toFixed(2) + '</text>';
+    // 皮质醇节点 → 阀门
+    s += node(196, 58, 74, 22, '皮质醇', '', st.s > 50, false);
+    s += '<text class="zh" x="196" y="51">压力 →</text>';
+    s += '<line x1="' + vx + '" y1="80" x2="' + vx + '" y2="' + (yk - 13) + '" style="stroke:var(--acc);stroke-width:' + (0.8 + 1.6 * st.s / 100).toFixed(2) + ';stroke-dasharray:3 2" marker-end="url(#f-rhythm-ara)"/>';
+    // 终点节点
+    s += node(xE, yk - 16, 144, 34, '肝脏 · 犬尿氨酸途径', pct(sp.kyn), false, false);
+    s += node(272, yb - 17, 86, 34, '脑内血清素', pct(sp.brain), o, false);
+    s += node(xE + 22, yb - 17, 122, 34, '松果体 · 褪黑素', '夜里才开工', !o, false);
+    s += '<line x1="358" y1="' + yb + '" x2="' + (xE + 20) + '" y2="' + yb + '" style="stroke:var(--mute);stroke-width:1" marker-end="url(#f-rhythm-ar)"/>';
+    s += node(xE, yo - 16, 144, 30, '其他（蛋白质合成等）', '', false, false);
+    s += '<text class="mono" x="' + (xE + 112) + '" y="' + (yo + 3) + '">' + pct(sp.other) + '</text>';
+    // 光照
+    const sx = 318, sy = 70, lf = lightF(st.l);
+    s += '<circle cx="' + sx + '" cy="' + sy + '" r="' + (6 + 6 * lf).toFixed(1) + '" style="fill:var(--acc);fill-opacity:' + (0.25 + 0.6 * lf).toFixed(2) + ';stroke:var(--acc)"/>';
+    for (let k = 0; k < 8; k++) { const a = k * Math.PI / 4, r0 = 15 + 4 * lf, r1 = r0 + 4 + 5 * lf; s += '<line x1="' + (sx + r0 * Math.cos(a)).toFixed(1) + '" y1="' + (sy + r0 * Math.sin(a)).toFixed(1) + '" x2="' + (sx + r1 * Math.cos(a)).toFixed(1) + '" y2="' + (sy + r1 * Math.sin(a)).toFixed(1) + '" style="stroke:var(--acc);stroke-width:1"/>'; }
+    s += '<text class="zh" x="' + (sx - 18) + '" y="' + (sy - 24) + '" text-anchor="end">白天光照</text>';
+    s += '<text class="mono" x="' + (sx + 30) + '" y="' + (sy - 24) + '">' + Math.round(lux(st.l)).toLocaleString('en-US') + ' lux</text>';
+    s += node(404, 54, 116, 32, '视交叉上核', '对表', !o, o);
+    if (o) {
+      s += '<line x1="' + (sx - 4) + '" y1="' + (sy + 20) + '" x2="' + 308 + '" y2="' + (yb - 19) + '" style="stroke:var(--acc);stroke-width:1.4" marker-end="url(#f-rhythm-ara)"/>';
+      s += '<text class="zh" x="300" y="' + (yb - 52) + '" text-anchor="end" style="fill:var(--acc)">攒血清素</text>';
+      s += '<path d="M230,70 C270,70 284,140 296,' + (yb - 19) + '" style="fill:none;stroke:var(--hbd);stroke-width:1;stroke-dasharray:3 3" marker-end="url(#f-rhythm-ar)"/>';
+      s += '<text class="zh" x="262" y="146" style="fill:var(--hbd)">受体↓</text>';
+      s += '<line x1="358" y1="' + (yb + 8) + '" x2="' + (xE + 20) + '" y2="' + (yb + 8) + '" style="stroke:var(--acc);stroke-width:' + (0.6 + 1.6 * clamp(store('o', st.s, st.l), 0, 1.2)).toFixed(2) + '"/>';
+      s += '<text class="zh" x="360" y="' + (yb + 22) + '" style="fill:var(--acc)">储备越多越顺</text>';
+    } else {
+      s += '<line x1="' + (sx + 20) + '" y1="' + sy + '" x2="402" y2="' + sy + '" style="stroke:var(--acc);stroke-width:1.4" marker-end="url(#f-rhythm-ara)"/>';
+      s += '<line x1="462" y1="86" x2="462" y2="' + (yb - 19) + '" style="stroke:var(--acc);stroke-width:1.2;stroke-dasharray:4 3" marker-end="url(#f-rhythm-ara)"/>';
+      s += '<text class="zh" x="468" y="' + (yb - 52) + '" style="fill:var(--acc)">夜里放行</text>';
+      s += '<rect x="244" y="' + (yb - 12) + '" width="24" height="24" style="fill:url(#f-rhythm-hatch);opacity:' + (0.25 + 0.6 * st.s / 100).toFixed(2) + '"/>';
+      s += '<text class="sym" x="256" y="' + (yb + 36) + '" text-anchor="middle" style="fill:var(--acc)">?</text>';
+      s += '<text class="zh" x="266" y="' + (yb + 36) + '">降多少，人体里没有数</text>';
+    }
+    // ---------- 24 小时 ----------
+    s += tag(20, 290, '24 小时节律 · 示意');
+    for (let h = 0; h <= 24; h += 3) {
+      s += '<line x1="' + tx(h) + '" y1="' + PY1 + '" x2="' + tx(h) + '" y2="' + (PY1 + 4) + '" style="stroke:var(--rule)"/>';
+      s += '<text class="mono" x="' + tx(h) + '" y="' + (PY1 + 16) + '" text-anchor="middle">' + h + '</text>';
+    }
+    s += '<text class="mono" x="' + (PX1 + 2) + '" y="' + (PY1 + 28) + '" text-anchor="end">时</text>';
+    s += '<rect x="' + tx(6) + '" y="' + PY0 + '" width="' + (tx(18) - tx(6)) + '" height="' + (PY1 - PY0) + '" style="fill:var(--acc);fill-opacity:' + (0.03 + 0.12 * lf).toFixed(3) + '"/>';
+    s += '<text class="zh" x="' + tx(12) + '" y="' + (PY0 - 6) + '" text-anchor="middle">白天</text>';
+    s += '<rect x="' + tx(23) + '" y="' + (PY1 - 6) + '" width="' + (tx(24) - tx(23)) + '" height="6" style="fill:var(--mute);opacity:.5"/><rect x="' + tx(0) + '" y="' + (PY1 - 6) + '" width="' + (tx(7) - tx(0)) + '" height="6" style="fill:var(--mute);opacity:.5"/>';
+    s += '<text class="zh" x="' + tx(3.5) + '" y="' + (PY1 - 10) + '" text-anchor="middle">睡眠 23–7</text>';
+    if (st.nl) s += '<rect x="' + tx(21) + '" y="' + PY0 + '" width="' + (tx(23.5) - tx(21)) + '" height="' + (PY1 - PY0) + '" style="fill:url(#f-rhythm-hatch);opacity:.35"/><text class="zh" x="' + tx(22.25) + '" y="' + (PY0 - 6) + '" text-anchor="middle" style="fill:var(--acc)">夜里强光</text>';
+    s += '<line x1="' + PX0 + '" y1="' + PY1 + '" x2="' + PX1 + '" y2="' + PY1 + '" style="stroke:var(--rule)"/>';
+    let pc = '', pm = '';
+    for (let k = 0; k <= 192; k++) {
+      const t = 24 * k / 192;
+      pc += (k ? 'L' : 'M') + tx(t).toFixed(1) + ',' + ty(cortisol(t, st.s, st.l)).toFixed(1);
+      pm += (k ? 'L' : 'M') + tx(t).toFixed(1) + ',' + ty(melatonin(t, m, st.s, st.l, st.nl)).toFixed(1);
+    }
+    s += '<path d="' + pc + '" style="fill:none;stroke:var(--hbd);stroke-width:1.8"/>';
+    s += '<path d="' + pm + '" style="fill:none;stroke:var(--hin);stroke-width:1.8"/>';
+    // 曲线标签
+    const lc = tx(10.5), lcy = ty(cortisol(10.5, st.s, st.l));
+    s += '<line x1="' + lc + '" y1="' + lcy + '" x2="' + (lc + 22) + '" y2="' + (lcy - 16) + '" style="stroke:var(--hbd);stroke-width:.8"/><text class="zh" x="' + (lc + 25) + '" y="' + (lcy - 18) + '" style="fill:var(--hbd)">皮质醇 · 清晨最高</text>';
+    const lm = tx(2.2), lmy = ty(melatonin(2.2, m, st.s, st.l, st.nl));
+    s += '<line x1="' + lm + '" y1="' + lmy + '" x2="' + (lm + 20) + '" y2="' + (lmy - 14) + '" style="stroke:var(--hin);stroke-width:.8"/><text class="zh" x="' + (lm + 23) + '" y="' + (lmy - 16) + '" style="fill:var(--hin)">褪黑素 · 夜高</text>';
+    // 时刻游标
+    const cx2 = tx(st.t), cc = cortisol(st.t, st.s, st.l), mm = melatonin(st.t, m, st.s, st.l, st.nl);
+    s += '<line x1="' + cx2 + '" y1="' + (PY0 - 2) + '" x2="' + cx2 + '" y2="' + PY1 + '" style="stroke:var(--acc);stroke-width:1"/>';
+    s += '<circle cx="' + cx2 + '" cy="' + ty(cc) + '" r="3.5" style="fill:var(--hbd)"/><circle cx="' + cx2 + '" cy="' + ty(mm) + '" r="3.5" style="fill:var(--hin)"/>';
+    s += '<rect x="' + PX0 + '" y="' + PY0 + '" width="' + (PX1 - PX0) + '" height="' + (PY1 - PY0) + '" style="fill:transparent;cursor:crosshair" id="f-rhythm-hit"/>';
+    G.innerHTML = s;
+    readout(sp, cc, mm);
+  }
+  const hhmm = t => { const h = hrs(t), H = Math.floor(h), M = Math.floor((h - H) * 60); return (H < 10 ? '0' : '') + H + ':' + (M < 10 ? '0' : '') + M; };
+  function readout(sp, cc, mm) {
+    const o = st.mode === 'o', L = lux(st.l);
+    const where = L < 600 ? '相当于室内照明（300–500 lux）' : L < 8000 ? '介于室内和室外之间' : L < 50000 ? '相当于室外（10,000 lux 以上）' : '接近晴天（约 100,000 lux）';
+    const so = '原文：皮质醇把分流阀开到 ×' + sp.valve.toFixed(2) + '，进脑的份额 ' + pct(sp.brain) + '；光照在攒白天的血清素，储备约为平时的 ' + store('o', st.s, st.l).toFixed(2) + ' 倍，夜里兑成褪黑素';
+    const sr = '审核：阀门受皮质醇诱导这个方向是真的，但脑内血清素降多少没有可套用的数；光照不攒血清素，而是经视交叉上核对表，松果体夜里现做血清素再转褪黑素' + (st.nl ? '，夜里见强光会把它压下去' : '');
+    $('ro').innerHTML = '色氨酸去向（示意）：犬尿氨酸 ' + pct(sp.kyn) + ' · 脑内血清素 ' + pct(sp.brain) + ' · 其他 ' + pct(sp.other) +
+      '<span>白天光照 ' + Math.round(L).toLocaleString('en-US') + ' lux，' + where + '</span>' +
+      '<span class="' + (o ? 'cur' : '') + '">' + so + '</span>' +
+      '<span class="' + (o ? '' : 'cur') + '">' + sr + '</span>' +
+      '<span>' + hhmm(st.t) + ' · 皮质醇（相对）' + cc.toFixed(2) + ' · 褪黑素（相对）' + mm.toFixed(2) + (st.s > 60 ? ' · 压力大时晚上的皮质醇降不下去' : '') + '</span>';
+  }
+  function ui() {
+    $('m-o').classList.toggle('on', st.mode === 'o'); $('m-r').classList.toggle('on', st.mode === 'r');
+    $('nl').classList.toggle('on', st.nl); $('nl').textContent = '夜里开强光：' + (st.nl ? '开' : '关');
+    $('s-v').textContent = st.s + ' / 100';
+    $('l-v').textContent = Math.round(lux(st.l)).toLocaleString('en-US') + ' lux';
+    $('play').textContent = playing ? '暂停' : '播放：走一天';
+  }
+  function refresh() { ui(); render(); }
+
+  /* ---------- 操作 ---------- */
+  $('m-o').onclick = () => { st.mode = 'o'; refresh(); };
+  $('m-r').onclick = () => { st.mode = 'r'; refresh(); };
+  $('nl').onclick = () => { st.nl = !st.nl; refresh(); };
+  $('s').oninput = e => { st.s = +e.target.value; refresh(); };
+  $('l').oninput = e => { st.l = +e.target.value; refresh(); };
+  let playing = false, last = 0;
+  function frame(ts) {
+    if (!playing) return;
+    const dt = last ? Math.min(0.05, (ts - last) / 1000) : 0; last = ts;
+    st.t = hrs(st.t + dt * 2);                                               // 一秒走两小时
+    render(); requestAnimationFrame(frame);
+  }
+  $('play').onclick = () => { playing = !playing; last = 0; if (playing) requestAnimationFrame(frame); ui(); };
+  function pt(e) { const mx = svg.getScreenCTM().inverse(), q = svg.createSVGPoint(); q.x = e.clientX; q.y = e.clientY; return q.matrixTransform(mx); }
+  let drag = false;
+  const setT = e => { const q = pt(e); if (q.x >= PX0 && q.x <= PX1 && q.y >= PY0 - 10 && q.y <= PY1 + 20) { st.t = clamp((q.x - PX0) / (PX1 - PX0) * 24, 0, 23.99); render(); return true; } return false; };
+  svg.addEventListener('pointerdown', e => { if (setT(e)) { drag = true; if (playing) { playing = false; ui(); } svg.setPointerCapture && svg.setPointerCapture(e.pointerId); } });
+  svg.addEventListener('pointermove', e => { if (drag) setT(e); });
+  svg.addEventListener('pointerup', () => { drag = false; });
+  svg.addEventListener('pointercancel', () => { drag = false; });
+  refresh();
+  if (reduce) playing = false;
+}
+</script>
+</figure>
+<p class="rel">连着：<a href="mol.html#baa">氨基酸</a>（其中一种）、<a href="mol.html#h5ht">血清素</a>（羟化脱羧）、<a href="sys.html#hliv">肝</a>（九成走犬尿氨酸）</p></section>
+<section class="nd" id="h5ht"><h2>血清素</h2><div class="fm">C₁₀H₁₂N₂O</div><p class="core">色氨酸羟化、脱羧后得到。&quot;血清素升高就情绪变好&quot;这种单链要打问号。</p>
+<p>所以大脑中的血清素并非来自肠道：外周血液中的血清素无法通过血脑屏障。中枢神经系统用血液中能穿透血脑屏障的原料，也就是色氨酸，在脑内自主加工合成血清素（用掉的正是上面那 1%–2%），用来调节情绪、睡眠和认知。</p>
+<p class="rel">连着：<a href="mol.html#htrp">色氨酸</a>（羟化脱羧）、<a href="mol.html#hmel">褪黑素</a>（再加两步）、<a href="org.html#hsyn">突触</a>（递质）</p></section>
+<section class="nd" id="hmel"><h2>褪黑素</h2><div class="fm">C₁₃H₁₆N₂O₂</div><p class="core">松果体夜里用血清素再加两步做成，天黑才放，光照压住它。</p>
+<p>原文：当视网膜接收到光线，特别是蓝光波段时，信号经视网膜下丘脑束传到视交叉上核，进而刺激血清素的分泌；血清素是褪黑素的前体，白天的血清素储备越多，入睡后转化为褪黑素的过程就越顺畅；夜里活动缺乏光照导致血清素低，会影响当下精神状态，也可能让后续睡眠变差，形成恶性循环。</p>
+<p>审核：通路的前半段对，光信号确实经视网膜下丘脑束进视交叉上核。后半段的”白天攒血清素、夜里兑成褪黑素”站不住：视交叉上核拿光信号对表，再经交感通路决定松果体夜里什么时候开工；松果体当晚用色氨酸现做血清素、再转成褪黑素，不是靠白天的储备。所以光照保证夜间褪黑素，靠的是把时间对准，而不是增加库存；夜里见强光反而会直接压低褪黑素。原文里”错过白天强光、节律错位、精神和睡眠一起变差”这条观察，用”对表”来解释同样成立。</p>
+<p class="rel">连着：<a href="mol.html#h5ht">血清素</a>（再加两步）、<a href="sys.html#hscn">节律中枢</a>（松果体夜里放）</p></section>
+<section class="nd" id="htyr"><h2>酪氨酸</h2><div class="fm">C₉H₁₁NO₃</div><p class="core">另一条递质原料线，往下是多巴胺（C₈H₁₁NO₂）和去甲肾上腺素。</p>
+<p>原文：“L-酪氨酸是一种由苯丙氨酸形成的天然形式的非必需氨基酸，有助于补充去甲肾上腺素，并用于产生肾上腺素和多巴胺这两种影响情绪和减轻压力的大脑化学物质。”</p>
+<p>审核：前体关系没错，苯丙氨酸 → 酪氨酸 → 多巴胺 → 去甲肾上腺素 → 肾上腺素，这正是 SAM 轴那几种儿茶酚胺的来路（苯丙氨酸和酪氨酸在必需氨基酸配比里合成一根柱子”苯丙+酪氨酸”）。“补充酪氨酸就能补充去甲肾上腺素、减轻压力”不成立，前体多了不等于产物多，实际效果取决于生理状态和研究情境，一般情境下不直接提高脑内递质、改善情绪。</p>
+<p class="rel">连着：<a href="mol.html#baa">氨基酸</a>（其中一种）、<a href="org.html#hsyn">突触</a>（多巴胺原料）</p></section>
+<section class="nd" id="hcort"><h2>皮质醇</h2><div class="fm">C₂₁H₃₀O₅</div><p class="core">压力慢轴的终端激素，自己也有昼夜节律。它能诱导肝里的色氨酸分解酶，把色氨酸往犬尿氨酸那边截走。</p>
+<p>皮质醇并非越低越好，而是要遵循昼夜节律：清晨最高（唤醒身体），入睡前最低。这条节律和褪黑素连在一起：“晚上皮质醇如果不下降，褪黑素就无法上升。”</p>
+<p>截流效应讲的是压力怎么和色氨酸分流接上。</p>
+<p>原文：皮质醇是人体主要的压力激素，由肾上腺分泌，而血清素是情绪稳定剂。理想状态下两者相互制衡，但在慢性压力下，皮质醇会压制血清素，而且是两头压：在下游，高浓度皮质醇会降低大脑中血清素受体的敏感性和数量，血清素即使分泌了，大脑也无法有效接收信号；持续的高皮质醇还会损害海马体（负责记忆和情绪调节的区域），抑制脑源性神经营养因子，进一步加剧血清素系统的功能障碍，导致焦虑、抑郁和情绪崩溃。在源头，皮质醇直接截断色氨酸向血清素的转化：正常情况下摄入的色氨酸只有一小部分进入大脑合成血清素，大部分在肝脏被代谢；压力大、皮质醇激增时，皮质醇会激活肝脏中的色氨酸2,3-双加氧酶，“这个酶像一个分流阀，强制把原本应该进入大脑合成血清素的色氨酸，抢夺过去代谢为犬尿氨酸”。</p>
+<p>审核：分流阀这个比喻的生化基础是真的，肝脏的色氨酸2,3-双加氧酶确实受糖皮质激素诱导，炎症还会通过另一个酶把色氨酸往犬尿氨酸那边拉。站不住的是后面那一跳：色氨酸的去向受多种酶、组织、炎症和激素信号调节，日常压力下这个阀门开大多少、脑内血清素因此降多少，人体里没有一个可以直接套用的数，不能据此推断一个人的情绪或血清素水平。海马体和神经营养因子那段主要来自动物实验和重度、长期的高皮质醇状态，“导致情绪崩溃”是把它说满了。色氨酸那一节的图里，分流比例只为看清这个阀门的方向，是示意。</p>
+<p class="rel">连着：<a href="sys.html#hliv">肝</a>（诱导截流）、<a href="sys.html#hhpa">压力轴</a>（慢轴终端）</p></section>
+<section class="nd" id="hvd"><h2>维生素D3</h2><div class="fm">C₂₇H₄₄O</div><p class="core">皮肤里的 7-脱氢胆固醇被 UVB 打开一个环就成了它，分子式不变。之后在肝、肾各加一个羟基才有活性，管钙吸收。</p>
+<p>原文：缺乏日光照射会导致维生素D合成不足，而维生素D受体广泛存在于大脑中，其缺乏与抑郁情绪和免疫力下降有直接联系。审核：受体广泛分布是事实，和情绪、免疫的关系目前是相关，“直接联系”说过了头。</p>
+<p>化学身份：开环类固醇，活性代谢物结合维生素D受体、调控基因表达，不在供能线上；镁参与维生素D代谢，但这不等于每个人补镁都会”激活”维生素D。</p>
+<p class="rel">连着：<a href="all.html#bsun">日光</a>（UVB 开环）、<a href="tis.html#hbone">骨</a>（管钙吸收）、<a href="tis.html#hskin">皮肤与头皮</a>（在皮肤里合成）、<a href="sys.html#hliv">肝</a>（加羟基）、<a href="sys.html#hkid">肾</a>（再加羟基）</p></section>
+<section class="nd" id="hion"><h2>离子</h2><div class="fm">Na⁺ K⁺ Ca²⁺ Mg²⁺</div><p class="core">游离时是电解质，管渗透压和电信号；Ca²⁺ 一涨肌肉就收缩。被蛋白或卟啉环抓住后，就成了分子机器的零件。</p>
+<p>无机离子（Na⁺、K⁺、Ca²⁺、Mg²⁺、Cl⁻）在水里完全解离，本质上是无机电解质；但在细胞里，同一个离子游离着和被配体抓住，是两种不同的东西。游离时它是水合离子，管的是物理化学环境：决定细胞内外渗透压和酸碱缓冲（HCO₃⁻/H₂CO₃），通过离子通道跨膜流动形成静息电位和动作电位（动作电位靠离子通道的开关，钠钾泵负责平时把浓度梯度维持住），游离 Ca²⁺ 的浓度波动本身就是信号（第二信使，肌肉收缩的第 1 步就是它）。被抓住时它是配位中心，和蛋白质或卟啉环这类有机配体用配位键结合，不再自由解离：铁硫簇在呼吸链复合物里转移电子，锌指蛋白里 Zn²⁺ 和半胱氨酸、组氨酸配位、撑住蛋白的三维形状；血红素里 Fe²⁺ 运氧也属于配合物，但运氧是结合和运输，不是催化。总结原话：“游离的无机离子充当电解质，维持细胞的物理化学环境与电生理基础；而当这些离子与有机配体结合形成配合物时，其性质已由简单的导电离子转化为具备特殊生物催化与结构功能的分子机器成分。”一句话记：离子游离时是电解质，与配体结合后变成分子机器的零件。</p>
+<p>可可补的主要就是这一类：镁、铜、锰、铁、锌，维生素几乎没有，数字在每日摄入的可可那一段。</p>
+<p class="rel">连着：<a href="org.html#hsarc">肌节</a>（Ca²⁺ 触发收缩）、<a href="cell.html#hneu">神经元</a>（动作电位）</p></section>
+<section class="nd" id="hseb"><h2>皮脂</h2><div class="fm">C₃₀H₅₀</div><p class="core">皮脂腺分泌的甘油三酯、蜡酯、角鲨烯（式子是角鲨烯）混合物，护住皮肤屏障；氧化后发黄发酸。</p>
+<p class="rel">连着：<a href="tis.html#hskin">皮肤与头皮</a>（护屏障）</p></section></article>
+<nav class="pn"><a href="method.html"><span>←</span>方法：证据与体测</a><a class="n" href="org.html"><span>→</span>细胞器与分子机器</a></nav>
+</main>
+</body>
+</html>

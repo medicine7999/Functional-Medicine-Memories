@@ -111,54 +111,86 @@ light.UVB    -&gt; 皮肤 -&gt; 维生素D 光化学合成                      
 .f-clock button{font:13px ui-monospace,Menlo,Consolas,monospace;padding:7px 14px;min-height:40px;border:1px solid var(--rule);background:none;color:var(--ink);cursor:pointer}
 .f-clock button.on{background:var(--accfill);border-color:var(--accfill);color:var(--accink)}
 .f-clock .ro{margin:12px 0 0;font-size:14.5px;line-height:1.75;color:var(--ink)}
-.f-clock .bg{transition:fill .4s}
-.f-clock.day .bg{fill:#f2c36b;fill-opacity:.12}.f-clock.night .bg{fill:#3a2c1a;fill-opacity:.45}
-.f-clock .head{fill:var(--ink);fill-opacity:.07;stroke:var(--ink);stroke-opacity:.55;stroke-width:1.4}
-.f-clock .brain{fill:var(--acc);fill-opacity:.16;stroke:var(--acc);stroke-opacity:.6;stroke-width:1.2}
-.f-clock .cb{fill:var(--acc);fill-opacity:.1;stroke:var(--acc);stroke-opacity:.45}
-.f-clock .cord{fill:var(--ink);fill-opacity:.1;stroke:var(--ink);stroke-opacity:.4}
-.f-clock .lb{font-size:13.5px;fill:var(--ink)}.f-clock .sm{font-size:12px;fill:var(--mute)}
-.f-clock .ld{stroke:var(--mute);stroke-width:.8;stroke-dasharray:2 3;fill:none}
-.f-clock .nd{stroke:var(--paper);stroke-width:1.5}
-.f-clock .scn{fill:#f0a030}.f-clock .raphe{fill:#e06d7b}.f-clock .pin{fill:#b5b0a3;transition:fill .4s}.f-clock .scg{fill:var(--hin)}
-.f-clock.night .pin{fill:#ffd65c}
-.f-clock .ray{stroke:#f0a030;stroke-width:2.4;stroke-dasharray:7 6;fill:none}
-.f-clock .tract{stroke:#f0a030;stroke-width:2.6;fill:none}
-.f-clock .symp{stroke:#ffd65c;stroke-width:2.4;stroke-dasharray:6 6;fill:none}
-.f-clock .mel{stroke:#ffd65c;stroke-width:2;fill:none}
-.f-clock .d{transition:opacity .4s}.f-clock.day .n,.f-clock.night .d{opacity:0}.f-clock.day .d,.f-clock.night .n{opacity:1}
-.f-clock.night .tract{opacity:.25}
-@media (prefers-reduced-motion:no-preference){.f-clock.night .symp{animation:fc-flow 1.6s linear infinite}.f-clock.day .ray{animation:fc-flow 1.2s linear infinite reverse}}
-@keyframes fc-flow{to{stroke-dashoffset:-24}}
+.f-clock.day .n,.f-clock.night .d{display:none}
+.f-clock text{font-family:"Noto Sans SC",sans-serif}
+.f-clock .ld{stroke-width:1.2;stroke-dasharray:4 4;fill:none}
+.f-clock .ray{stroke:#e8961e;stroke-width:4;stroke-dasharray:12 9;fill:none}
+.f-clock .rht{stroke:#e8961e;stroke-width:4;fill:none}
+.f-clock .sunr path{stroke:#f5b52b;stroke-width:5;stroke-linecap:round}
+.f-clock .sun{fill:#f5b52b}
+.f-clock .eyew{fill:#fff;stroke:#7a4a2a;stroke-width:2.5}.f-clock .pup{fill:#3a2414}
+.f-clock .nd{stroke-width:2.2}
+.f-clock .scn{fill:#ec9a17}.f-clock .raphe{fill:#c8324a}
+.f-clock .gy,.f-clock .cbl{fill:none;stroke-width:2.2;stroke-linecap:round}
+.f-clock .lb{font-size:21px}.f-clock .sm,.f-clock .smh{font-size:19px}.f-clock .lbr{font-size:21px}
+.f-clock .ttl{font-size:26px;font-weight:600}.f-clock .sub{font-size:21px}
+/* day palette */
+.f-clock.day .bg{fill:#fae7bd}.f-clock .deco{fill:#f7d48a;fill-opacity:.8}
+.f-clock.day .head{fill:#f1c39b;stroke:#8a5a3c;stroke-width:3}
+.f-clock.day .brain{fill:#f2b7b1;stroke:#b5585a;stroke-width:3}
+.f-clock.day .gy{stroke:#b5585a}
+.f-clock.day .cb{fill:#e99c99;stroke:#b5585a;stroke-width:3}.f-clock.day .cbl{stroke:#b5585a}
+.f-clock.day .stem{fill:#e5ad86;stroke:#8a5a3c;stroke-width:3}
+.f-clock.day .pin{fill:#c2ab97;stroke:#7a5a44}
+.f-clock.day .scn,.f-clock.day .raphe{stroke:#7a3a2a}
+.f-clock.day .ld{stroke:#7a5a44}
+.f-clock.day .lb,.f-clock.day .sm,.f-clock.day .ttl,.f-clock.day .sub{fill:#6b4423}
+.f-clock.day .sub{fill:#8a6232}.f-clock.day .lbr{fill:#9a2a3a}
+/* night palette */
+.f-clock.night .bg{fill:#1e2551}
+.f-clock .star circle{fill:#fff}.f-clock .moon{fill:#f6e3a2}.f-clock .zz{fill:#c7c3f2;font-weight:600}
+.f-clock.night .head{fill:#8e91c6;stroke:#d4d3f5;stroke-width:3}
+.f-clock.night .brain{fill:#b3a7e8;stroke:#4c3d8f;stroke-width:3}
+.f-clock.night .gy{stroke:#4c3d8f}
+.f-clock.night .cb{fill:#9b90da;stroke:#4c3d8f;stroke-width:3}.f-clock.night .cbl{stroke:#4c3d8f}
+.f-clock.night .stem{fill:#a9acda;stroke:#4c3d8f;stroke-width:3}
+.f-clock .lid,.f-clock .lash{stroke:#2a2160;stroke-width:3;fill:none;stroke-linecap:round}
+.f-clock.night .pin{fill:#ffd66b;stroke:#fff3c4;filter:drop-shadow(0 0 8px #ffd66b)}
+.f-clock.night .scn{stroke:#3a2a70}
+.f-clock .pvn{fill:#e9e6ff;stroke:#4c3d8f}.f-clock .scg{fill:#8fd3e6;stroke:#2a4a70}
+.f-clock .symp{stroke:#e9e6ff;stroke-width:3;stroke-dasharray:3 7;stroke-linecap:round;fill:none}
+.f-clock .mel{stroke:#ffd66b;stroke-width:4;stroke-dasharray:2 9;stroke-linecap:round;fill:none}
+.f-clock.night .ld{stroke:#c7c3f2}
+.f-clock.night .lb,.f-clock.night .ttl{fill:#eceaff}.f-clock.night .sm,.f-clock.night .sub{fill:#c7c3f2}.f-clock.night .smh{fill:#ffd66b}
 </style>
-<svg viewBox="0 0 640 430" role="img" aria-label="头部侧面剖视示意：日间光信号经视网膜下丘脑束校准视交叉上核相位，中缝核合成 5-羟色胺；暗期视交叉上核经脊髓与颈上神经节的交感通路支配松果体，松果体将 5-羟色胺转化为褪黑素并释放入血液与脑脊液">
-<rect class="bg" x="0" y="0" width="640" height="430" rx="10"/>
-<g class="d"><circle cx="590" cy="48" r="20" fill="#f0a030"/><g stroke="#f0a030" stroke-width="2.5"><path d="M590 14v10M590 72v10M556 48h10M614 48h10M566 24l7 7M607 65l7 7M566 72l7-7M607 31l7-7"/></g></g>
-<g class="n"><path d="M592 28a22 22 0 1 0 22 30a18 18 0 1 1-22-30z" fill="#ffd65c" fill-opacity=".85"/><g fill="var(--ink)" fill-opacity=".6"><circle cx="520" cy="40" r="1.6"/><circle cx="470" cy="22" r="1.2"/><circle cx="560" cy="100" r="1.4"/><circle cx="60" cy="60" r="1.4"/><circle cx="110" cy="30" r="1.2"/></g></g>
-<path class="head" d="M190 420 L188 318 C130 280 112 170 160 100 C210 34 350 22 430 62 C478 88 500 132 498 176 L522 214 C526 222 518 228 508 230 L504 258 C506 280 494 294 472 296 L448 300 L446 420 Z"/>
-<ellipse class="brain" cx="318" cy="150" rx="146" ry="88"/>
-<ellipse class="cb" cx="222" cy="236" rx="46" ry="28"/>
-<path class="cord" d="M292 200 L326 200 L314 420 L290 420 Z"/>
-<circle cx="478" cy="178" r="11" fill="var(--paper)" stroke="var(--ink)" stroke-opacity=".6"/><circle class="d" cx="482" cy="178" r="5" fill="var(--ink)"/><path class="n" d="M467 180 q11 6 22 0" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
-<path class="ray d" d="M574 66 L488 170"/>
-<path class="tract" d="M467 182 L398 204"/>
-<path class="symp n" d="M392 208 C360 214 330 214 318 226 L308 330 C312 344 330 352 344 346 C372 330 372 280 356 246 C344 222 314 200 292 184"/>
-<path class="mel n" d="M286 186 C272 214 258 250 252 300"/><path class="mel n" d="M246 292 l6 10 l6-10"/>
-<circle class="nd scn" cx="394" cy="206" r="8"/>
-<circle class="nd pin" cx="286" cy="180" r="9"/>
-<circle class="nd raphe" cx="309" cy="244" r="7"/>
-<circle class="nd scg n" cx="340" cy="344" r="6"/>
-<path class="ld" d="M398 212 L440 262"/><text x="444" y="270" class="lb">视交叉上核（中枢节律起搏点）</text><text x="444" y="287" class="sm">视网膜下丘脑束投射至此</text>
-<path class="ld" d="M280 176 L150 128"/><text x="56" y="118" class="lb">松果体</text><text x="56" y="134" class="sm d">日间光照抑制，褪黑素不分泌</text><text x="56" y="134" class="sm n">5-羟色胺 → 褪黑素，合成中</text>
-<path class="ld d" d="M302 250 L150 300"/><text class="lb d" x="40" y="300">中缝核</text><text class="sm d" x="40" y="316">色氨酸 → 5-羟色胺，觉醒期放电增加</text>
-<path class="ld n" d="M346 348 L420 372"/><text class="lb n" x="424" y="372">颈上神经节</text><text class="sm n" x="424" y="388">交感通路经此支配松果体</text>
-<text class="sm n" x="150" y="330">褪黑素释放入血液与脑脊液</text>
-<text class="sm d" x="510" y="128">光</text>
-<text class="lb" id="f-clock-t" x="24" y="34">白天</text>
+<svg viewBox="0 0 720 600" role="img" aria-label="头部侧面示意：日间光信号经视网膜下丘脑束投射至视交叉上核，中缝核合成 5-羟色胺；暗期视交叉上核经下丘脑室旁核、脊髓与颈上神经节的交感通路支配松果体，松果体合成褪黑素并释放入血液与脑脊液">
+<rect class="bg" x="0" y="0" width="720" height="600" rx="30"/>
+<circle class="deco d" cx="80" cy="520" r="76"/><circle class="deco d" cx="672" cy="552" r="46"/>
+<g class="d"><circle class="sun" cx="640" cy="84" r="38"/>
+<g class="sunr"><path d="M640 26 V36 M640 132 V142 M582 84 H592 M688 84 H698 M599 43 L606 50 M674 118 L681 125 M599 125 L606 118 M674 50 L681 43"/></g></g>
+<g class="n"><path class="moon" d="M668 44 A56 56 0 1 0 708 124 A46 46 0 1 1 668 44 Z"/>
+<g class="star"><circle cx="220" cy="50" r="2.6"/><circle cx="480" cy="62" r="2.4"/><circle cx="540" cy="110" r="2"/><circle cx="72" cy="182" r="2.4"/><circle cx="120" cy="120" r="2"/><circle cx="686" cy="240" r="2.4"/><circle cx="650" cy="360" r="2.4"/><circle cx="72" cy="420" r="2.4"/><circle cx="660" cy="500" r="2.2"/><circle cx="100" cy="560" r="2"/></g>
+<text class="zz" x="606" y="190" style="font-size:26px">Z</text><text class="zz" x="576" y="232" style="font-size:21px">z</text><text class="zz" x="544" y="276" style="font-size:18px">z</text></g>
+<path class="head" d="M215 600 C210 560 186 500 172 450 C152 380 156 300 186 236 C222 166 300 122 390 118 C462 116 520 162 536 236 C544 274 540 312 546 348 C556 372 574 388 572 398 C566 408 546 408 534 412 C540 424 538 434 530 442 C538 452 538 462 530 470 C540 486 532 506 512 516 C488 528 448 522 428 530 C420 556 414 580 412 600"/>
+<path class="stem" d="M300 330 C298 420 296 520 296 600 L338 600 C338 520 336 430 344 360 C334 346 316 336 300 330 Z"/>
+<ellipse class="cb" cx="240" cy="390" rx="58" ry="37"/>
+<path class="cbl" d="M190 378 Q240 362 290 378 M186 394 Q240 378 294 394 M192 410 Q240 396 288 410"/>
+<path class="brain" d="M196 318 A29 29 0 0 1 200 272 A30 30 0 0 1 226 232 A30 30 0 0 1 262 200 A29 29 0 0 1 304 178 A30 30 0 0 1 350 164 A30 30 0 0 1 398 166 A29 29 0 0 1 442 182 A28 28 0 0 1 478 210 A27 27 0 0 1 500 248 A28 28 0 0 1 506 292 A26 26 0 0 1 494 332 A25 25 0 0 1 466 360 A28 28 0 0 1 424 376 A27 27 0 0 1 380 378 A25 25 0 0 1 344 360 A20 20 0 0 1 312 352 A21 21 0 0 1 278 354 A21 21 0 0 1 244 348 A20 20 0 0 1 214 336 A16 16 0 0 1 196 318 Z"/>
+<path class="gy" d="M232 300 C250 270 270 290 262 250 M282 222 C300 250 280 270 306 292 M330 196 C318 230 350 236 336 270 M372 190 C384 220 360 240 388 262 M420 206 C404 236 434 250 420 284 M458 236 C440 260 470 280 450 312 M262 330 C280 310 300 320 296 300 M410 300 C430 316 452 300 470 322 M300 260 C320 250 340 262 330 240"/>
+<path class="gy" d="M326 312 C370 316 420 322 452 334"/><path class="gy" d="M360 352 C390 348 420 352 450 350"/>
+<g class="d"><ellipse class="eyew" cx="478" cy="345" rx="25" ry="14"/><circle class="pup" cx="484" cy="345" r="7.5"/></g>
+<g class="n"><path class="lid" d="M456 344 Q478 360 500 344"/><path class="lash" d="M462 350 l-5 8 M472 354 l-2 9 M484 354 l2 9 M494 350 l5 8"/></g>
+<path class="ray d" d="M612 138 L506 322"/>
+<path class="rht d" d="M453 345 L378 342"/>
+<path class="symp n" d="M366 346 C352 350 338 352 330 362 C320 380 318 420 318 470 C318 498 334 512 356 510 C384 506 392 470 384 430 C374 380 336 344 310 332"/>
+<path class="mel n" d="M306 334 C330 360 350 400 366 450 C376 484 384 520 388 552"/><path class="mel n" d="M380 544 l8 12 l6-13"/>
+<circle class="nd scn" cx="370" cy="342" r="11"/>
+<circle class="nd pin" cx="300" cy="326" r="12"/>
+<circle class="nd raphe d" cx="318" cy="394" r="11"/>
+<circle class="nd pvn n" cx="345" cy="352" r="6"/>
+<circle class="nd scg n" cx="360" cy="510" r="8"/>
+<path class="ld" d="M290 322 L126 280"/><text class="lb" x="28" y="282">松果体</text><text class="sm d" x="28" y="306">光照抑制，不分泌</text><text class="smh n" x="28" y="306">褪黑素合成开启</text>
+<path class="ld" d="M378 350 L548 470"/><text class="lb" x="552" y="480">视交叉上核</text><text class="sm" x="552" y="502">中枢节律起搏点</text>
+<text class="lb d" x="582" y="232">光信号</text>
+<path class="ld d" d="M326 402 L440 532"/><text class="lbr d" x="444" y="548">中缝核 5-羟色胺</text><text class="lbr d" x="444" y="574">觉醒与情绪调节</text>
+<path class="ld n" d="M352 512 L150 520"/><text class="lb n" x="28" y="508">颈上神经节</text><text class="sm n" x="28" y="530">交感通路回到松果体</text>
+<text class="smh n" x="402" y="580">褪黑素入血液与脑脊液</text>
+<text class="ttl" id="f-clock-t" x="38" y="54">白天</text>
+<text class="sub d" x="38" y="86">色氨酸 → 5-羟色胺</text><text class="sub n" x="38" y="86">5-羟色胺 → 褪黑素</text>
 </svg>
 <div class="ctl"><button id="f-clock-d" class="on" type="button">白天</button><button id="f-clock-n" type="button">夜晚</button></div>
 <p class="ro" id="f-clock-ro"></p>
-<figcaption>头部侧面示意，结构位置与比例均为简化。日间光信号经视网膜下丘脑束投射至视交叉上核，校准节律相位，同时抑制松果体；暗期视交叉上核解除抑制，信号经下丘脑室旁核、沿脊髓下行至颈上神经节，再经交感节后纤维返回松果体，松果体以胞内 5-羟色胺合成褪黑素，释放入血液与脑脊液。暗期强光暴露会急性抑制这条通路。</figcaption>
+<figcaption>头部侧面示意，结构位置与比例为简化画法。日间光信号经视网膜下丘脑束投射至视交叉上核，校准节律相位，同时抑制松果体；暗期视交叉上核解除抑制，信号经下丘脑室旁核、沿脊髓下行至颈上神经节，再经交感节后纤维返回松果体，松果体以胞内 5-羟色胺合成褪黑素，释放入血液与脑脊液。暗期强光暴露会急性抑制这条通路。</figcaption>
 <script>
 {const f=document.querySelector('.f-clock'),ro=document.getElementById('f-clock-ro'),bd=document.getElementById('f-clock-d'),bn=document.getElementById('f-clock-n'),lab=document.getElementById('f-clock-t');
 const T={day:'日间：光信号经视网膜下丘脑束投射至视交叉上核，校准节律相位；中缝核以色氨酸合成 5-羟色胺，参与觉醒与情绪调节；光照抑制松果体，褪黑素分泌停止。',night:'暗期：视交叉上核解除抑制，信号经下丘脑室旁核、脊髓中间外侧柱至颈上神经节，再经交感节后纤维支配松果体；松果体以胞内 5-羟色胺经 N-乙酰化、O-甲基化合成褪黑素，释放入血液与脑脊液。此时强光暴露会急性抑制褪黑素分泌。'};
@@ -426,7 +458,6 @@ bd.addEventListener('click',()=>set('day'));bn.addEventListener('click',()=>set(
     负荷   = 渐进递增，结合技术、恢复、睡眠和既往伤病
     比例   = 不固定，按个人目标、健康状况和耐受度调整</code></pre>
 <p>训练比例按个人目标、健康状况和耐受度确定，演化上合理不等于对个体适宜。肌肉、肌腱和关节的适应速度不同，因此负荷递增要慢，负荷、动作幅度和恢复安排按自身耐受调整；不存在对所有人成立的“体重倍数上限”，也没有对所有人都最优的深蹲或硬拉重量。抗阻运动有助于维持肌力，也是骨骼健康所需力学负荷的一部分；核心训练改善躯干力量与控制。哑铃、杠铃和器械各有适用场景，风险取决于动作、负荷、个体和训练计划。肾功能正常时，一般的肌肉增长和常见的高蛋白摄入不等于肾损伤；已有肾病者遵医嘱。</p>
-<p>滚筒型平衡板提供不稳定支撑面，用于训练平衡与本体感觉。常见说法称其能强化腹横肌、多裂肌和韧带、预防运动损伤，但肌肉募集方式和训练适应取决于具体动作、难度和训练者，仅凭使用平衡板无法推出这些选择性效果。</p>
 <h3 id="measure">体测：判读一份报告</h3>
 <p>体态报告和体脂秤给的都是估算，0.4°、0.9°、1 cm 这类小差值在测量误差之内，不视为真实偏差；有参考价值的只有几项差值较大的原始数值，穿贴身衣服复测、两次结果一致才算真实特征。判读顺序：先确定数值的测量方法，再判断差值是否大于测量误差，最后只采用可重复的结论。</p>
 <pre class="txt"><code>read_report(报告):
@@ -666,33 +697,15 @@ BIA(身体):
 <p>生物电阻抗分析（BIA）测的是身体对微弱电流的阻抗，再用设备算法估算体成分，不是直接测脂肪或肌肉，读数随水分状态、进食、运动、体位和设备算法变。和体态报告是同一个判断：设备给的是估算，不能尽信；要看趋势，就在相近时间、相似饮食和活动条件下重复测。家用设备显示的“肌肉年龄”“身体年龄”是设备自己定义的综合指标，不能证明肌肉流失、代谢快慢或身体机能老化。复测数据也记录于此。</p>
 
 <p class="rel">连着：<a href="sys.html#hmot">运动系统</a>（机械输出）、<a href="sys.html#hene">三条供能途径</a>（供能）、<a href="org.html#hribo">核糖体</a>（恢复期蛋白合成）</p></section>
-<section class="nd" id="hsleep"><h2>睡眠</h2><p class="core">两个问题尚未展开：如何增加慢波睡眠，以及脑力工作加轻度抗阻训练时的每日营养结构。</p>
-<p>睡眠节点尚未展开，列有两个待解决问题。</p>
-<p>其一，如何增加深度睡眠（慢波睡眠）。展开前需要的信息：平时入睡和起床时间，是否用手环等设备记录睡眠，晚间咖啡因、酒精和屏幕使用习惯。可并入的已有材料：Gemini 中关于腺苷与褪黑素、神经递质的对话。可可中的可可碱可能干扰深度睡眠，见每日摄入中的可可部分。</p>
-<p>其二，脑力工作加轻度无氧训练条件下的每日膳食结构。展开前需要的信息：目前体重和目标（增肌、维持或减脂），每周训练次数与时长，每日进餐次数。可并入的已有材料：Gemini 中关于蛋白质来源、线粒体与运动、蔬菜含水量与加工的对话。这一问题大部分已由氨基酸、混合膳食的氨基酸组成和每日摄入回答，因此深度睡眠是本节点真正待写的内容。</p>
+<section class="nd" id="hsleep"><h2>睡眠</h2><p class="core">睡眠时相由视交叉上核驱动的昼夜节律与清醒期累积的睡眠压力共同决定。</p>
+
 <p class="rel">连着：<a href="sys.html#hscn">节律中枢</a>（昼夜节律）、<a href="sys.html#hhpa">应激轴</a>（应激轴）</p></section>
 <section class="nd" id="hortho"><h2>牙齿矫正</h2><p class="core">重度深覆合是否矫治、第三磨牙先拔除还是先佩戴矫治器、透明矫治器逐副推进牙移动：这些是落在生活层面的决策，不是组织本身。</p>
-<p>背景：在日本居住，健康保险自付比例 30%；进食模式为集中进食、餐间仅饮水；存在重度深覆合（上颌切牙完全覆盖下颌切牙），自觉第三磨牙受邻牙挤压。</p>
-<p>是否进行正畸治疗，先按口腔功能受损程度二选一，避免为单纯美观调整而过度医疗。选择“不矫正”（仅在保险范围内拔除阻生第三磨牙 + 定期洁治）的前提：开闭口时无耳前颞下颌关节弹响或疼痛，下颌切牙未造成腭侧牙龈创伤，无明显重度磨耗与牙本质敏感，且对外观无强烈不满；优点是无正畸并发症、无需长期佩戴保持器，总费用仅为拔除第三磨牙的数万日元。选择“规范全口正畸”的前提：临床检查确认深覆合已导致下颌切牙切端严重磨耗、腭侧牙龈长期受压红肿，或伴颞下颌关节弹响、疲劳性疼痛；治疗目标是恢复正常覆合，上颌切牙仅覆盖下颌切牙冠高的 1/4–1/3（约 2–3 mm），解除对颞下颌关节的压迫。下颌是否被限制在后退位、矫治后能否回到自然颌位，需由正畸医生评估。</p>
-<p>第三磨牙：自觉受挤压提示多为阻生，作为备用牙保留的可能性较低，大概率需拔除。顺序为先定矫治方案 → 再拔除第三磨牙 → 后制作矫治器：</p>
-<pre class="txt"><code>1 全景 X 线片        一般牙科, 保险 30% 自付 (约 1,500–2,500 日元)   パノラマレントゲン
-2 正畸初诊           评估是否保留某颗第三磨牙替代预后差的磨牙, 确定拔除牙位
-3 保险拔除第三磨牙   一般牙科或口腔外科, 30% 自付, 可分次 (4 颗约 1.5 万–3.5 万日元)
-4 愈合后口内扫描     拔除后 2–4 周拔牙窝初步愈合, 再行 3D 口内扫描制作矫治器
-                     # 避免矫治器边缘不密合而报废, 并避免佩戴期间第三磨牙急性炎症</code></pre>
+<p>背景：进食模式为集中进食、餐间仅饮水；存在重度深覆合（上颌切牙完全覆盖下颌切牙），自觉第三磨牙受邻牙挤压。</p>
+<p>是否进行正畸治疗，先按口腔功能受损程度二选一，避免为单纯美观调整而过度医疗。选择“不矫正”（仅在保险范围内拔除阻生第三磨牙 + 定期洁治）的前提：开闭口时无耳前颞下颌关节弹响或疼痛，下颌切牙未造成腭侧牙龈创伤，无明显重度磨耗与牙本质敏感，且对外观无强烈不满；优点是无正畸并发症、无需长期佩戴保持器。选择“规范全口正畸”的前提：临床检查确认深覆合已导致下颌切牙切端严重磨耗、腭侧牙龈长期受压红肿，或伴颞下颌关节弹响、疲劳性疼痛；治疗目标是恢复正常覆合，上颌切牙仅覆盖下颌切牙冠高的 1/4–1/3（约 2–3 mm），解除对颞下颌关节的压迫。下颌是否被限制在后退位、矫治后能否回到自然颌位，需由正畸医生评估。</p>
+<p>第三磨牙：自觉受挤压提示多为阻生，作为备用牙保留的可能性较低，大概率需拔除。顺序为先定矫治方案 → 再拔除第三磨牙 → 后制作矫治器。</p>
 <p>第三磨牙有时可作替代牙：其他磨牙严重龋坏或预后差、而某颗第三磨牙位置与条件合适时，正畸医生会评估保留并近中移动它以替代受损磨牙，可能减少日后种植修复的需要。是否适用需医生结合临床检查与影像个别判断。</p>
-<p>三种方案的全套成本，按 2026 年 11 月行情（1 万日元约合 421 元人民币）的 AI 估算，以诊所报价为准：</p>
-<div class="tw"><table>
-<thead>
-<tr class="header"><th>方案</th><th>医院账单</th><th>交通</th><th>保险与退税</th><th>总支出估算</th><th>适配度</th></tr>
-</thead>
-<tbody>
-<tr class="odd"><td>A 日本本地隐适美</td><td>70 万–100 万日元（约 2.9 万–4.2 万元）</td><td>本地交通</td><td>拔除第三磨牙走保险；次年可申报医疗费控除退税（约退 6 万–12 万日元）</td><td>约 72 万–86 万日元（约 3.0 万–3.6 万元）</td><td>无需频繁回国，突发情况可就近处理，总价与国内隐适美接近</td></tr>
-<tr class="even"><td>B 日本本地传统 / 陶瓷托槽</td><td>60 万–85 万日元（约 2.5 万–3.6 万元）</td><td>本地交通</td><td>同上（退税约 5 万–10 万日元）</td><td>约 65 万–75 万日元（约 2.7 万–3.1 万元）</td><td>垂直向打开深覆合效率高，但外观明显，口腔清洁与进食受影响</td></tr>
-<tr class="odd"><td>C 回国做国产隐形矫治</td><td>1.5 万–3.0 万元（拔除第三磨牙另计约 2,500 元）</td><td>两年往返 5–6 次（约 1.5 万元）</td><td>无日本保险和退税</td><td>约 3.95 万元（约 93.8 万日元）</td><td>仅适用于本来每年固定自费回国 2–3 次的情况，否则往返交通费抵消价差</td></tr>
-</tbody>
-</table></div>
-<p>隐适美与上述进食模式匹配：集中进食、餐间仅饮白水（饮白水无需摘下），每日佩戴 22 小时以上容易达成，全天仅在正餐前后摘戴一两次。最初一周用矫治器摘取器（アライナーリムーバー）辅助，熟练后双手摘戴 3–5 秒；每更换一副新矫治器配合咬胶确保就位贴合。诊所选择看三条：主治医生具有「日本矯正歯科学会 認定医」资格；实行总价制（トータルフィー制度），合同包含疗程内重新设计的追加矫治器（追加アライナー）与保持器费用；事先确认深覆合方案是否需要配合树脂附件、颌间弹性牵引或微种植支抗钉。</p>
+<p>隐适美与上述进食模式匹配：集中进食、餐间仅饮白水（饮白水无需摘下），每日佩戴 22 小时以上容易达成，全天仅在正餐前后摘戴一两次。最初一周用矫治器摘取器（アライナーリムーバー）辅助，熟练后双手摘戴 3–5 秒；每更换一副新矫治器配合咬胶确保就位贴合。</p>
 
 <figure class="f-contact box"><span class="tag">图 · 逐副推进的牙移动</span>
 <style>
